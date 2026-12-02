@@ -51,7 +51,7 @@ jobs:
               if not vids:
                   print("no video ids in issue", iss["number"])
                   continue
-              url = "%s/%s/feed?fields=id,message,link,permalink_url,created_time&limit=100&access_token=%s" % (
+              url = "%s/%s/feed?fields=id,message,permalink_url,created_time,attachments{url,unshimmed_url}&limit=100&access_token=%s" % (
                   GRAPH, page_id, TOKEN)
               try:
                   feed = json.load(urllib.request.urlopen(url, timeout=30))
@@ -63,7 +63,7 @@ jobs:
                   raise SystemExit(1)
               out = []
               for p in feed.get("data", []):
-                  blob = " ".join([p.get("message") or "", p.get("link") or "", p.get("permalink_url") or ""])
+                  blob = json.dumps(p, ensure_ascii=False)
                   if not any(v in blob for v in vids):
                       continue
                   try:
