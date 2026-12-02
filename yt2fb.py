@@ -64,8 +64,8 @@ def is_upcoming(video_id):
         with urllib.request.urlopen(req, timeout=20) as r:
             html = r.read().decode("utf-8", "ignore")
     except Exception as e:
-        print("   تحذير: تعذر فحص حالة الفيديو، هنكمل زي الأول:", video_id, e)
-        return False
+        print("   تحذير: تعذر فحص حالة الفيديو، هنستنى الدورة الجاية (مش هننشر بالغلط):", video_id, e)
+        return True
     return ('"isUpcoming":true' in html) or ("LIVE_STREAM_OFFLINE" in html)
 
 
