@@ -21,7 +21,7 @@ jobs:
           REPO: ${{ github.repository }}
         run: |
           cat > /tmp/del.py <<'PYEOF'
-          import json, os, re, urllib.request
+          import json, os, re, urllib.request, urllib.error
 
           GRAPH = "https://graph.facebook.com/v21.0"
           REPO = os.environ["REPO"]
@@ -53,7 +53,14 @@ jobs:
                   continue
               url = "%s/%s/feed?fields=id,message,link,permalink_url,created_time&limit=100&access_token=%s" % (
                   GRAPH, page_id, TOKEN)
-              feed = json.load(urllib.request.urlopen(url, timeout=30))
+              try:
+                  feed = json.load(urllib.request.urlopen(url, timeout=30))
+              except urllib.error.HTTPError as e:
+                  err = e.read().decode()
+                  err = err.replace(TOKEN, "***")
+                  print("GRAPH ERROR", e.code, err)
+                  gh("/repos/%s/issues/%s/comments" % (REPO, iss["number"]), {"body": "Graph error %s: %s" % (e.code, err[:600])}, "POST")
+                  raise SystemExit(1)
               out = []
               for p in feed.get("data", []):
                   blob = " ".join([p.get("message") or "", p.get("link") or "", p.get("permalink_url") or ""])
