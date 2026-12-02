@@ -1,0 +1,74 @@
+name: fb-delete
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: delete posts listed in open issues
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          cat > /tmp/del.py <<'PYEOF'
+          import json, os, re, urllib.request
+
+          GRAPH = "https://graph.facebook.com/v21.0"
+          REPO = os.environ["REPO"]
+          GH = os.environ["GH_TOKEN"]
+          TOKEN = os.environ["FB_PAGE_TOKEN"]
+          PREFIX = "حذف بوستات:"
+
+          def gh(path, data=None, method="GET"):
+              req = urllib.request.Request(
+                  "https://api.github.com" + path,
+                  data=json.dumps(data).encode() if data is not None else None,
+                  method=method,
+                  headers={"Authorization": "Bearer " + GH,
+                           "Accept": "application/vnd.github+json",
+                           "User-Agent": "fb-delete"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return json.load(r)
+
+          cfg = json.load(open("config.json", encoding="utf-8"))
+          page_id = cfg["page_id"]
+          issues = gh("/repos/%s/issues?state=open&per_page=50" % REPO)
+          for iss in issues:
+              if not iss["title"].startswith(PREFIX):
+                  continue
+              body = iss.get("body") or ""
+              vids = set(re.findall(r"(?:watch\?v=|youtu\.be/)([A-Za-z0-9_-]{11})", body))
+              if not vids:
+                  print("no video ids in issue", iss["number"])
+                  continue
+              url = "%s/%s/feed?fields=id,message,link,permalink_url,created_time&limit=100&access_token=%s" % (
+                  GRAPH, page_id, TOKEN)
+              feed = json.load(urllib.request.urlopen(url, timeout=30))
+              out = []
+              for p in feed.get("data", []):
+                  blob = " ".join([p.get("message") or "", p.get("link") or "", p.get("permalink_url") or ""])
+                  if not any(v in blob for v in vids):
+                      continue
+                  try:
+                      req = urllib.request.Request(
+                          "%s/%s?access_token=%s" % (GRAPH, p["id"], TOKEN), method="DELETE")
+                      urllib.request.urlopen(req, timeout=30).read()
+                      out.append("اتحذف: %s (%s)" % (p["id"], p.get("created_time", "")))
+                  except Exception as e:
+                      out.append("فشل: %s — %s" % (p["id"], e))
+              msg = "\n".join(out) if out else "مفيش بوست مطابق للفيديوهات دي."
+              gh("/repos/%s/issues/%s/comments" % (REPO, iss["number"]), {"body": msg}, "POST")
+              gh("/repos/%s/issues/%s" % (REPO, iss["number"]), {"state": "closed"}, "PATCH")
+              print(msg)
+          PYEOF
+          python3 /tmp/del.py
