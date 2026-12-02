@@ -54,6 +54,21 @@ def graph_post(page_id, token, message, link, publish_at=None):
         raise SystemExit("خطأ من فيسبوك: " + e.read().decode("utf-8", "ignore"))
 
 
+
+def is_upcoming(video_id):
+    """True لو الفيديو لسه بريمير مجدول ومش منشور فعلا (مش بنسجله seen عشان ينشر لما ينزل)."""
+    url = "https://www.youtube.com/watch?v=" + video_id
+    try:
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            html = r.read().decode("utf-8", "ignore")
+    except Exception as e:
+        print("   تحذير: تعذر فحص حالة الفيديو، هنكمل زي الأول:", video_id, e)
+        return False
+    return ('"isUpcoming":true' in html) or ("LIVE_STREAM_OFFLINE" in html)
+
+
 def build_message(cfg, v):
     t = random.choice(cfg["templates"])
     return t.format(title=v["title"])
@@ -112,6 +127,9 @@ def main():
     if not new:
         print("لا يوجد فيديو جديد.")
     for v in new:
+        if is_upcoming(v["id"]):
+            print("   لسه بريمير مجدول، هنستناه ينزل:", v["title"])
+            continue
         post_video(cfg, v, dry)
         if not dry:
             state["seen"].append(v["id"])
