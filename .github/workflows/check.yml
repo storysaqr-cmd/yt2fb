@@ -1,0 +1,17 @@
+name: check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: check
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          curl -sS -G "https://graph.facebook.com/v21.0/1448230888369030_122113676955528987" \
+            --data-urlencode "fields=id,created_time,is_published,permalink_url,message" \
+            -d "access_token=${FB_PAGE_TOKEN}"
+          echo
