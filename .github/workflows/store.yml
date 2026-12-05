@@ -1,0 +1,38 @@
+name: store
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: post
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          MSG: |
+            المتجر خلاص فتح، وكل اللي عملناه بقى في مكان واحد وبسعر صغير على قد الإيد 👇
+
+            🛒 https://storyteller332.gumroad.com
+
+            📘 «غزوات: حكايات من التاريخ الإسلامي والعثماني» — ٤.٩٩$
+            📙 «Told Straight» — ٨ حكايات بالإنجليزي — ٣.٩٩$
+            📕 «Told Straight: Complete Edition» — ١٧ حكاية — ٤.٤٩$
+            ✍️ حزمة ٢٥ مقال تاريخي جاهز للنشر — ١٤.٩٩$
+            🌙 مخطط رمضان ١٤٤٨ هـ (٢٠٢٧) — ٢.٩٩$
+            🌙 Ramadan Planner 1448 (English) — ٢.٩٩$
+            🔤 كراسة تتبّع الحروف العربية للأطفال — ١.٢٩$
+            🔤 ABC Letter Tracing Workbook — ١.٤٩$
+
+            كله ملفات PDF تتطبع في البيت، وبعد الشراء بتوصلك على طول.
+            والأسعار دي صغيرة عن قصد عشان نبدأ.
+
+            اللينك تاني: https://storyteller332.gumroad.com
+        run: |
+          PAGE_ID=$(python3 -c "import json;print(json.load(open('config.json'))['page_id'])")
+          curl -sS -X POST "https://graph.facebook.com/v21.0/${PAGE_ID}/feed" \
+            --data-urlencode "message=${MSG}" \
+            --data-urlencode "link=https://storyteller332.gumroad.com" \
+            -d "access_token=${FB_PAGE_TOKEN}"
+          echo
