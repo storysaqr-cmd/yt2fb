@@ -27,5 +27,5 @@ jobs:
         run: |
           git config user.name "fb_inbox"
           git config user.email "fb_inbox@users.noreply.github.com"
-          git add UNREPLIED.json UNREPLIED.md REPLY_LOG.md replies.json || true
+          git add -A
           git diff --cached --quiet || (git commit -m "inbox state" && git pull --rebase --autostash && git push)
