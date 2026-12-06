@@ -1,0 +1,31 @@
+name: fb_inbox
+
+on:
+  push:
+    paths:
+      - "fb_inbox.py"
+      - ".github/workflows/fb_inbox.yml"
+      - "replies.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inbox:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: scan and reply
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python fb_inbox.py
+      - name: save
+        run: |
+          git config user.name "fb_inbox"
+          git config user.email "fb_inbox@users.noreply.github.com"
+          git add UNREPLIED.json UNREPLIED.md REPLY_LOG.md replies.json || true
+          git diff --cached --quiet || (git commit -m "inbox state" && git pull --rebase --autostash && git push)
