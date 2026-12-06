@@ -9,8 +9,10 @@ if not TOKEN:
     print("no token")
     sys.exit(1)
 PAGE = json.load(open("config.json", encoding="utf-8"))["page_id"]
-MAX_POSTS, MAX_VIDEOS, MAX_REELS = 150, 60, 60
+MAX_POSTS, MAX_VIDEOS, MAX_REELS = 300, 60, 60
 STORE_LIMIT = 80
+DIAG = {"errors": [], "comments_seen": 0, "page_authored": 0, "page_replies": 0,
+        "objects_with_comments": [], "tagged_raw": 0, "probe": []}
 
 
 def get(path, params=None):
@@ -27,6 +29,7 @@ def get(path, params=None):
                 time.sleep(20)
                 continue
             print("ERR %s %s %s" % (path, e.code, body[:200].replace(TOKEN, "***")))
+            DIAG["errors"].append("%s %s %s" % (path, e.code, body[:160].replace(TOKEN, "***")))
             return {}
         except Exception as e:
             print("ERR %s %s" % (path, e))
@@ -59,7 +62,7 @@ def scan():
             seen.add(oid)
             objs.append((oid, kind))
 
-    for p in paged("/%s/posts" % PAGE, {"fields": "id,created_time", "limit": "100"}, 2)[:MAX_POSTS]:
+    for p in paged("/%s/posts" % PAGE, {"fields": "id,created_time", "limit": "100"}, 3)[:MAX_POSTS]:
         add(p.get("id"), "post")
     for v in paged("/%s/videos" % PAGE, {"fields": "id,created_time", "limit": "100"}, 2)[:MAX_VIDEOS]:
         add(v.get("id"), "video")
@@ -72,12 +75,17 @@ def scan():
         cs = paged("/%s/comments" % oid, {
             "fields": "id,created_time,from{id,name},message,permalink_url,parent{id},comments.limit(100){from{id},created_time,message}",
             "limit": "100"}, 2)
+        if cs:
+            DIAG["objects_with_comments"].append("%s %s: %d" % (kind, oid, len(cs)))
         for c in cs:
+            DIAG["comments_seen"] += 1
             frm = c.get("from") or {}
             if str(frm.get("id") or "") == str(PAGE):
+                DIAG["page_authored"] += 1
                 continue
             reps = ((c.get("comments") or {}).get("data") or [])
             if any(str((r.get("from") or {}).get("id") or "") == str(PAGE) for r in reps):
+                DIAG["page_replies"] += 1
                 continue
             comments.append({
                 "object_id": oid,
@@ -92,12 +100,19 @@ def scan():
             })
         time.sleep(0.3)
 
+    recent = [o for o, k in objs if k == "post"][:2]
+    for rid in recent:
+        probe = get("/%s" % rid, {"fields": "id,comments.summary(true).limit(3){id,message,from,created_time}"})
+        DIAG["probe"].append({"id": rid, "summary": (probe.get("comments") or {}).get("summary"),
+                              "data_n": len((probe.get("comments") or {}).get("data") or [])})
+
     mentions = paged("/%s/tagged" % PAGE, {"fields": "id,created_time,message,from{id,name},permalink_url", "limit": "50"}, 2)
     m = [{"object_id": x.get("id"),
           "created_time": x.get("created_time"),
           "author": (x.get("from") or {}).get("name") or "",
           "message": (x.get("message") or "")[:400],
           "permalink": x.get("permalink_url") or ""} for x in mentions]
+    DIAG["tagged_raw"] = len(mentions)
 
     comments.sort(key=lambda c: c.get("created_time") or "", reverse=True)
     out = {"generated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
@@ -123,6 +138,16 @@ def scan():
         for x in m[:30]:
             lines.append("- %s - %s - %s" % (x["author"], x["created_time"], x["message"][:120]))
             lines.append("  - id: `%s`" % x["object_id"])
+    lines += ["", "## تشخيص", "",
+              "- تعليقات اتقرأت: %d (منهم %d رد للصفحة، %d رد عليها الصفحة)" % (DIAG["comments_seen"], DIAG["page_authored"], DIAG["page_replies"]),
+              "- إشارات (tagged): %d" % DIAG["tagged_raw"],
+              "- كائنات فيها تعليقات: %d" % len(DIAG["objects_with_comments"])]
+    for x in DIAG["objects_with_comments"][:20]:
+        lines.append("  - %s" % x)
+    for pr in DIAG["probe"]:
+        lines.append("  - probe %s summary=%s data=%s" % (pr["id"], pr["summary"], pr["data_n"]))
+    for e in DIAG["errors"][:20]:
+        lines.append("  - ERR %s" % e)
     open("UNREPLIED.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
     print("unreplied: %d, mentions: %d" % (len(comments), len(m)))
 
