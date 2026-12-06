@@ -323,10 +323,9 @@ def main():
     sources = collect_objects(page_id)
 
     for obj_id, kind, inline_comments in sources:
-        if inline_comments is None:
-            comments_here = flatten_comments(fetch_comments_for(obj_id))
-        else:
-            comments_here = flatten_comments(inline_comments)
+        # دايماً بنسأل على تعليقات كل بوست لوحده: الرد المدمج من /posts بيرجع فاضي
+        # أحياناً وده كان بيخلي البرنامج يفتكر إن مفيش تعليقات أصلاً.
+        comments_here = flatten_comments(fetch_comments_for(obj_id))
         for c in comments_here:
             cid = c.get("id")
             if not cid:
