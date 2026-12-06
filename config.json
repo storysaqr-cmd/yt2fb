@@ -3,8 +3,8 @@
   "page_id": "1448230888369030",
   "delay_minutes": 0,
   "templates": [
-    "فيديو جديد على القناة: {title}",
-    "نزل دلوقتي: {title} . قولي رأيك في التعليقات",
-    "لو لسه ما شفتش: {title}"
+    "فيديو جديد على القناة: {title}\n\nصفحتنا على أيام: https://ayyam.com/@story_mostafa",
+    "نزل دلوقتي: {title} . قولي رأيك في التعليقات\n\nصفحتنا على أيام: https://ayyam.com/@story_mostafa",
+    "لو لسه ما شفتش: {title}\n\nصفحتنا على أيام: https://ayyam.com/@story_mostafa"
   ]
 }
