@@ -62,12 +62,16 @@ def scan():
             seen.add(oid)
             objs.append((oid, kind))
 
-    for p in paged("/%s/posts" % PAGE, {"fields": "id,created_time", "limit": "100"}, 3)[:MAX_POSTS]:
+    meta = {}
+    for p in paged("/%s/posts" % PAGE, {"fields": "id,created_time,message,permalink_url", "limit": "100"}, 3)[:MAX_POSTS]:
         add(p.get("id"), "post")
-    for v in paged("/%s/videos" % PAGE, {"fields": "id,created_time", "limit": "100"}, 2)[:MAX_VIDEOS]:
+        meta[p.get("id")] = (p.get("message") or "")[:400]
+    for v in paged("/%s/videos" % PAGE, {"fields": "id,created_time,description,permalink_url", "limit": "100"}, 2)[:MAX_VIDEOS]:
         add(v.get("id"), "video")
-    for v in paged("/%s/video_reels" % PAGE, {"fields": "id,created_time", "limit": "100"}, 2)[:MAX_REELS]:
+        meta[v.get("id")] = (v.get("description") or "")[:400]
+    for v in paged("/%s/video_reels" % PAGE, {"fields": "id,created_time,description", "limit": "100"}, 2)[:MAX_REELS]:
         add(v.get("id"), "reel")
+        meta[v.get("id")] = (v.get("description") or "")[:400]
     print("objects: %d" % len(objs))
 
     comments = []
@@ -97,6 +101,7 @@ def scan():
                 "message": (c.get("message") or "").strip(),
                 "permalink": c.get("permalink_url") or "",
                 "is_reply": bool((c.get("parent") or {}).get("id")),
+                "object_text": meta.get(oid, ""),
             })
         time.sleep(0.3)
 
