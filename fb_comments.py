@@ -221,6 +221,9 @@ def pick_reply(family, cid, name, state=None, commenter=None):
     return templates[idx], templates[idx].format(name=name)
 
 
+SOFT_ERRORS = []
+
+
 def api_get_soft(path, params, label=""):
     """طلب قراءة: لو فشل ميكسرش التشغيل، بيرجع {}."""
     params = dict(params)
@@ -232,9 +235,11 @@ def api_get_soft(path, params, label=""):
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", "replace")
         print("تحذير: مقدرتش أقرأ %s: %s" % (label or path, body[:200]))
+        SOFT_ERRORS.append("%s: %s" % (label or path, body[:160].replace(TOKEN, "***")))
         return {}
     except Exception as e:
         print("تحذير: مقدرتش أقرأ %s: %s" % (label or path, e))
+        SOFT_ERRORS.append("%s: %s" % (label or path, str(e)[:160]))
         return {}
 
 
@@ -248,17 +253,15 @@ def collect_objects(page_id):
             seen.add(obj_id)
             out.append((obj_id, kind, comments))
 
-    fields = "id,created_time,comments.order(reverse_chronological).limit(%d)" \
-             "{id,created_time,from,message,comments.limit(20)" \
-             "{id,created_time,from,message,comments.limit(10){id,from}}}" % COMMENTS_PER_POST
+    fields = "id,created_time"
 
     posts = api_get_soft("/" + page_id + "/posts", {"fields": fields, "limit": str(POSTS_TO_SCAN)}, "البوستات")
     for p in posts.get("data", []) or []:
-        add(p.get("id"), "post", (p.get("comments") or {}).get("data", []) or [])
+        add(p.get("id"), "post", None)
 
     videos = api_get_soft("/" + page_id + "/videos", {"fields": fields, "limit": str(POSTS_TO_SCAN)}, "الفيديوهات")
     for v in videos.get("data", []) or []:
-        add(v.get("id"), "video", (v.get("comments") or {}).get("data", []) or [])
+        add(v.get("id"), "video", None)
 
     reels = api_get_soft("/" + page_id + "/video_reels", {"fields": "id,created_time", "limit": str(POSTS_TO_SCAN)}, "الريلز")
     for v in reels.get("data", []) or []:
@@ -281,7 +284,7 @@ def flatten_comments(comments):
 def fetch_comments_for(obj_id):
     """التعليقات + الردود على التعليقات لكائن واحد."""
     data = api_get_soft("/" + obj_id + "/comments", {
-        "fields": "id,created_time,from,message,comments.limit(20){id,created_time,from,message,comments.limit(10){id,from}}",
+        "fields": "id,created_time,from{id,name},message,permalink_url,comments.limit(20){id,created_time,from{id,name},message}",
         "order": "reverse_chronological",
         "limit": str(COMMENTS_PER_POST),
     }, "تعليقات " + str(obj_id))
@@ -458,6 +461,12 @@ def main():
         else:
             lines.append("مفيش تعليقات محتاجة ردك دلوقتي.")
         lines.append("")
+        if SOFT_ERRORS:
+            lines.append("## أخطاء قراءة")
+            lines.append("")
+            for e in SOFT_ERRORS[:10]:
+                lines.append("- %s" % e)
+            lines.append("")
         with open(SKIPPED_FILE, "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")
 
