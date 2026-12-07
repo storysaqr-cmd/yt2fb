@@ -282,6 +282,7 @@ def flatten_comments(comments):
 
 
 FIRST_RAW = []
+DEBUG_LINES = []
 
 
 def fetch_comments_for(obj_id):
@@ -333,6 +334,7 @@ def main():
         # دايماً بنسأل على تعليقات كل بوست لوحده: الرد المدمج من /posts بيرجع فاضي
         # أحياناً وده كان بيخلي البرنامج يفتكر إن مفيش تعليقات أصلاً.
         comments_here = flatten_comments(fetch_comments_for(obj_id))
+        DEBUG_LINES.append("%s %s: %d" % (kind, obj_id, len(comments_here)))
         for c in comments_here:
             cid = c.get("id")
             if not cid:
@@ -465,6 +467,12 @@ def main():
         else:
             lines.append("مفيش تعليقات محتاجة ردك دلوقتي.")
         lines.append("")
+        if DEBUG_LINES:
+            lines.append("## لكل كائن (%d)" % len(DEBUG_LINES))
+            lines.append("")
+            for d in DEBUG_LINES[:60]:
+                lines.append("- %s" % d)
+            lines.append("")
         if FIRST_RAW:
             lines.append("## رد فيسبوك الخام (أول 3 كائنات)")
             lines.append("")
