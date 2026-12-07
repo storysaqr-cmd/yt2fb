@@ -281,12 +281,17 @@ def flatten_comments(comments):
     return out
 
 
+FIRST_RAW = []
+
+
 def fetch_comments_for(obj_id):
     """التعليقات + الردود على التعليقات لكائن واحد."""
     data = api_get_soft("/" + obj_id + "/comments", {
-        "fields": "id,created_time,from{id,name},message,permalink_url,comments.limit(20){id,created_time,from{id,name},message}",
-        "limit": str(COMMENTS_PER_POST),
+        "fields": "id,created_time,from{id,name},message,permalink_url,parent{id},comments.limit(100){from{id},created_time,message}",
+        "limit": "100",
     }, "تعليقات " + str(obj_id))
+    if len(FIRST_RAW) < 3:
+        FIRST_RAW.append("%s -> %s" % (obj_id, json.dumps(data, ensure_ascii=False)[:300]))
     out = []
     for c in data.get("data", []) or []:
         out.append(c)
@@ -460,6 +465,12 @@ def main():
         else:
             lines.append("مفيش تعليقات محتاجة ردك دلوقتي.")
         lines.append("")
+        if FIRST_RAW:
+            lines.append("## رد فيسبوك الخام (أول 3 كائنات)")
+            lines.append("")
+            for r in FIRST_RAW:
+                lines.append("- %s" % r.replace("`", "'"))
+            lines.append("")
         if SOFT_ERRORS:
             lines.append("## أخطاء قراءة")
             lines.append("")
