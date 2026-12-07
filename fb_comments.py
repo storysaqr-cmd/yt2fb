@@ -285,7 +285,6 @@ def fetch_comments_for(obj_id):
     """التعليقات + الردود على التعليقات لكائن واحد."""
     data = api_get_soft("/" + obj_id + "/comments", {
         "fields": "id,created_time,from{id,name},message,permalink_url,comments.limit(20){id,created_time,from{id,name},message}",
-        "order": "reverse_chronological",
         "limit": str(COMMENTS_PER_POST),
     }, "تعليقات " + str(obj_id))
     out = []
@@ -442,7 +441,7 @@ def main():
         lines = []
         lines.append("# تعليقات محتاجة رد منك بنفسك")
         lines.append("")
-        lines.append("آخر فحص: %s بتوقيت القاهرة" % datetime.now(CAIRO).strftime("%Y-%m-%d"))
+        lines.append("آخر فحص: %s بتوقيت القاهرة" % datetime.now(CAIRO).strftime("%Y-%m-%d %H:%M"))
         lines.append("")
         lines.append("الفحص شاف %d تعليق على %d بوست/فيديو/ريل على الصفحة." % (seen_comments, len(sources)))
         lines.append("رديت لوحدي النهاردة على %d، وإجمالي الردود من الأول %d، وفيه %d تعليق هيرد عليهم في التشغيلات الجاية."
