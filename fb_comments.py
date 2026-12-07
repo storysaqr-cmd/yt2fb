@@ -243,6 +243,25 @@ def api_get_soft(path, params, label=""):
         return {}
 
 
+def api_get_paged(path, params, max_pages, label=""):
+    """قراءة بصفحات: بترجع كل العناصر لحد max_pages صفحات."""
+    out, pages = [], 0
+    data = api_get_soft(path, params, label)
+    while True:
+        out.extend(data.get("data") or [])
+        nxt = (data.get("paging") or {}).get("next")
+        pages += 1
+        if not nxt or pages >= max_pages:
+            break
+        try:
+            with urllib.request.urlopen(nxt, timeout=30) as r:
+                data = json.loads(r.read().decode("utf-8"))
+        except Exception as e:
+            print("تحذير: صفحة %s: %s" % (label, str(e)[:120]))
+            break
+    return out
+
+
 def collect_objects(page_id):
     """كل حاجة على الصفحة مع تعليقاتها: بوستات + فيديوهات + ريلز."""
     out = []
@@ -254,18 +273,28 @@ def collect_objects(page_id):
             out.append((obj_id, kind, comments))
 
     fields = "id,created_time"
+    cutoff = datetime.now(CAIRO).timestamp() - LOOKBACK_DAYS * 86400
 
-    posts = api_get_soft("/" + page_id + "/posts", {"fields": fields, "limit": str(POSTS_TO_SCAN)}, "البوستات")
-    for p in posts.get("data", []) or []:
-        add(p.get("id"), "post", None)
+    def keep(obj):
+        try:
+            return parse_time(obj.get("created_time")).timestamp() >= cutoff
+        except Exception:
+            return True
 
-    videos = api_get_soft("/" + page_id + "/videos", {"fields": fields, "limit": str(POSTS_TO_SCAN)}, "الفيديوهات")
-    for v in videos.get("data", []) or []:
-        add(v.get("id"), "video", None)
+    posts = api_get_paged("/" + page_id + "/posts", {"fields": fields, "limit": "100"}, 3, "البوستات")
+    for p in posts:
+        if keep(p):
+            add(p.get("id"), "post", None)
 
-    reels = api_get_soft("/" + page_id + "/video_reels", {"fields": "id,created_time", "limit": str(POSTS_TO_SCAN)}, "الريلز")
-    for v in reels.get("data", []) or []:
-        add(v.get("id"), "reel", None)   # تعليقات الريل بتتجاب لوحدها
+    videos = api_get_paged("/" + page_id + "/videos", {"fields": fields, "limit": "100"}, 2, "الفيديوهات")
+    for v in videos:
+        if keep(v):
+            add(v.get("id"), "video", None)
+
+    reels = api_get_paged("/" + page_id + "/video_reels", {"fields": fields, "limit": "100"}, 3, "الريلز")
+    for v in reels:
+        if keep(v):
+            add(v.get("id"), "reel", None)   # تعليقات الريل بتتجاب لوحدها
 
     print("المصادر: %d بوست/فيديو/ريل." % len(out))
     return out
