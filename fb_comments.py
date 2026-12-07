@@ -496,18 +496,6 @@ def main():
         else:
             lines.append("مفيش تعليقات محتاجة ردك دلوقتي.")
         lines.append("")
-        if DEBUG_LINES:
-            lines.append("## لكل كائن (%d)" % len(DEBUG_LINES))
-            lines.append("")
-            for d in DEBUG_LINES[:60]:
-                lines.append("- %s" % d)
-            lines.append("")
-        if FIRST_RAW:
-            lines.append("## رد فيسبوك الخام (أول 3 كائنات)")
-            lines.append("")
-            for r in FIRST_RAW:
-                lines.append("- %s" % r.replace("`", "'"))
-            lines.append("")
         if SOFT_ERRORS:
             lines.append("## أخطاء قراءة")
             lines.append("")
