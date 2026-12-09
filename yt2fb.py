@@ -70,8 +70,31 @@ def is_upcoming(video_id):
     return ('"isUpcoming":true' in html) or ("LIVE_STREAM_OFFLINE" in html)
 
 
+def pick_hook(text):
+    """سطر الهوك اللي البوست بيبدأ بيه: جملة سؤال أو جملة فيها رقم صادم من الفيديو نفسه.
+    الترتيب: أول جملة لو سؤال أو فيها رقم، وإلا أول جملة فيها رقم (من أول 3 جمل)، وإلا أول جملة.
+    بترجع (الهوك، باقي النص من غير جملة الهوك)."""
+    text = " ".join(text.split())
+    sents = [x.strip() for x in re.split(r"(?<=[.!؟?])\s+", text) if x.strip()]
+    if not sents:
+        return "", text
+    num = re.compile(r"[0-9\u0660-\u0669]")
+    hook = None
+    if sents[0].endswith(("؟", "?")) or num.search(sents[0]):
+        hook = sents[0]
+    else:
+        for cand in sents[:3]:
+            if num.search(cand):
+                hook = cand
+                break
+    if hook is None:
+        hook = sents[0]
+    rest = text.replace(hook, "", 1).strip()
+    return hook, rest
+
+
 def fetch_summary(video_id, max_lines=2):
-    """أول سطرين من وصف الفيديو على يوتيوب (ملخص قصير) + الهاشتاجات زي ما هي."""
+    """هوك (سؤال/رقم) + باقي أول فقرة من وصف الفيديو + الهاشتاجات زي ما هي."""
     url = "https://www.youtube.com/watch?v=" + video_id
     try:
         req = urllib.request.Request(url, headers={
@@ -80,7 +103,7 @@ def fetch_summary(video_id, max_lines=2):
             html = r.read().decode("utf-8", "ignore")
     except Exception as e:
         print("   تحذير: تعذر قراءة وصف الفيديو:", video_id, e)
-        return "", ""
+        return "", "", ""
     m = re.search(r'attributedDescription":\{"content":"(.*?)","commandRuns"', html, re.S)
     desc = ""
     if m:
@@ -96,26 +119,33 @@ def fetch_summary(video_id, max_lines=2):
             except Exception:
                 desc = m2.group(1)
     paras = [p.strip() for p in re.split(r"\n\s*\n", desc) if p.strip()]
-    summary = ""
+    body = ""
     for p in paras:
         if p.startswith("#"):
             break
         if "http" in p or p.rstrip().endswith(":") or p.startswith("تابعنا"):
             continue
-        summary = " ".join(p.split())
+        body = " ".join(p.split())
         break
+    hook, rest = pick_hook(body)
+    summary = rest
     if len(summary) > 260:
         cut = summary[:260].rsplit(" ", 1)[0]
         summary = cut.rstrip("،,.") + "…"
+    if len(hook) > 180:
+        hook = hook[:180].rsplit(" ", 1)[0].rstrip("،,.") + "…"
     hashtags = " ".join(re.findall(r"#[^\s#]+", desc))
-    return summary, hashtags
+    return hook, summary, hashtags
 
 
 def build_message(cfg, v):
     # قالب واحد ثابت (أول قالب في config.json) - مفيش اختيار عشوائي
     t = cfg["templates"][0]
-    summary, hashtags = fetch_summary(v["id"])
-    msg = t.format(title=v["title"], summary=summary, hashtags=hashtags)
+    hook, summary, hashtags = fetch_summary(v["id"])
+    hook = (cfg.get("hooks") or {}).get(v["id"]) or hook
+    if not hook:
+        hook = v["title"]
+    msg = t.format(title=v["title"], hook=hook, summary=summary, hashtags=hashtags)
     return re.sub(r"\n{3,}", "\n\n", msg).strip()
 
 
