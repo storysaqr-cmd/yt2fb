@@ -202,7 +202,7 @@ def main():
     if top:
         L += ["## أعلى ٥ بوستات بالمشاهدات", ""]
         for r in top:
-            L.append("- %s — %s مشاهدة، تفاعل %s — %s" % (r["when"], r["views"], r["score"], r["text"][:60]))
+            L.append("- %s — %s مشاهدة، تفاعل %s — %s" % (r["dt"].strftime("%Y-%m-%d %H:%M"), r["views"], r["score"], r["text"][:60]))
         L.append("")
     if ERRORS:
         L += ["## متركات فشلت", ""] + ["- `%s`" % e.split(" ")[0] + " → " + " ".join(e.split(" ")[1:])[:120] for e in ERRORS[:6]] + [""]
