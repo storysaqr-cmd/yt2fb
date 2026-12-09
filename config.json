@@ -3,6 +3,6 @@
   "page_id": "1448230888369030",
   "delay_minutes": 0,
   "templates": [
-    "فيديو جديد على القناة: {title}\n\n{summary}\n\nإيه أول حاجة لفتت نظرك في الفيديو؟ قولي في التعليقات 👇\n\nتابعنا:\n▶️ يوتيوب (القناة): https://www.youtube.com/channel/UCzDdfYFhFN-mjRtsJvkHYbQ\n📸 انستجرام: https://www.instagram.com/foukall2367/\n🎵 تيك توك: https://www.tiktok.com/@story.saqr\n📌 بينترست: https://www.pinterest.com/storymostafa/\n📝 المدونة: https://ghazwat-history.blogspot.com\n\n{hashtags}\n\nعايز تنشر حكاياتك؟ منصة أيام بتفتحلك مساحة تكتب فيها وتوصل لناس بتحب التاريخ.\n🔗 أيام (دعوة): https://ayyam.com/login?mode=create&inv=104879\n\n🛍️ المتجر: https://payhip.com/GhazwatPublishing"
+    "{hook}\n\n{summary}\n\nإيه أول حاجة لفتت نظرك في الفيديو؟ قولي في التعليقات 👇\n\nتابعنا:\n▶️ يوتيوب (القناة): https://www.youtube.com/channel/UCzDdfYFhFN-mjRtsJvkHYbQ\n📸 انستجرام: https://www.instagram.com/foukall2367/\n🎵 تيك توك: https://www.tiktok.com/@story.saqr\n📌 بينترست: https://www.pinterest.com/storymostafa/\n📝 المدونة: https://ghazwat-history.blogspot.com\n\n{hashtags}\n\nعايز تنشر حكاياتك؟ منصة أيام بتفتحلك مساحة تكتب فيها وتوصل لناس بتحب التاريخ.\n🔗 أيام (دعوة): https://ayyam.com/login?mode=create&inv=104879\n\n🛍️ المتجر: https://payhip.com/GhazwatPublishing"
   ]
 }
