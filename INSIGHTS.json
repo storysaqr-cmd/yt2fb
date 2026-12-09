@@ -1,11 +1,18 @@
 {
- "generated": "2026-12-09 21:57 UTC",
+ "generated": "2026-12-09 22:07 UTC",
  "followers_count": 277,
  "fan_count": 277,
  "window_days": 14,
- "posts_analysed": 431,
+ "posts_analysed": 432,
  "daily": [],
  "by_kind": [
+  {
+   "kind": "صورة/ألبوم",
+   "posts": 132,
+   "avg_engagement": 1.27,
+   "avg_views": null,
+   "avg_shares": 0.23
+  },
   {
    "kind": "فيديو/ريل",
    "posts": 267,
@@ -14,11 +21,11 @@
    "avg_shares": 0.22
   },
   {
-   "kind": "صورة/ألبوم",
-   "posts": 131,
-   "avg_engagement": 1.27,
+   "kind": "شير/لينك",
+   "posts": 25,
+   "avg_engagement": 0.48,
    "avg_views": null,
-   "avg_shares": 0.23
+   "avg_shares": 0.16
   },
   {
    "kind": "نص",
@@ -26,13 +33,6 @@
    "avg_engagement": 0.25,
    "avg_views": null,
    "avg_shares": 0.0
-  },
-  {
-   "kind": "شير/لينك",
-   "posts": 25,
-   "avg_engagement": 0.48,
-   "avg_views": null,
-   "avg_shares": 0.16
   }
  ],
  "best_hours": [
@@ -85,8 +85,8 @@
   },
   {
    "weekday": "الخميس",
-   "avg_engagement": 1.25,
-   "posts": 24
+   "avg_engagement": 1.2,
+   "posts": 25
   },
   {
    "weekday": "الحد",
@@ -106,47 +106,52 @@
  ],
  "top_posts": [
   {
-   "views": null,
-   "engagement": 0,
+   "engagement": 37,
    "kind": "فيديو/ريل",
-   "when": "2026-12-09 23:04",
-   "text": "تفتكر الأسطول بيحمي حدود، ولا بيحمي ناس؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=",
-   "permalink": "https://www.facebook.com/reel/3386426841561078/"
+   "when": "2026-12-01 13:53",
+   "text": "إمبراطور بيزنطة جوّز بنته لسلطان عثماني... واستعان بجيشه في حرب أهلية!  أورخان غازي، تاني ",
+   "permalink": "https://www.facebook.com/reel/2058380031541974/"
   },
   {
-   "views": null,
-   "engagement": 0,
+   "engagement": 22,
    "kind": "فيديو/ريل",
-   "when": "2026-12-09 22:04",
-   "text": "إيه اللي بيخلي اسم واحد يتغير لما دولة تتبناه؟ 🤔  أيام: https://ayyam.com/login?mode=creat",
-   "permalink": "https://www.facebook.com/reel/29894739383549711/"
+   "when": "2026-11-24 21:29",
+   "text": "بامسي ليه 3 قبور؟! بامسي اتقتل غدر.. واللي قتله أقرب واحد ليه! تفتكر مين اللي قتله؟ اكتب ف",
+   "permalink": "https://www.facebook.com/reel/1123909513613640/"
   },
   {
-   "views": null,
-   "engagement": 0,
+   "engagement": 15,
    "kind": "صورة/ألبوم",
-   "when": "2026-12-09 22:03",
-   "text": "أكبر أسطول عثماني يتبعت للمحيط الهندي: وصل لسواحل الهند علشان يضرب البرتغاليين 🌊  حصار ديو",
-   "permalink": "https://www.facebook.com/122113104573528987/posts/122114668353528987"
+   "when": "2026-12-02 12:04",
+   "text": "أسطول عثماني ومصري كامل اتدمر في ساعات… في آخر معركة كبرى بالسفن الشراعية ⚓ في 20 أكتوبر 1",
+   "permalink": "https://www.facebook.com/122113104573528987/posts/122113106067528987"
   },
   {
-   "views": null,
-   "engagement": 0,
+   "engagement": 11,
    "kind": "فيديو/ريل",
-   "when": "2026-12-09 20:59",
-   "text": "لو مشيت في مدينة، تعرف من الحجر إنها كانت عثمانية؟ 🤔  أيام: https://ayyam.com/login?mode=c",
-   "permalink": "https://www.facebook.com/reel/2340534310014213/"
+   "when": "2026-12-01 00:36",
+   "text": "فيديو جديد على القناة: أرطغرل الحقيقي: الحقيقة اللي مفيش فيديو عربي قالها!",
+   "permalink": "https://www.facebook.com/122113104573528987/posts/122112794937528987"
   },
   {
-   "views": null,
-   "engagement": 0,
-   "kind": "صورة/ألبوم",
-   "when": "2026-12-09 20:03",
-   "text": "تلات أيام قتال متواصل، ما وقفوش حتى بالليل 🔥  معركة قوصوه الثانية وقعت في سهل قوصوه (كوسوف",
-   "permalink": "https://www.facebook.com/122113104573528987/posts/122114654265528987"
+   "engagement": 10,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-01 17:58",
+   "text": "سلطان هدّ القهاوي في إسطنبول... وقتل ناس بسبب الدخان!  مراد الرابع مسك الحكم سنة 1623 وعمر",
+   "permalink": "https://www.facebook.com/reel/2938376779878261/"
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-10 00:03",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أول هزيمة كبيرة في تاريخ العثمانيين ماحصلتش قدام جيش أقوى… حصلت لأن ١٨ ألف فارس سابوا قائد"
+  },
   {
    "when": "2026-12-09 23:04",
    "kind": "فيديو/ريل",
@@ -4459,6 +4464,6 @@
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfboJ4tQAeGDPWCtOLzs73M\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A2yiREEEXHGC81Oxn_uQFGC\"}}"
  ]
 }
