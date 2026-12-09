@@ -71,24 +71,14 @@ def is_upcoming(video_id):
 
 
 def pick_hook(text):
-    """سطر الهوك اللي البوست بيبدأ بيه: جملة سؤال أو جملة فيها رقم صادم من الفيديو نفسه.
-    الترتيب: أول جملة لو سؤال أو فيها رقم، وإلا أول جملة فيها رقم (من أول 3 جمل)، وإلا أول جملة.
-    بترجع (الهوك، باقي النص من غير جملة الهوك)."""
+    """سطر الهوك اللي البوست بيبدأ بيه: أول جملة فيها رقم من وصف الفيديو (زي ما اتقرر)،
+    ولو مفيش جملة فيها رقم بياخد أول جملة. بترجع (الهوك، باقي النص من غير جملة الهوك)."""
     text = " ".join(text.split())
     sents = [x.strip() for x in re.split(r"(?<=[.!؟?])\s+", text) if x.strip()]
     if not sents:
         return "", text
     num = re.compile(r"[0-9\u0660-\u0669]")
-    hook = None
-    if sents[0].endswith(("؟", "?")) or num.search(sents[0]):
-        hook = sents[0]
-    else:
-        for cand in sents[:3]:
-            if num.search(cand):
-                hook = cand
-                break
-    if hook is None:
-        hook = sents[0]
+    hook = next((x for x in sents if num.search(x)), sents[0])
     rest = text.replace(hook, "", 1).strip()
     return hook, rest
 
