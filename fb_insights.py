@@ -126,6 +126,10 @@ def main():
         for h, a, n in hours[:5]:
             L.append("- **%02d:00** — متوسط تفاعل %.1f على %d بوست" % (h, a, n))
         L.append("")
+    top_avg = hours[0][1] if hours else 0
+    if top_avg < 5:
+        L.append("خد بالك: التفاعل لكل بوست لسه صغير (حوالي %.1f في المتوسط)، فالفرق بين الساعات ممكن يكون صدفة مش قاعدة ثابتة. النتيجة تبقى أوضح لما التفاعل يزيد." % top_avg)
+        L.append("")
     if days:
         L.append("## أحسن أيام الأسبوع")
         L.append("")
@@ -141,14 +145,8 @@ def main():
         for m, t, d in reach:
             L.append("- %s: %d" % (names.get(m, m), t))
         L.append("")
-    if len(rows) < 20:
-        L.append("العدد صغير، فالنتيجة مش مؤكدة — محتاجين بوستات وتفاعل أكتر.")
-        L.append("")
     if ERRORS:
-        L.append("## ملاحظات")
-        L.append("")
-        for e in ERRORS[:4]:
-            L.append("- %s" % e[:120])
+        L.append("أرقام الوصول من فيسبوك (reach) مش متاحة للتوكن الحالي، فالحساب كله مبني على تفاعل البوستات نفسها.")
         L.append("")
     open("INSIGHTS.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("done: %d posts, %d hours, %d days" % (len(rows), len(hours), len(days)))
