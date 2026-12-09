@@ -154,14 +154,14 @@ def main():
                      "avg_views": avg([r["views"] for r in v]),
                      "avg_shares": avg([r["shares"] for r in v])}
                     for k, v in by_kind.items()),
-                   key=lambda x: -(x["avg_views"] or 0))
+                   key=lambda x: -(x["avg_engagement"] or 0))
     by_hour, by_day = {}, {}
     for r in rows:
         by_hour.setdefault(r["dt"].hour, []).append(r["score"])
         by_day.setdefault(r["dt"].weekday(), []).append(r["score"])
     hours = sorted(((h, avg(v), len(v)) for h, v in by_hour.items()), key=lambda x: (-x[1], -x[2]))[:6]
     days = sorted(((d, avg(v), len(v)) for d, v in by_day.items()), key=lambda x: (-x[1], -x[2]))
-    top = sorted(rows, key=lambda r: -(r["views"] or 0))[:5]
+    top = sorted(rows, key=lambda r: -(r["score"] or 0))[:5]
 
     out = {"generated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
            "followers_count": page.get("followers_count"), "fan_count": page.get("fan_count"),
@@ -169,7 +169,7 @@ def main():
            "daily": daily, "by_kind": kinds,
            "best_hours": [{"hour": h, "avg_engagement": a, "posts": n} for h, a, n in hours],
            "best_days": [{"weekday": AR_DAYS[d], "avg_engagement": a, "posts": n} for d, a, n in days],
-           "top_posts": [{"views": r["views"], "engagement": r["score"], "kind": r["kind"],
+           "top_posts": [{"engagement": r["score"], "kind": r["kind"],
                           "when": r["dt"].strftime("%Y-%m-%d %H:%M"), "text": r["text"],
                           "permalink": r["permalink"]} for r in top],
            "posts": [{"when": r["dt"].strftime("%Y-%m-%d %H:%M"), "kind": r["kind"],
@@ -191,18 +191,18 @@ def main():
                                                      d["engagements"] if d["engagements"] is not None else "-"))
         L.append("")
     if kinds:
-        L += ["## نوع البوست", "", "| النوع | بوستات | متوسط مشاهدات | متوسط تفاعل | متوسط شير |", "|---|---|---|---|---|"]
+        L += ["## نوع البوست", "", "| النوع | بوستات | متوسط تفاعل | متوسط شير |", "|---|---|---|---|"]
         for k in kinds:
-            L.append("| %s | %d | %s | %s | %s |" % (k["kind"], k["posts"], k["avg_views"], k["avg_engagement"], k["avg_shares"]))
+            L.append("| %s | %d | %s | %s |" % (k["kind"], k["posts"], k["avg_engagement"], k["avg_shares"]))
         L.append("")
     if hours:
         L += ["## أحسن ساعات", ""] + ["- **%02d:00** — متوسط تفاعل %s على %d بوست" % (h, a, n) for h, a, n in hours] + [""]
     if days:
         L += ["## أحسن أيام", ""] + ["- **%s** — متوسط تفاعل %s على %d بوست" % (AR_DAYS[d], a, n) for d, a, n in days[:5]] + [""]
     if top:
-        L += ["## أعلى ٥ بوستات بالمشاهدات", ""]
+        L += ["## أعلى ٥ بوستات بالتفاعل", ""]
         for r in top:
-            L.append("- %s — %s مشاهدة، تفاعل %s — %s" % (r["dt"].strftime("%Y-%m-%d %H:%M"), r["views"], r["score"], r["text"][:60]))
+            L.append("- %s — تفاعل %s — %s" % (r["dt"].strftime("%Y-%m-%d %H:%M"), r["score"], r["text"][:60]))
         L.append("")
     if ERRORS:
         L += ["## متركات فشلت", ""] + ["- `%s`" % e.split(" ")[0] + " → " + " ".join(e.split(" ")[1:])[:120] for e in ERRORS[:6]] + [""]
