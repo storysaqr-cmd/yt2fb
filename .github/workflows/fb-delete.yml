@@ -11,10 +11,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: delete page posts for listed video ids
+      - name: delete old-template page posts for listed video ids
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-          VIDS: "rpP8kGNPEU4"
+          VIDS: "FcZf3Lz3EIU,ceLDA7LZ3ng,S9dCzazNOLw"
         run: |
           cat > /tmp/del.py <<'PYEOF'
           import json, os, urllib.request, urllib.error
@@ -31,15 +31,22 @@ jobs:
               print("GRAPH ERROR", e.code, e.read().decode().replace(TOKEN, "***"))
               raise SystemExit(1)
           print("posts scanned:", len(feed.get("data", [])))
+          OLD_MARK = "- يوتيوب (القناة)"
+          deleted = 0
           for p in feed.get("data", []):
               blob = json.dumps(p, ensure_ascii=False)
+              msg = p.get("message", "") or ""
+              if OLD_MARK not in msg:
+                  continue
               if not any(v in blob for v in vids):
                   continue
               try:
                   req = urllib.request.Request("%s/%s?access_token=%s" % (GRAPH, p["id"], TOKEN), method="DELETE")
                   urllib.request.urlopen(req, timeout=30).read()
+                  deleted += 1
                   print("DELETED", p["id"], p.get("created_time", ""))
               except Exception as e:
                   print("FAILED", p["id"], e)
+          print("total deleted:", deleted)
           PYEOF
           python3 /tmp/del.py
