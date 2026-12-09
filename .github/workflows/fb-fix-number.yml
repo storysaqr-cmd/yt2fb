@@ -20,7 +20,7 @@ jobs:
       - name: fix
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-          DRY_RUN: "0"
+          DRY_RUN: "1"
         run: |
           cat > /tmp/fixnum.py <<'PYEOF'
           import json, os, time, urllib.request, urllib.parse, urllib.error
