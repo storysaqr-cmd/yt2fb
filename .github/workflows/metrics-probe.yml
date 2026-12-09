@@ -128,6 +128,18 @@ jobs:
                   lines.append("| %s | %s | %s | %s | %s | %s |" % (m, verdict, combo, n, sample, notes))
           lines.append("")
 
+          okm, perms = call("/me/permissions", {})
+          lines += ["", "## صلاحيات التوكن", ""]
+          if okm:
+              got = [p for p in (perms.get("data") or []) if p.get("status") == "granted"]
+              lines.append("عدد الصلاحيات الممنوحة: %d" % len(got))
+              for p in got:
+                  lines.append("- %s" % p.get("permission"))
+          else:
+              lines.append("- فشل جلب الصلاحيات: " + clean(perms))
+          okme, me = call("/me", {"fields": "id,name"})
+          lines += ["", "التوكن بيخص: %s" % (clean(me) if okme else clean(me)), ""]
+
           open("METRICS_PROBE.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
           print("\n".join(lines))
           PYEOF
