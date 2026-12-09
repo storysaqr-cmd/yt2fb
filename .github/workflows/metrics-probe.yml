@@ -1,0 +1,129 @@
+name: metrics-probe
+
+on:
+  push:
+    paths:
+      - ".github/workflows/metrics-probe.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: probe
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          cat > /tmp/probe.py <<'PYEOF'
+          import json, os, urllib.request, urllib.parse, urllib.error
+          from datetime import datetime, timedelta, timezone
+
+          API = "https://graph.facebook.com/v23.0"
+          TOKEN = (os.environ.get("FB_PAGE_TOKEN") or "").strip()
+          PAGE = json.load(open("config.json", encoding="utf-8"))["page_id"]
+
+
+          def call(path, params):
+              p = dict(params)
+              p["access_token"] = TOKEN
+              url = API + path + "?" + urllib.parse.urlencode(p)
+              try:
+                  with urllib.request.urlopen(url, timeout=45) as r:
+                      return True, json.loads(r.read().decode("utf-8"))
+              except urllib.error.HTTPError as e:
+                  body = e.read().decode("utf-8", "replace")
+                  try:
+                      j = json.loads(body)
+                      err = j.get("error") or {}
+                      return False, "code=%s %s" % (err.get("code"), (err.get("message") or "")[:160])
+                  except Exception:
+                      return False, body[:160]
+              except Exception as e:
+                  return False, str(e)[:160]
+
+
+          def numbers(res):
+              out = []
+              for item in (res.get("data") or []):
+                  for v in (item.get("values") or []):
+                      val = v.get("value")
+                      if isinstance(val, (int, float)):
+                          out.append(val)
+                      elif isinstance(val, dict) and val:
+                          out.append(val)
+              return out
+
+
+          def clean(s):
+              return str(s).replace("|", "/").replace("\n", " ")[:150]
+
+
+          now = datetime.now(timezone.utc)
+          since = int((now - timedelta(days=28)).timestamp())
+          until = int(now.timestamp())
+
+          lines = ["# تجربة أسماء المتركات", "", "وقت التشغيل: " + now.strftime("%Y-%m-%d %H:%M UTC"), ""]
+
+          ok, page = call("/%s" % PAGE, {"fields": "name,followers_count,fan_count"})
+          lines.append("الصفحة: %s (id %s) — followers=%s" % (
+              page.get("name") if ok else "?", PAGE, page.get("followers_count") if ok else "?"))
+          lines.append("")
+
+          okp, posts = call("/%s/posts" % PAGE, {"fields": "id,created_time,message", "limit": "1"})
+          post_id = posts["data"][0]["id"] if (okp and (posts.get("data") or [])) else None
+          lines.append("البوست المستخدم: %s" % (post_id or "مفيش"))
+          lines.append("")
+
+          PAGE_METRICS = ["page_media_view", "page_total_media_view_unique", "page_daily_follows",
+                          "page_follows", "page_post_engagements", "page_views_total", "page_impressions_unique"]
+          POST_METRICS = ["post_media_view", "post_impressions_unique", "post_reactions_by_type_total"]
+
+          page_bases = [
+              ("period=day,date_preset=last_28d", {"period": "day", "date_preset": "last_28d"}),
+              ("period=day,since/until", {"period": "day", "since": str(since), "until": str(until)}),
+          ]
+          post_bases = [
+              ("period=lifetime", {"period": "lifetime"}),
+              ("period=day,since/until", {"period": "day", "since": str(since), "until": str(until)}),
+          ]
+
+          def probe(path, metric, bases):
+              for label, params in bases:
+                  p = dict(params)
+                  p["metric"] = metric
+                  ok2, res = call(path, p)
+                  if ok2:
+                      vals = numbers(res)
+                      return label, "OK", "قيم %d | %s" % (len(vals), clean(vals[:3]))
+              return label, "FAIL", clean(res)
+
+          lines += ["## متركات الصفحة", "", "| المتركس | الطريقة | النتيجة | تفاصيل |", "|---|---|---|---|"]
+          for m in PAGE_METRICS:
+              label, st, detail = probe("/%s/insights" % PAGE, m, page_bases)
+              lines.append("| %s | %s | %s | %s |" % (m, label, st, detail))
+          lines.append("")
+
+          lines += ["## متركات البوست", "", "| المتركس | الطريقة | النتيجة | تفاصيل |", "|---|---|---|---|"]
+          if post_id:
+              for m in POST_METRICS:
+                  label, st, detail = probe("/%s/insights" % post_id, m, post_bases)
+                  lines.append("| %s | %s | %s | %s |" % (m, label, st, detail))
+          lines.append("")
+
+          open("METRICS_PROBE.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
+          print("\n".join(lines))
+          PYEOF
+          python3 /tmp/probe.py
+      - name: save
+        run: |
+          git config user.name "metrics-probe"
+          git config user.email "metrics-probe@users.noreply.github.com"
+          git add METRICS_PROBE.md
+          git diff --cached --quiet || (git commit -m "metrics probe" && git pull --rebase --autostash && git push)
