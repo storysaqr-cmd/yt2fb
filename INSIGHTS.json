@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 11:08 UTC",
+ "generated": "2026-12-09 11:10 UTC",
  "followers_count": 274,
  "fan_count": 274,
  "posts_analysed": 300,
@@ -74,9 +74,9 @@
  ],
  "page_insights": [],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVfufaakEV1i5OEihdw2xk4\"}}",
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ADxCykguv6-R1RiT-B8YzzC\"}}",
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARgapA7KkEcftWG_c1p8jnK\"}}",
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOYqPzFgFXMb1o-DUng1psx\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Acu_drk00UpzAbbTz1DI7f2\"}}",
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZRkOQy3II95f2_8uj_UaCV\"}}",
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AAQWW4_hxUrVDZZ2137pbUn\"}}",
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AjLSrgUAGjMCtY1ZWmrHHsg\"}}"
  ]
 }
