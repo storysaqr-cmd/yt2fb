@@ -94,15 +94,16 @@ def main():
     hours = sorted(((h, avg(v), len(v)) for h, v in by_hour.items()), key=lambda x: (-x[1], -x[2]))
     days = sorted(((d, avg(v), len(v)) for d, v in by_day.items()), key=lambda x: (-x[1], -x[2]))
 
-    ins = get("/%s/insights" % PAGE, {
-        "metric": "page_post_engagements,page_impressions_unique,page_engaged_users",
-        "period": "day", "date_preset": "last_28d"})
     reach = []
-    for item in ins.get("data") or []:
-        name = item.get("name")
-        vals = (item.get("values") or [])
-        total = sum((v.get("value") or 0) for v in vals if isinstance(v.get("value"), (int, float)))
-        reach.append((name, total, len(vals)))
+    for metric in ("page_post_engagements", "page_impressions", "page_impressions_unique",
+                   "page_engaged_users", "page_views_total", "page_fans"):
+        ins = get("/%s/insights" % PAGE, {"metric": metric, "period": "day",
+                                          "date_preset": "last_28d"})
+        for item in ins.get("data") or []:
+            vals = (item.get("values") or [])
+            total = sum((v.get("value") or 0) for v in vals if isinstance(v.get("value"), (int, float)))
+            if vals:
+                reach.append((item.get("name") or metric, total, len(vals)))
 
     out = {"generated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
            "followers_count": page.get("followers_count"),
@@ -140,11 +141,14 @@ def main():
         for m, t, d in reach:
             L.append("- %s: %d" % (names.get(m, m), t))
         L.append("")
+    if len(rows) < 20:
+        L.append("العدد صغير، فالنتيجة مش مؤكدة — محتاجين بوستات وتفاعل أكتر.")
+        L.append("")
     if ERRORS:
         L.append("## ملاحظات")
         L.append("")
-        for e in ERRORS[:6]:
-            L.append("- %s" % e)
+        for e in ERRORS[:4]:
+            L.append("- %s" % e[:120])
         L.append("")
     open("INSIGHTS.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("done: %d posts, %d hours, %d days" % (len(rows), len(hours), len(days)))
