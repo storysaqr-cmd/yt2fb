@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09 11:05 UTC",
+ "generated": "2026-12-09 11:08 UTC",
  "followers_count": 274,
  "fan_count": 274,
  "posts_analysed": 300,
@@ -38,8 +38,8 @@
  "best_days": [
   {
    "weekday": "الأربع",
-   "avg_engagement": 1.5,
-   "posts": 44
+   "avg_engagement": 1.47,
+   "posts": 45
   },
   {
    "weekday": "الجمعة",
@@ -58,8 +58,8 @@
   },
   {
    "weekday": "التلات",
-   "avg_engagement": 0.35,
-   "posts": 78
+   "avg_engagement": 0.3,
+   "posts": 77
   },
   {
    "weekday": "الاتنين",
@@ -74,6 +74,9 @@
  ],
  "page_insights": [],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ACVNUHyFA3n2sqdz5bmrWGC\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVfufaakEV1i5OEihdw2xk4\"}}",
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ADxCykguv6-R1RiT-B8YzzC\"}}",
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARgapA7KkEcftWG_c1p8jnK\"}}",
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AOYqPzFgFXMb1o-DUng1psx\"}}"
  ]
 }

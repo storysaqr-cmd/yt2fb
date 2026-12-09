@@ -1,6 +1,6 @@
 # أحسن أوقات النشر على صفحة غزوات
 
-آخر تحديث: 2026-12-09 13:05 بتوقيت القاهرة
+آخر تحديث: 2026-12-09 13:08 بتوقيت القاهرة
 
 المتابعين: 274
 البوستات اللي اتحللت: 300
@@ -16,12 +16,15 @@
 
 ## أحسن أيام الأسبوع
 
-- **الأربع** — متوسط تفاعل 1.5 على 44 بوست
+- **الأربع** — متوسط تفاعل 1.5 على 45 بوست
 - **الجمعة** — متوسط تفاعل 0.6 على 37 بوست
 - **الحد** — متوسط تفاعل 0.5 على 37 بوست
 - **الخميس** — متوسط تفاعل 0.5 على 13 بوست
 
 ## ملاحظات
 
-- /1448230888369030/insights 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"ACVNUHyFA3n2sqdz5bmrWGC"}}
+- /1448230888369030/insights 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthExcep
+- /1448230888369030/insights 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthExcep
+- /1448230888369030/insights 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthExcep
+- /1448230888369030/insights 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthExcep
 
