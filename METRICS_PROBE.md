@@ -1,8 +1,8 @@
 # تجربة أسماء المتركات (محاولة تانية)
 
-وقت التشغيل: 2026-12-09 22:02 UTC
+وقت التشغيل: 2026-12-09 22:04 UTC
 الصفحة: ghazwat (id 1448230888369030) — متابعين 277
-البوست: 1448230888369030_122114677869528987
+البوست: 1448230888369030_122114684199528987
 
 ## متركات الصفحة
 
@@ -23,4 +23,11 @@
 | post_media_view | فاضي | - | 0 | - | lifetime: 0 قيم | day+since/until: 0 قيم |
 | post_impressions_unique | فاضي | - | 0 | - | lifetime: #100 (#100) The value must be a valid insights metric | day+since/until: #100 (#100) The value must be a valid insights metric |
 | post_reactions_by_type_total | فاضي | - | 0 | - | lifetime: 0 قيم | day+since/until: 0 قيم |
+
+
+## صلاحيات التوكن
+
+- فشل جلب الصلاحيات: #100 (#100) Tried accessing nonexisting field (permissions)
+
+التوكن بيخص: {'id': '1448230888369030', 'name': 'ghazwat'}
 
