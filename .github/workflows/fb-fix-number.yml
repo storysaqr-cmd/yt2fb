@@ -1,0 +1,132 @@
+name: fb-fix-number
+
+on:
+  push:
+    paths:
+      - ".github/workflows/fb-fix-number.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: fix
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          DRY_RUN: "1"
+        run: |
+          cat > /tmp/fixnum.py <<'PYEOF'
+          import json, os, time, urllib.request, urllib.parse, urllib.error
+          from datetime import datetime, timezone
+
+          API = "https://graph.facebook.com/v23.0"
+          TOKEN = (os.environ.get("FB_PAGE_TOKEN") or "").strip()
+          PAGE = json.load(open("config.json", encoding="utf-8"))["page_id"]
+          WRONG = "16508702892"
+          RIGHT = "201552488196"
+          DRY = os.environ.get("DRY_RUN", "1").strip() == "1"
+
+
+          def get(path, params=None):
+              p = dict(params or {})
+              p["access_token"] = TOKEN
+              url = API + path + "?" + urllib.parse.urlencode(p)
+              try:
+                  with urllib.request.urlopen(url, timeout=45) as r:
+                      return True, json.loads(r.read().decode("utf-8"))
+              except urllib.error.HTTPError as e:
+                  return False, e.read().decode("utf-8", "replace")[:200]
+              except Exception as e:
+                  return False, str(e)[:200]
+
+
+          def post(path, fields):
+              f = dict(fields)
+              f["access_token"] = TOKEN
+              data = urllib.parse.urlencode(f).encode()
+              for attempt in range(3):
+                  try:
+                      req = urllib.request.Request(API + path, data=data, method="POST")
+                      with urllib.request.urlopen(req, timeout=45) as r:
+                          return True, json.loads(r.read().decode("utf-8"))
+                  except urllib.error.HTTPError as e:
+                      body = e.read().decode("utf-8", "replace")
+                      if e.code in (429, 500, 503) or "reduce the amount" in body:
+                          time.sleep(20)
+                          continue
+                      return False, body[:200]
+                  except Exception as e:
+                      return False, str(e)[:200]
+              return False, "retries exhausted"
+
+
+          def clean(s):
+              return str(s).replace("|", "/").replace("\n", " ")[:110]
+
+
+          posts = []
+          ok, data = get("/%s/posts" % PAGE, {"fields": "id,message,created_time,permalink_url", "limit": "100"})
+          pages = 0
+          while ok:
+              posts.extend(data.get("data") or [])
+              pages += 1
+              nxt = (data.get("paging") or {}).get("next")
+              if not nxt or pages > 40:
+                  break
+              try:
+                  with urllib.request.urlopen(nxt, timeout=45) as r:
+                      data = json.loads(r.read().decode("utf-8"))
+              except Exception as e:
+                  print("paging stop:", e)
+                  break
+
+          hits = []
+          for p in posts:
+              msg = p.get("message") or ""
+              if WRONG in msg:
+                  hits.append(p)
+
+          lines = ["# تصحيح رقم الواتساب في بوستات صفحة غزوات", "",
+                   "وقت التشغيل: " + datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+                   "الوضع: " + ("تجربة بدون تعديل" if DRY else "تعديل فعلي"),
+                   "الرقم الغلط: " + WRONG + " | الرقم الصح: " + RIGHT, "",
+                   "- بوستات اتفحصت: %d" % len(posts),
+                   "- بوستات فيها الرقم الغلط: %d" % len(hits), ""]
+
+          if hits:
+              lines += ["| البوست | التاريخ | عدد مرات الرقم | لينك | النتيجة |", "|---|---|---|---|---|"]
+          for p in hits:
+              msg = p.get("message") or ""
+              n = msg.count(WRONG)
+              result = "متعدلش (تجربة)"
+              if not DRY:
+                  new = msg.replace(WRONG, RIGHT)
+                  ok2, res = post("/%s" % p["id"], {"message": new})
+                  if ok2:
+                      ok3, chk = get("/%s" % p["id"], {"fields": "message"})
+                      fixed = ok3 and (WRONG not in (chk.get("message") or "")) and (RIGHT in (chk.get("message") or ""))
+                      result = "اتعدل ✅" if fixed else "اتعدل بس التأكيد مش مظبوط"
+                  else:
+                      result = "فشل: " + clean(res)
+                  time.sleep(2)
+              lines.append("| %s | %s | %d | %s | %s |" % (
+                  p["id"], (p.get("created_time") or "")[:10], n, p.get("permalink_url") or "-", result))
+
+          lines.append("")
+          open("NUMBER_FIX.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
+          print("\n".join(lines))
+          PYEOF
+          python3 /tmp/fixnum.py
+      - name: save
+        run: |
+          git config user.name "fb-fix-number"
+          git config user.email "fb-fix-number@users.noreply.github.com"
+          git add NUMBER_FIX.md
+          git diff --cached --quiet || (git commit -m "number fix report" && git pull --rebase --autostash && git push)
