@@ -146,6 +146,16 @@ jobs:
           if not text:
               fail("نص البوست فاضي")
 
+          # حماية: منع نشر أي بوست فيه كلام بيع أو أسعار على صفحة التاريخ
+          BLOCK_WORDS = ["جنيه", "دوبيزل", "للطلب", "فودافون كاش", "عرض خدمات", "سعر"]
+          hay = (text + "\n" + body).lower()
+          hits = [w for w in BLOCK_WORDS if w in hay]
+          if hits:
+              comment("البوست مرفوض ❌\nالنص فيه كلمات بيع أو أسعار: " + "، ".join(hits) + "\nالصفحة تاريخ بس، ومفيش نشر.")
+              close_issue()
+              print("REJECTED:", hits)
+              sys.exit(0)
+
           no_image = cmt.strip().startswith("انشر بدون صورة")
           for line in cmt.splitlines():
               line = line.strip()
