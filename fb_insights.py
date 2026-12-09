@@ -132,12 +132,7 @@ def main():
         except Exception:
             continue
         s, rx, cm, sh = score(p)
-        ins = get("/%s/insights" % p["id"], {"metric": "post_media_view", "period": "lifetime"})
         pv = None
-        for item in ins.get("data") or []:
-            for v in item.get("values") or []:
-                if isinstance(v.get("value"), (int, float)):
-                    pv = v["value"]
         rows.append({"dt": dt, "id": p.get("id"), "kind": kind_of(p), "score": s,
                      "reactions": rx, "comments": cm, "shares": sh, "views": pv,
                      "text": (p.get("message") or "").replace("\n", " ")[:90],
