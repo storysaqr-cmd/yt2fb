@@ -1,0 +1,79 @@
+{
+ "generated": "2026-12-09 11:05 UTC",
+ "followers_count": 274,
+ "fan_count": 274,
+ "posts_analysed": 300,
+ "best_hours": [
+  {
+   "hour": 12,
+   "avg_engagement": 1.31,
+   "posts": 16
+  },
+  {
+   "hour": 9,
+   "avg_engagement": 1.29,
+   "posts": 7
+  },
+  {
+   "hour": 20,
+   "avg_engagement": 1.06,
+   "posts": 17
+  },
+  {
+   "hour": 17,
+   "avg_engagement": 1.0,
+   "posts": 11
+  },
+  {
+   "hour": 23,
+   "avg_engagement": 1.0,
+   "posts": 7
+  },
+  {
+   "hour": 5,
+   "avg_engagement": 1.0,
+   "posts": 5
+  }
+ ],
+ "best_days": [
+  {
+   "weekday": "الأربع",
+   "avg_engagement": 1.5,
+   "posts": 44
+  },
+  {
+   "weekday": "الجمعة",
+   "avg_engagement": 0.62,
+   "posts": 37
+  },
+  {
+   "weekday": "الحد",
+   "avg_engagement": 0.46,
+   "posts": 37
+  },
+  {
+   "weekday": "الخميس",
+   "avg_engagement": 0.46,
+   "posts": 13
+  },
+  {
+   "weekday": "التلات",
+   "avg_engagement": 0.35,
+   "posts": 78
+  },
+  {
+   "weekday": "الاتنين",
+   "avg_engagement": 0.24,
+   "posts": 49
+  },
+  {
+   "weekday": "السبت",
+   "avg_engagement": 0.24,
+   "posts": 42
+  }
+ ],
+ "page_insights": [],
+ "errors": [
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ACVNUHyFA3n2sqdz5bmrWGC\"}}"
+ ]
+}
