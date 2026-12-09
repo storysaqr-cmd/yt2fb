@@ -8,14 +8,15 @@
   python yt2fb.py run --dry  (أو: تشغيل --تجربة)  تجربة بدون نشر فعلي
   python yt2fb.py latest     (أو: اخر)  ينشر آخر فيديو مرة واحدة (للتجربة الأولى)
 """
-import json, os, random, sys, time, urllib.request, urllib.parse, urllib.error
+import json, os, random, re, sys, time, urllib.request, urllib.parse, urllib.error
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(sys.executable) if getattr(sys, "frozen", False) else os.path.dirname(os.path.abspath(__file__))
 CONFIG = os.path.join(HERE, "config.json")
 STATE = os.path.join(HERE, "state.json")
 GRAPH = "https://graph.facebook.com/v21.0"
-NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
+NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+      "media": "http://search.yahoo.com/mrss/"}
 
 
 def load_json(path, default):
@@ -69,9 +70,53 @@ def is_upcoming(video_id):
     return ('"isUpcoming":true' in html) or ("LIVE_STREAM_OFFLINE" in html)
 
 
+def fetch_summary(video_id, max_lines=2):
+    """أول سطرين من وصف الفيديو على يوتيوب (ملخص قصير) + الهاشتاجات زي ما هي."""
+    url = "https://www.youtube.com/watch?v=" + video_id
+    try:
+        req = urllib.request.Request(url, headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            html = r.read().decode("utf-8", "ignore")
+    except Exception as e:
+        print("   تحذير: تعذر قراءة وصف الفيديو:", video_id, e)
+        return "", ""
+    m = re.search(r'attributedDescription":\{"content":"(.*?)","commandRuns"', html, re.S)
+    desc = ""
+    if m:
+        try:
+            desc = json.loads('"' + m.group(1) + '"')
+        except Exception:
+            desc = m.group(1)
+    if not desc:
+        m2 = re.search(r'"shortDescription":"(.*?)","', html, re.S)
+        if m2:
+            try:
+                desc = json.loads('"' + m2.group(1) + '"')
+            except Exception:
+                desc = m2.group(1)
+    paras = [p.strip() for p in re.split(r"\n\s*\n", desc) if p.strip()]
+    summary = ""
+    for p in paras:
+        if p.startswith("#"):
+            break
+        if "http" in p or p.rstrip().endswith(":") or p.startswith("تابعنا"):
+            continue
+        summary = " ".join(p.split())
+        break
+    if len(summary) > 260:
+        cut = summary[:260].rsplit(" ", 1)[0]
+        summary = cut.rstrip("،,.") + "…"
+    hashtags = " ".join(re.findall(r"#[^\s#]+", desc))
+    return summary, hashtags
+
+
 def build_message(cfg, v):
-    t = random.choice(cfg["templates"])
-    return t.format(title=v["title"])
+    # قالب واحد ثابت (أول قالب في config.json) - مفيش اختيار عشوائي
+    t = cfg["templates"][0]
+    summary, hashtags = fetch_summary(v["id"])
+    msg = t.format(title=v["title"], summary=summary, hashtags=hashtags)
+    return re.sub(r"\n{3,}", "\n\n", msg).strip()
 
 
 def post_video(cfg, v, dry):
