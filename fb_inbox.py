@@ -120,8 +120,11 @@ def scan():
     DIAG["tagged_raw"] = len(mentions)
 
     comments.sort(key=lambda c: c.get("created_time") or "", reverse=True)
+    pageinfo = get("/%s" % PAGE, {"fields": "followers_count,fan_count,name"})
     out = {"generated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
            "page": PAGE,
+           "followers_count": pageinfo.get("followers_count"),
+           "fan_count": pageinfo.get("fan_count"),
            "objects_scanned": len(objs),
            "unreplied_count": len(comments),
            "unreplied": comments[:STORE_LIMIT],
