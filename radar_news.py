@@ -18,7 +18,7 @@ try:
     CAIRO = ZoneInfo("Africa/Cairo")
 except Exception:
     CAIRO = timezone(timedelta(hours=2))       # مصر UTC+2
-DAILY_CAP = 14                                 # أقصى عدد بوستات في اليوم
+DAILY_CAP = 40                                 # أقصى عدد بوستات في اليوم
 MIN_GAP_MIN = 25                               # أقل فاصل بين بوستين
 KEEP_HOURS = 72                                # مدة الاحتفاظ بالعناوين لمنع التكرار
 
