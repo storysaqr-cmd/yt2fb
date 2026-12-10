@@ -1,12 +1,23 @@
 # أرقام صفحة غزوات — dump لكل بوست على حدة
 
-آخر تحديث: 2026-12-10 22:50 بتوقيت القاهرة
+آخر تحديث: 2026-12-10 22:53 بتوقيت القاهرة
 
 - الصفحة: ghazwat (id 1448230888369030)
 - المتابعين: 315
 - عدد البوستات/الفيديوهات/الريلز في آخر ١٤ يوم: 433
 - المشاهدات لكل بوست: مش متاحة للتوكن (الـAPI رجّع فاضي أو #100 لكل متركس البوست)
 - الوصول الفريد لكل بوست: مش متاح للتوكن
+
+## الإجمالي بالنوع (نفس الفترة)
+
+| النوع | عدد | ريأكشنز | كومنتات | شير |
+|---|---|---|---|---|
+| video/reel | 271 | 47 | 18 | 49 |
+| photo | 129 | 25 | 4 | 29 |
+| link | 25 | 0 | 0 | 4 |
+| text | 8 | 3 | 0 | 0 |
+
+## كل بوست على حدة
 
 | النوع | وقت النشر (القاهرة) | أول ٤٠ حرف | مشاهدات | وصول فريد | ريأكشنز | كومنتات | شير | لينك |
 |---|---|---|---|---|---|---|---|---|
@@ -446,9 +457,6 @@
 
 ## أخطاء الـAPI
 
-- `/1448230888369030_122114870679528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"AcH2HESFyEIFeDrrWTGEH-p"}}`
-- `/1448230888369030_122114870679528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"A39FWQ__BTOurcs9I2lnMwG"}}`
-- `/1448230888369030_122114859195528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"AqULIeZMV0LYK60EsiYqcIw"}}`
-- `/1448230888369030_122114859195528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"AKsHCtNG4LGMuyDQfNhpzbx"}}`
-- `/1448230888369030_122114849919528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"ALamtlZYXZ8U6ftSgP7YGcq"}}`
-- `/1448230888369030_122114849919528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"AyFyMufIl07smKCIvDEs1M-"}}`
+- `/1448230888369030_122114870679528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"AfIrEOv8JPb-wn-L4ITUQEu"}}`
+- `/1448230888369030_122114859195528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"A9aapGMBNdNAWcVOwMAWAsC"}}`
+- `/1448230888369030_122114849919528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"AErH8S5nxLiRuCoV8rosXhx"}}`
