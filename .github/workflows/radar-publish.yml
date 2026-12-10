@@ -151,6 +151,16 @@ jobs:
                   if cand.startswith("http"):
                       img = cand
 
+          # لينكات المصادر بتتحول لأول كومنت — الوصول أهم
+          srcs = []
+          mt = re.search(r"\n\s*(?:المصادر|المصدر)\s*:?\s*\n((?:\s*https?://\S+\s*\n?)+)", text)
+          if mt:
+              srcs = re.findall(r"https?://\S+", mt.group(1))
+              text = text[:mt.start()].rstrip()
+          su = (draft.get("source_url") or "").strip()
+          if su and su not in srcs:
+              srcs.insert(0, su)
+
           if img:
               try:
                   data, ext, ctype = download(img)
@@ -162,6 +172,14 @@ jobs:
               res = post_form("/%s/feed" % PAGE_ID, {"message": text, "access_token": page_token})
 
           pid = res.get("post_id") or res.get("id") or "?"
+          if srcs and pid:
+              try:
+                  cdata = urllib.parse.urlencode(
+                      {"message": "المصادر:\n" + "\n".join(srcs), "access_token": page_token}).encode()
+                  creq = urllib.request.Request("%s/%s/comments" % (GRAPH, pid), data=cdata, method="POST")
+                  urllib.request.urlopen(creq, timeout=30).read()
+              except Exception as e:
+                  print("comment failed:", str(e)[:200])
           link = ""
           try:
               info = graph_get("/%s" % pid, {"fields": "permalink_url", "access_token": page_token})
