@@ -171,7 +171,7 @@ def main():
                       "views": r["views"], "engagement": r["score"], "reactions": r["reactions"],
                       "comments": r["comments"], "shares": r["shares"], "text": r["text"]} for r in rows],
            "errors": ERRORS[:12]}
-    json.dump(out, open("INSIGHTS.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(out, open("INSIGHTS_SUMMARY.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     L = ["# أرقام صفحة غزوات", "",
          "آخر تحديث: %s" % datetime.now(CAIRO).strftime("%Y-%m-%d %H:%M بتوقيت القاهرة"), "",
@@ -201,7 +201,7 @@ def main():
         L.append("")
     if ERRORS:
         L += ["## متركات فشلت", ""] + ["- `%s`" % e.split(" ")[0] + " → " + " ".join(e.split(" ")[1:])[:120] for e in ERRORS[:6]] + [""]
-    open("INSIGHTS.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
+    open("INSIGHTS_SUMMARY.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
     print("done: %d posts, %d days, %d kinds, %d errors" % (len(rows), len(daily), len(kinds), len(ERRORS)))
 
 
