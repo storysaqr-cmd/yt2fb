@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-09 22:07 UTC",
- "followers_count": 277,
- "fan_count": 277,
+ "generated": "2026-12-10 07:33 UTC",
+ "followers_count": 279,
+ "fan_count": 279,
  "window_days": 14,
- "posts_analysed": 432,
+ "posts_analysed": 446,
  "daily": [],
  "by_kind": [
   {
    "kind": "صورة/ألبوم",
-   "posts": 132,
-   "avg_engagement": 1.27,
+   "posts": 136,
+   "avg_engagement": 1.23,
    "avg_views": null,
-   "avg_shares": 0.23
+   "avg_shares": 0.22
   },
   {
    "kind": "فيديو/ريل",
-   "posts": 267,
-   "avg_engagement": 1.25,
+   "posts": 277,
+   "avg_engagement": 1.21,
    "avg_views": null,
-   "avg_shares": 0.22
+   "avg_shares": 0.21
   },
   {
    "kind": "شير/لينك",
@@ -37,19 +37,19 @@
  ],
  "best_hours": [
   {
-   "hour": 9,
-   "avg_engagement": 2.56,
-   "posts": 9
-  },
-  {
    "hour": 21,
    "avg_engagement": 2.29,
    "posts": 17
   },
   {
    "hour": 13,
-   "avg_engagement": 2.1,
+   "avg_engagement": 2.13,
    "posts": 30
+  },
+  {
+   "hour": 9,
+   "avg_engagement": 2.09,
+   "posts": 11
   },
   {
    "hour": 23,
@@ -57,14 +57,14 @@
    "posts": 12
   },
   {
-   "hour": 1,
-   "avg_engagement": 1.75,
-   "posts": 8
-  },
-  {
    "hour": 12,
    "avg_engagement": 1.74,
    "posts": 23
+  },
+  {
+   "hour": 1,
+   "avg_engagement": 1.56,
+   "posts": 9
   }
  ],
  "best_days": [
@@ -75,18 +75,13 @@
   },
   {
    "weekday": "الأربع",
-   "avg_engagement": 1.6,
+   "avg_engagement": 1.61,
    "posts": 84
   },
   {
    "weekday": "الجمعة",
    "avg_engagement": 1.26,
    "posts": 46
-  },
-  {
-   "weekday": "الخميس",
-   "avg_engagement": 1.2,
-   "posts": 25
   },
   {
    "weekday": "الحد",
@@ -97,6 +92,11 @@
    "weekday": "السبت",
    "avg_engagement": 0.77,
    "posts": 56
+  },
+  {
+   "weekday": "الخميس",
+   "avg_engagement": 0.77,
+   "posts": 39
   },
   {
    "weekday": "الاتنين",
@@ -142,6 +142,146 @@
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-10 09:32",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيحكم مدينة: السيف ولا العدّ؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=10"
+  },
+  {
+   "when": "2026-12-10 09:20",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "٨٠٠ مقاتل عثماني هجموا بالليل على جيش من ٧٠ ألف… والجيش الكبير اتمحى وهو نايم ⚔️  معركة ما"
+  },
+  {
+   "when": "2026-12-10 08:32",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "تفتكر اللي بيفتح مدينة: المدفع ولا الصبر؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv"
+  },
+  {
+   "when": "2026-12-10 07:30",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيخلي قلعة تقف ٢٤ سنة؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104879 كت"
+  },
+  {
+   "when": "2026-12-10 06:26",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيفضل بعد قلعة تسقط: السور ولا الدفتر؟ 🤔  أيام: https://ayyam.com/login?mode=crea"
+  },
+  {
+   "when": "2026-12-10 06:04",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إسبانيا احتلت تونس سنة 1573… وبعدها بسنة واحدة العثمانيين رجعوها بأسطول 283 سفينة و100 ألف"
+  },
+  {
+   "when": "2026-12-10 05:23",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيسقط الأول: العاصمة ولا القلعة؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv"
+  },
+  {
+   "when": "2026-12-10 04:20",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيخلي دولة تعرض السلام قبل السيف؟ 🤔  أيام: https://ayyam.com/login?mode=create&in"
+  },
+  {
+   "when": "2026-12-10 04:03",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في يوم واحد بس… الفاتح محا جيش أوزون حسن تقريباً بالكامل ⚔️  معركة أوتلق بلي (وتتسمى كمان "
+  },
+  {
+   "when": "2026-12-10 03:15",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيخلي واحد يبني أحسن حاجة عنده في الآخر؟ 🤔  أيام: https://ayyam.com/login?mode=cr"
+  },
+  {
+   "when": "2026-12-10 02:11",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيخلي واحد يسمي أعظم شغله تمرين؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv"
+  },
+  {
+   "when": "2026-12-10 02:05",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "السلطان اللي فتح القسطنطينية حاصر بلغراد 18 يوم… ورجع من غيرها، والقائد اللي كسر حصاره مات"
+  },
+  {
+   "when": "2026-12-10 01:10",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "لو الحكاية والوثيقة اختلفوا، تصدّق مين؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=1"
+  },
+  {
+   "when": "2026-12-10 00:07",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيخلي معركة بحرية تحدد مصير دولة؟ 🤔  أيام: https://ayyam.com/login?mode=create&in"
+  },
   {
    "when": "2026-12-10 00:03",
    "kind": "صورة/ألبوم",
@@ -300,7 +440,7 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "text": "فيديو جديد على القناة: التحنيط: ٧٠ يوم ومفيش لعنة فراعنة | الفراعنة  الجسم كان بيتغسل، وال"
+   "text": "المصادر بتذكر 70 يوم و40 يوم، وبعدها راتنجات وأعشاب ودهون، وبعدها لف بالكتان طبقة ورا طبقة"
   },
   {
    "when": "2026-12-09 14:52",
@@ -310,7 +450,7 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "text": "نزل دلوقتي: المصريين قسّموا السنة ٣٦٥ يوم والساعة ٢٤ ساعة | الفراعنة . قولي رأيك في التعلي"
+   "text": "تقويم من 12 شهر في 30 يوم، زائد 5 أيام، يعني 365 يوم.  وتلات فصول: الفيضان والبذر والحصاد."
   },
   {
    "when": "2026-12-09 14:52",
@@ -320,7 +460,7 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "text": "لو لسه ما شفتش: توت عنخ آمون: أشهر ملك في التاريخ ومحكمش | الفراعنة  تابعنا: - يوتيوب (الق"
+   "text": "توت عنخ آمون حكم وهو طفل، ومات وعنده حوالي 19 سنة.  أشهر ملك في التاريخ، بسبب مقبرته مش بس"
   },
   {
    "when": "2026-12-09 14:51",
@@ -330,7 +470,7 @@
    "reactions": 0,
    "comments": 0,
    "shares": 0,
-   "text": "نزل دلوقتي: الهكسوس: اليوم اللي مصر بقت شقة | الفراعنة . قولي رأيك في التعليقات  تابعنا: -"
+   "text": "حوالي 1650 سنة قبل الميلاد، دخل ناس من الشرق اسمهم الهكسوس وسيطروا على الدلتا، ومصر اتقسمت"
   },
   {
    "when": "2026-12-09 14:45",
@@ -426,8 +566,8 @@
    "when": "2026-12-09 13:04",
    "kind": "فيديو/ريل",
    "views": null,
-   "engagement": 0,
-   "reactions": 0,
+   "engagement": 1,
+   "reactions": 1,
    "comments": 0,
    "shares": 0,
    "text": "فيديو جديد على القناة: مكانة الجزائر الدولية وعلاقاتها الخارجية | الثالثة متوسط | درس كامل"
@@ -4464,6 +4604,6 @@
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A2yiREEEXHGC81Oxn_uQFGC\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AlyN_bY_fgXaqC8-TgzP_qt\"}}"
  ]
 }
