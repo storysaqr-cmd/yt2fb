@@ -1,9 +1,9 @@
 # أرقام صفحة غزوات — dump لكل بوست على حدة
 
-آخر تحديث: 2026-12-10 22:53 بتوقيت القاهرة
+آخر تحديث: 2026-12-10 22:56 بتوقيت القاهرة
 
 - الصفحة: ghazwat (id 1448230888369030)
-- المتابعين: 315
+- المتابعين: 316
 - عدد البوستات/الفيديوهات/الريلز في آخر ١٤ يوم: 433
 - المشاهدات لكل بوست: مش متاحة للتوكن (الـAPI رجّع فاضي أو #100 لكل متركس البوست)
 - الوصول الفريد لكل بوست: مش متاح للتوكن
@@ -455,8 +455,14 @@
 | photo | 2026-11-27 04:03 | جيش 120 ألف مقاتل و300 مدفع وصل لأبواب ف | - | - | 1 | 0 | 1 | https://www.facebook.com/122113104573528987/posts/122111792691528987 |
 | photo | 2026-11-27 00:03 | القصر اللي حكم منه سلاطين العثمانيين 4 ق | - | - | 1 | 1 | 1 | https://www.facebook.com/122113104573528987/posts/122111757249528987 |
 
+## تشخيص: رد الـAPI الخام على ٣ بوستات
+
+- `1448230888369030_122114870679528987` -> {"id": "1448230888369030_122114870679528987", "comments": {"data": [], "summary": {"order": "chronological", "total_count": 0, "can_comment": true}}, "reactions": {"summary": {"total_count": 0, "viewer_reaction": "NONE"}, "data": []}, "likes": {"summary": {"total_count": 0, "can_like": true, "has_liked": false}, "data": []}}
+- `1448230888369030_122114859195528987` -> {"reactions": {"data": [], "summary": {"total_count": 0, "viewer_reaction": "NONE"}}, "likes": {"data": [], "summary": {"total_count": 0, "can_like": true, "has_liked": false}}, "comments": {"data": [], "summary": {"order": "chronological", "total_count": 0, "can_comment": true}}, "id": "1448230888369030_122114859195528987"}
+- `1448230888369030_122114849919528987` -> {"reactions": {"data": [], "summary": {"total_count": 0, "viewer_reaction": "NONE"}}, "likes": {"data": [], "summary": {"total_count": 0, "can_like": true, "has_liked": false}}, "comments": {"data": [], "summary": {"order": "chronological", "total_count": 0, "can_comment": true}}, "id": "1448230888369030_122114849919528987"}
+
 ## أخطاء الـAPI
 
-- `/1448230888369030_122114870679528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"AfIrEOv8JPb-wn-L4ITUQEu"}}`
-- `/1448230888369030_122114859195528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"A9aapGMBNdNAWcVOwMAWAsC"}}`
-- `/1448230888369030_122114849919528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"AErH8S5nxLiRuCoV8rosXhx"}}`
+- `/1448230888369030_122114870679528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"Aq-AyZVEFD018xhvN6bzj-0"}}`
+- `/1448230888369030_122114859195528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"ANumIbMo_iGdXb_SCnWtjn0"}}`
+- `/1448230888369030_122114849919528987/insights -> 400 {"error":{"message":"(#100) The value must be a valid insights metric","type":"OAuthException","code":100,"fbtrace_id":"A3n7rouIw4IVBj5eRnTHll6"}}`
