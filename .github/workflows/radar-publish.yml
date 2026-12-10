@@ -1,0 +1,175 @@
+name: radar-publish
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+
+jobs:
+  publish:
+    if: >
+      github.event.issue.state == 'open' &&
+      startsWith(github.event.issue.title, 'رادار:') &&
+      github.event.comment.user.login == github.event.repository.owner.login &&
+      startsWith(github.event.comment.body, 'انشر')
+    runs-on: ubuntu-latest
+    steps:
+      - name: publish to radar page
+        env:
+          FB_TOKEN: ${{ secrets.FB_PAGE_TOKEN_RADAR }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+        run: |
+          cat > /tmp/pub.py <<'PYEOF'
+          import json, os, re, sys, urllib.request, urllib.parse, urllib.error, uuid
+
+          GRAPH = "https://graph.facebook.com/v21.0"
+          PAGE_ID = "1498307010035440"
+          UA = {"User-Agent": "radar-world-bot/1.0"}
+
+          def gh(method, path, payload=None):
+              req = urllib.request.Request(
+                  "https://api.github.com/repos/%s%s" % (os.environ["REPO"], path),
+                  data=json.dumps(payload).encode() if payload else None,
+                  method=method,
+                  headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                           "Accept": "application/vnd.github+json",
+                           "User-Agent": "radar-world-bot"})
+              return json.load(urllib.request.urlopen(req, timeout=30))
+
+          def comment(body):
+              try:
+                  gh("POST", "/issues/%s/comments" % os.environ["ISSUE_NUMBER"], {"body": body})
+              except Exception as e:
+                  print("comment failed:", e)
+
+          def close_issue():
+              try:
+                  gh("PATCH", "/issues/%s" % os.environ["ISSUE_NUMBER"], {"state": "closed"})
+              except Exception as e:
+                  print("close failed:", e)
+
+          def fail(msg):
+              comment("فشل النشر: " + msg)
+              print("FAIL:", msg)
+              sys.exit(1)
+
+          def graph_get(path, fields=None):
+              url = GRAPH + path
+              if fields:
+                  url += "?" + urllib.parse.urlencode(fields)
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  fail("facebook error: " + e.read().decode("utf-8", "ignore")[:500])
+
+          def post_form(path, fields):
+              data = urllib.parse.urlencode(fields).encode()
+              req = urllib.request.Request(GRAPH + path, data=data, method="POST", headers=UA)
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  fail("facebook error: " + e.read().decode("utf-8", "ignore")[:500])
+
+          def download(url):
+              if "drive.google.com" in url:
+                  m = re.search(r"/d/([\w-]+)", url) or re.search(r"[?&]id=([\w-]+)", url)
+                  if m:
+                      url = "https://drive.google.com/uc?export=download&id=" + m.group(1)
+              with urllib.request.urlopen(urllib.request.Request(url.split("?utm_")[0], headers=UA), timeout=60) as r:
+                  data = r.read()
+                  ctype = r.headers.get("Content-Type", "")
+              if len(data) > 10 * 1024 * 1024:
+                  raise ValueError("الصورة أكبر من 10 ميجا")
+              if not ctype.startswith("image/"):
+                  raise ValueError("الرابط مش صورة: " + ctype)
+              ext = ".png" if "png" in ctype else ".jpg"
+              return data, ext, ctype.split(";")[0]
+
+          def multipart(url, fields, filedata, ext, ctype):
+              b = uuid.uuid4().hex
+              parts = []
+              for k, v in fields.items():
+                  parts.append(("--%s\r\nContent-Disposition: form-data; name=\"%s\"\r\n\r\n%s\r\n"
+                                % (b, k, v)).encode("utf-8"))
+              parts.append(("--%s\r\nContent-Disposition: form-data; name=\"source\"; filename=\"img%s\"\r\n"
+                            "Content-Type: %s\r\n\r\n" % (b, ext, ctype)).encode("utf-8"))
+              parts.append(filedata)
+              parts.append(("\r\n--%s--\r\n" % b).encode())
+              req = urllib.request.Request(url, data=b"".join(parts), method="POST",
+                  headers={"Content-Type": "multipart/form-data; boundary=" + b})
+              try:
+                  with urllib.request.urlopen(req, timeout=120) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  fail("facebook error: " + e.read().decode("utf-8", "ignore")[:500])
+
+          user_token = os.environ.get("FB_TOKEN", "")
+          if not user_token:
+              fail("السيكرت FB_PAGE_TOKEN_RADAR فاضي")
+
+          page = graph_get("/%s" % PAGE_ID, {"fields": "access_token", "access_token": user_token})
+          page_token = page.get("access_token") or ""
+          if not page_token:
+              fail("مقدرتش أطلّع توكن الصفحة من السيكرت")
+
+          body = os.environ["ISSUE_BODY"]
+          cmt = os.environ["COMMENT_BODY"]
+
+          m = re.search(r"```json\s*(\{.*\})\s*```", body, re.S)
+          if not m:
+              fail("مفيش بيانات البوست في الإيشو (JSON block missing)")
+          try:
+              draft = json.loads(m.group(1))
+          except Exception as e:
+              fail("بيانات البوست مش سليمة: %s" % e)
+
+          text = (draft.get("text") or "").strip()
+          img = (draft.get("image_url") or "").strip()
+          if not text:
+              fail("نص البوست فاضي")
+
+          BLOCK_WORDS = ["للطلب", "دوبيزل", "فودافون كاش", "عرض خدمات", "كوبون خصم"]
+          hay = (text + "\n" + body).lower()
+          hits = [w for w in BLOCK_WORDS if w in hay]
+          if hits:
+              comment("البوست مرفوض ❌\nفيه كلمات بيع أو إعلانات: " + "، ".join(hits))
+              close_issue()
+              print("REJECTED:", hits)
+              sys.exit(0)
+
+          for line in cmt.splitlines():
+              if line.strip().startswith("صورة:"):
+                  cand = line.split(":", 1)[1].strip()
+                  if cand.startswith("http"):
+                      img = cand
+
+          if img:
+              try:
+                  data, ext, ctype = download(img)
+              except Exception as e:
+                  fail("مقدرتش أنزّل الصورة: %s" % e)
+              res = multipart("%s/%s/photos" % (GRAPH, PAGE_ID),
+                              {"caption": text, "access_token": page_token}, data, ext, ctype)
+          else:
+              res = post_form("/%s/feed" % PAGE_ID, {"message": text, "access_token": page_token})
+
+          pid = res.get("post_id") or res.get("id") or "?"
+          link = ""
+          try:
+              info = graph_get("/%s" % pid, {"fields": "permalink_url", "access_token": page_token})
+              link = info.get("permalink_url") or ""
+          except Exception:
+              pass
+          comment("تم النشر على صفحة رادار العالم ✅\n" + (link or ("رقم البوست: " + str(pid))))
+          close_issue()
+          print("PUBLISHED:", pid, link)
+          PYEOF
+          python3 /tmp/pub.py
