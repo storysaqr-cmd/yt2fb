@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+# radar_news.py — يقرأ RSS من مصادر موثوقة وينشر أهم الأخبار على صفحة «رادار العالم».
+# متغيرات البيئة المطلوبة:
+#   FB_PAGE_TOKEN_RADAR  توكن صفحة رادار العالم (secret في GitHub)
+#   RADAR_PAGE_ID        رقم الصفحة (افتراضي 1498307010035440)
+#   RADAR_DRY_RUN=1      للتجربة: يطبع البوست من غير ما ينشر
+import json, os, re, sys, time, html, unicodedata, difflib, urllib.request, urllib.parse, urllib.error
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+
+GRAPH = "https://graph.facebook.com/v21.0"
+PAGE_ID = os.environ.get("RADAR_PAGE_ID", "1498307010035440")
+TOKEN = os.environ.get("FB_PAGE_TOKEN_RADAR", "")
+DRY = os.environ.get("RADAR_DRY_RUN") == "1"
+STATE_FILE = "radar_state.json"
+try:
+    from zoneinfo import ZoneInfo
+    CAIRO = ZoneInfo("Africa/Cairo")
+except Exception:
+    CAIRO = timezone(timedelta(hours=2))       # مصر UTC+2
+DAILY_CAP = 14                                 # أقصى عدد بوستات في اليوم
+MIN_GAP_MIN = 25                               # أقل فاصل بين بوستين
+KEEP_HOURS = 72                                # مدة الاحتفاظ بالعناوين لمنع التكرار
+
+FEEDS = [
+    # (اسم المصدر, اللينك, وزن الأهمية)
+    ("BBC عربي",      "https://feeds.bbci.co.uk/arabic/rss.xml", 3),
+    ("BBC عالمي",     "https://feeds.bbci.co.uk/news/world/rss.xml", 2),
+    ("الجزيرة",       "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9", 3),
+    ("فرانس 24",      "https://www.france24.com/ar/rss", 2),
+]
+
+# كلمات الأهمية: الخبر لازم يلمس واحدة منها على الأقل
+MAJOR = ["حرب","قصف","غارة","هجوم","انفجار","اشتباك","مقتل","جرحى","ضحايا","هدنة","وقف إطلاق",
+         "زلزال","فيضان","إعصار","عاصفة","جفاف","حرائق","كارثة","تحذير",
+         "انقلاب","استقالة","إقالة","انتخابات","احتجاجات","مظاهرات","عقوبات","قمة","اتفاق","معاهدة",
+         "دولار","يورو","جنيه","ذهب","نفط","بترول","تضخم","فائدة","بورصة","اقتصاد","استثمار","بطالة",
+         "وفاة","توفي","اغتيال","اعتقال","حكم","قضاء","محكمة","سجن",
+         "مونديال","كأس","منتخب","الدوري","أولمبياد","مباراة","هدف","تأهل"]
+SPORT = ["مونديال","كأس","منتخب","الدوري","أولمبياد","مباراة","هدف","تأهل","لاعب","انتقال"]
+
+# دول عربية/مصر: نبرة مؤيدة ومتحفظة؛ غيرها: نبرة محايدة
+ARAB = ["مصر","السعودية","الإمارات","قطر","الكويت","البحرين","عمان","الأردن","لبنان","سوريا","العراق",
+        "فلسطين","غزة","الضفة","اليمن","السودان","ليبيا","تونس","الجزائر","المغرب","موريتانيا","الصومال",
+        "جيبوتي","جزر القمر","عربي","عربية","عرب","القاهرة","الرياض","دبي","أبوظبي","الدوحة","بيروت",
+        "دمشق","بغداد","القدس","صنعاء","الخرطوم","طرابلس","تونس العاصمة","الرباط","الجزائر العاصمة"]
+
+# عناوين تتخطى فورًا: بيع/إعلان/سب
+BLOCK = ["للبيع","بيع ","اشتري","اشترى","خصم","تخفيض","كوبون","عرض خاص","إعلان","اعلان","رعاية",
+         "اشترك الآن","سعر خاص","وظيفة","توظيف","مطلوب للعمل",
+         "كلب","حقير","غبي","تافه","لعنة","قذر","خنزير","حمار","شرموط","عرص","يا ابن"]
+
+
+def norm(t):
+    t = unicodedata.normalize("NFKD", t or "")
+    t = re.sub(r"[\u064B-\u0652]", "", t)          # التشكيل
+    t = re.sub(r"[^\w\s]", " ", t)
+    return re.sub(r"\s+", " ", t).strip().lower()
+
+
+def fetch(url, timeout=25):
+    req = urllib.request.Request(url, headers={"User-Agent": "radar-news-bot/1.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def parse_rss(raw):
+    items = []
+    try:
+        root = ET.fromstring(raw)
+    except Exception:
+        return items
+    for it in root.iter():
+        tag = it.tag.split("}")[-1]
+        if tag not in ("item", "entry"):
+            continue
+        d = {}
+        for ch in it:
+            k = ch.tag.split("}")[-1]
+            if k in ("title", "link", "pubDate", "updated", "published", "description", "summary"):
+                if k == "link" and (ch.text or "").strip() == "":
+                    d["link"] = ch.attrib.get("href", "")
+                elif k not in d:
+                    d[k] = (ch.text or "").strip()
+        title = html.unescape(re.sub(r"<[^>]+>", "", d.get("title", ""))).strip()
+        if not title:
+            continue
+        items.append({"title": title,
+                      "link": d.get("link", ""),
+                      "date": d.get("pubDate") or d.get("published") or d.get("updated") or ""})
+    return items
+
+
+def load_state():
+    try:
+        return json.load(open(STATE_FILE, encoding="utf-8"))
+    except Exception:
+        return {"seen": [], "posted_today": {}, "last_post": ""}
+
+
+def save_state(st):
+    json.dump(st, open(STATE_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def seen_before(st, title):
+    n = norm(title)
+    for s in st["seen"]:
+        if difflib.SequenceMatcher(None, n, norm(s)).ratio() > 0.62:
+            return True
+    return False
+
+
+def region(text):
+    return "arab" if any(w in text for w in ARAB) else "world"
+
+
+def compose(item, source, is_sport):
+    title = item["title"]
+    # العنوان جاي من المصدر زي ما هو، من غير تعليق
+    tag = "#رياضة" if is_sport else "#أخبار"
+    lines = [title, "", f"المصدر: {source}", "", f"{tag} #رادار_العالم"]
+    return "\n".join(lines)
+
+
+def resolve_page_token(tok):
+    """التوكن المخزن ممكن يكون توكن مستخدم — بنحوّله لتوكن الصفحة قبل النشر."""
+    try:
+        q = urllib.parse.urlencode({"fields": "access_token", "access_token": tok})
+        req = urllib.request.Request(f"{GRAPH}/{PAGE_ID}?{q}",
+                                     headers={"User-Agent": "radar-news-bot/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            pt = json.load(r).get("access_token") or ""
+        if pt:
+            return pt
+    except Exception as e:
+        print("page token lookup failed:", str(e)[:200])
+    return tok
+
+
+def post_to_page(message, link=""):
+    if DRY:
+        print("DRY RUN — كان هينشر:\n" + message + ("\n" + link if link else ""))
+        return "dry-run"
+    if not TOKEN:
+        print("خطأ: مفيش توكن FB_PAGE_TOKEN_RADAR")
+        sys.exit(1)
+    fields = {"message": message, "access_token": TOKEN}
+    if link:
+        fields["link"] = link
+    req = urllib.request.Request(f"{GRAPH}/{PAGE_ID}/feed",
+                                 data=urllib.parse.urlencode(fields).encode(), method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r).get("id", "")
+    except urllib.error.HTTPError as e:
+        print("facebook error:", e.read().decode("utf-8", "ignore")[:400])
+        sys.exit(1)
+
+
+def main():
+    global TOKEN
+    if TOKEN and not DRY:
+        TOKEN = resolve_page_token(TOKEN)
+    st = load_state()
+    now = datetime.now(timezone.utc)
+    today = datetime.now(CAIRO).strftime("%Y-%m-%d")
+
+    # الفاصل الزمني بين البوستات
+    if st.get("last_post"):
+        try:
+            last = datetime.fromisoformat(st["last_post"])
+            if (now - last) < timedelta(minutes=MIN_GAP_MIN):
+                print("لسه فاضل وقت على البوست الجاي")
+                return
+        except Exception:
+            pass
+
+    posted_today = st.get("posted_today", {}).get(today, 0)
+    if posted_today >= DAILY_CAP:
+        print("وصلنا سقف اليوم:", posted_today)
+        return
+
+    cands = []
+    for name, url, weight in FEEDS:
+        try:
+            items = parse_rss(fetch(url))
+        except Exception as e:
+            print("feed failed:", name, e)
+            continue
+        print("feed ok:", name, len(items))
+        for it in items[:40]:
+            t = it["title"]
+            if any(w in t for w in BLOCK):
+                print("skipped (blocked words):", t[:60])
+                continue
+            if not any(w in t for w in MAJOR):
+                continue
+            if seen_before(st, t):
+                continue
+            score = weight * 2
+            if any(w in t for w in ["حرب","قصف","زلزال","انقلاب","اغتيال","كارثة","مونديال"]):
+                score += 3
+            cands.append((score, name, it))
+
+    if not cands:
+        print("مفيش خبر جديد يستاهل")
+        return
+
+    cands.sort(key=lambda x: -x[0])
+    score, source, item = cands[0]
+    is_sport = any(w in item["title"] for w in SPORT)
+    msg = compose(item, source, is_sport)
+    post_id = post_to_page(msg, item.get("link", ""))
+
+    st.setdefault("seen", []).append(item["title"])
+    st["seen"] = st["seen"][-400:]
+    st.setdefault("posted_today", {})[today] = posted_today + 1
+    st["last_post"] = now.isoformat()
+    save_state(st)
+    print("posted:", post_id, "|", item["title"][:80])
+
+
+if __name__ == "__main__":
+    main()
