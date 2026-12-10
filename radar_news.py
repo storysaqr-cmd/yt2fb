@@ -149,6 +149,33 @@ def clean_link(u):
     return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(q), ""))
 
 
+def page_words(limit=25):
+    """كلمات آخر بوستات الصفحة — لمنع تكرار خبر نزل أصلًا (يدوي أو تلقائي)."""
+    try:
+        q = urllib.parse.urlencode({"fields": "message", "limit": limit, "access_token": TOKEN})
+        with urllib.request.urlopen(f"{GRAPH}/{PAGE_ID}/feed?{q}", timeout=30) as r:
+            data = json.load(r).get("data", [])
+        return [p.get("message", "") for p in data if p.get("message")]
+    except Exception as e:
+        print("page feed read failed:", str(e)[:150])
+        return []
+
+
+def words_of(t):
+    return {w for w in norm(t).split() if len(w) > 3}
+
+
+def already_on_page(title, recent):
+    tw = words_of(title)
+    if not tw:
+        return False
+    for r in recent:
+        rw = words_of(r)
+        if rw and len(tw & rw) / len(tw) >= 0.7:
+            return True
+    return False
+
+
 def post_to_page(message, link=""):
     """البوست نص بس، ولينك المصدر بيتحط في أول كومنت (الوصول أهم)."""
     if DRY:
@@ -227,7 +254,16 @@ def main():
         return
 
     cands.sort(key=lambda x: -x[0])
-    score, source, item = cands[0]
+    recent = page_words() if TOKEN else []
+    for score, source, item in cands:
+        if already_on_page(item["title"], recent):
+            print("نزل على الصفحة قبل كده، اتخطى:", item["title"][:60])
+            continue
+        break
+    else:
+        print("كل الأخبار الجديدة موجودة على الصفحة بالفعل")
+        return
+
     is_sport = any(w in item["title"] for w in SPORT)
     msg = compose(item, source, is_sport)
     post_id = post_to_page(msg, item.get("link", ""))
