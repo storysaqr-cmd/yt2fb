@@ -137,24 +137,44 @@ def resolve_page_token(tok):
     return tok
 
 
+def clean_link(u):
+    """بنشيل باراميترات التتبع من لينك المصدر."""
+    u = (u or "").strip()
+    if not u:
+        return ""
+    p = urllib.parse.urlsplit(u)
+    drop = ("utm_", "at_", "fbclid", "gclid", "ref")
+    q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query)
+         if not (k.startswith(drop[0]) or k.startswith(drop[1]) or k in drop[2:])]
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(q), ""))
+
+
 def post_to_page(message, link=""):
+    """البوست نص بس، ولينك المصدر بيتحط في أول كومنت (الوصول أهم)."""
     if DRY:
-        print("DRY RUN — كان هينشر:\n" + message + ("\n" + link if link else ""))
+        print("DRY RUN — كان هينشر:\n" + message + ("\n\nأول كومنت: " + clean_link(link) if link else ""))
         return "dry-run"
     if not TOKEN:
         print("خطأ: مفيش توكن FB_PAGE_TOKEN_RADAR")
         sys.exit(1)
     fields = {"message": message, "access_token": TOKEN}
-    if link:
-        fields["link"] = link
     req = urllib.request.Request(f"{GRAPH}/{PAGE_ID}/feed",
                                  data=urllib.parse.urlencode(fields).encode(), method="POST")
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
-            return json.load(r).get("id", "")
+            pid = json.load(r).get("id", "")
     except urllib.error.HTTPError as e:
         print("facebook error:", e.read().decode("utf-8", "ignore")[:400])
         sys.exit(1)
+    if link and pid:
+        try:
+            cdata = urllib.parse.urlencode({"message": "المصدر: " + clean_link(link),
+                                            "access_token": TOKEN}).encode()
+            req2 = urllib.request.Request(f"{GRAPH}/{pid}/comments", data=cdata, method="POST")
+            urllib.request.urlopen(req2, timeout=30).read()
+        except Exception as e:
+            print("comment failed:", str(e)[:200])
+    return pid
 
 
 def main():
