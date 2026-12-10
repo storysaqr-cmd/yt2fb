@@ -23,11 +23,15 @@ MIN_GAP_MIN = 25                               # أقل فاصل بين بوست
 KEEP_HOURS = 72                                # مدة الاحتفاظ بالعناوين لمنع التكرار
 
 FEEDS = [
-    # (اسم المصدر, اللينك, وزن الأهمية)
-    ("BBC عربي",      "https://feeds.bbci.co.uk/arabic/rss.xml", 3),
-    ("BBC عالمي",     "https://feeds.bbci.co.uk/news/world/rss.xml", 2),
-    ("الجزيرة",       "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9", 3),
-    ("فرانس 24",      "https://www.france24.com/ar/rss", 2),
+    # (اسم المصدر, اللينك, وزن الأهمية, لغة الفيد)
+    ("BBC عربي",      "https://feeds.bbci.co.uk/arabic/rss.xml", 3, "ar"),
+    ("الجزيرة",       "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9", 3, "ar"),
+    ("فرانس 24",      "https://www.france24.com/ar/rss", 2, "ar"),
+    ("آر تي عربي",    "https://arabic.rt.com/rss/", 2, "ar"),
+    ("سبوتنيك عربي",  "https://arabic.sputniknews.com/export/rss2/archive/index.xml", 2, "ar"),
+    ("CNN بالعربية",  "https://arabic.cnn.com/api/v1/rss/rss.xml", 2, "ar"),
+    ("الحرة",         "https://alhurra.com/feed", 2, "ar"),
+    ("BBC عالمي",     "https://feeds.bbci.co.uk/news/world/rss.xml", 2, "en"),
 ]
 
 # كلمات الأهمية: الخبر لازم يلمس واحدة منها على الأقل
@@ -46,8 +50,8 @@ ARAB = ["مصر","السعودية","الإمارات","قطر","الكويت","
         "دمشق","بغداد","القدس","صنعاء","الخرطوم","طرابلس","تونس العاصمة","الرباط","الجزائر العاصمة"]
 
 # عناوين تتخطى فورًا: بيع/إعلان/سب
-BLOCK = ["للبيع","بيع ","اشتري","اشترى","خصم","تخفيض","كوبون","عرض خاص","إعلان","اعلان","رعاية",
-         "اشترك الآن","سعر خاص","وظيفة","توظيف","مطلوب للعمل",
+BLOCK = ["للبيع","اشتري الآن","اشتري","خصم","تخفيضات","كوبون","عرض خاص","إعلان ممول","اعلان ممول",
+         "مساحة إعلانية","للإعلان","رعاية","اشترك الآن","مطلوب للعمل","وظيفة شاغرة","توظيف",
          "كلب","حقير","غبي","تافه","لعنة","قذر","خنزير","حمار","شرموط","عرص","يا ابن"]
 
 
@@ -122,6 +126,18 @@ def compose(item, source, is_sport):
     return "\n".join(lines)
 
 
+def clean_link(u):
+    """بنشيل باراميترات التتبع من لينك المصدر."""
+    u = (u or "").strip()
+    if not u:
+        return ""
+    p = urllib.parse.urlsplit(u)
+    drop = ("utm_", "at_", "fbclid", "gclid", "ref")
+    q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query)
+         if not (k.startswith(drop[0]) or k.startswith(drop[1]) or k in drop[2:])]
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(q), ""))
+
+
 def resolve_page_token(tok):
     """التوكن المخزن ممكن يكون توكن مستخدم — بنحوّله لتوكن الصفحة قبل النشر."""
     try:
@@ -135,18 +151,6 @@ def resolve_page_token(tok):
     except Exception as e:
         print("page token lookup failed:", str(e)[:200])
     return tok
-
-
-def clean_link(u):
-    """بنشيل باراميترات التتبع من لينك المصدر."""
-    u = (u or "").strip()
-    if not u:
-        return ""
-    p = urllib.parse.urlsplit(u)
-    drop = ("utm_", "at_", "fbclid", "gclid", "ref")
-    q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query)
-         if not (k.startswith(drop[0]) or k.startswith(drop[1]) or k in drop[2:])]
-    return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(q), ""))
 
 
 def page_words(limit=25):
@@ -228,7 +232,8 @@ def main():
         return
 
     cands = []
-    for name, url, weight in FEEDS:
+    pending = st.setdefault("pending", [])
+    for name, url, weight, lang in FEEDS:
         try:
             items = parse_rss(fetch(url))
         except Exception as e:
@@ -237,6 +242,10 @@ def main():
         print("feed ok:", name, len(items))
         for it in items[:40]:
             t = it["title"]
+            if lang != "ar":
+                if not seen_before(st, t) and t not in pending:
+                    pending.append(t)
+                continue
             if any(w in t for w in BLOCK):
                 print("skipped (blocked words):", t[:60])
                 continue
@@ -263,11 +272,11 @@ def main():
     else:
         print("كل الأخبار الجديدة موجودة على الصفحة بالفعل")
         return
-
     is_sport = any(w in item["title"] for w in SPORT)
     msg = compose(item, source, is_sport)
     post_id = post_to_page(msg, item.get("link", ""))
 
+    st["pending"] = pending[-300:]
     st.setdefault("seen", []).append(item["title"])
     st["seen"] = st["seen"][-400:]
     st.setdefault("posted_today", {})[today] = posted_today + 1
