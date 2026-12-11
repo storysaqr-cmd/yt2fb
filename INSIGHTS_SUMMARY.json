@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-10 20:55 UTC",
- "followers_count": 316,
- "fan_count": 316,
+ "generated": "2026-12-11 07:28 UTC",
+ "followers_count": 320,
+ "fan_count": 320,
  "window_days": 14,
- "posts_analysed": 466,
+ "posts_analysed": 482,
  "daily": [],
  "by_kind": [
   {
    "kind": "صورة/ألبوم",
-   "posts": 142,
-   "avg_engagement": 1.2,
+   "posts": 148,
+   "avg_engagement": 1.15,
    "avg_views": null,
-   "avg_shares": 0.21
+   "avg_shares": 0.2
   },
   {
    "kind": "فيديو/ريل",
-   "posts": 291,
-   "avg_engagement": 1.18,
+   "posts": 301,
+   "avg_engagement": 1.14,
    "avg_views": null,
-   "avg_shares": 0.2
+   "avg_shares": 0.19
   },
   {
    "kind": "شير/لينك",
@@ -37,18 +37,13 @@
  ],
  "best_hours": [
   {
-   "hour": 9,
-   "avg_engagement": 2.45,
-   "posts": 11
-  },
-  {
    "hour": 21,
    "avg_engagement": 2.28,
    "posts": 18
   },
   {
-   "hour": 23,
-   "avg_engagement": 2.08,
+   "hour": 9,
+   "avg_engagement": 2.25,
    "posts": 12
   },
   {
@@ -57,14 +52,19 @@
    "posts": 33
   },
   {
+   "hour": 23,
+   "avg_engagement": 1.79,
+   "posts": 14
+  },
+  {
    "hour": 12,
    "avg_engagement": 1.67,
    "posts": 24
   },
   {
-   "hour": 1,
-   "avg_engagement": 1.56,
-   "posts": 9
+   "hour": 8,
+   "avg_engagement": 1.41,
+   "posts": 22
   }
  ],
  "best_days": [
@@ -79,14 +79,14 @@
    "posts": 84
   },
   {
-   "weekday": "الجمعة",
-   "avg_engagement": 1.39,
-   "posts": 46
-  },
-  {
    "weekday": "الحد",
    "avg_engagement": 1.11,
    "posts": 54
+  },
+  {
+   "weekday": "الجمعة",
+   "avg_engagement": 1.07,
+   "posts": 60
   },
   {
    "weekday": "السبت",
@@ -95,8 +95,8 @@
   },
   {
    "weekday": "الخميس",
-   "avg_engagement": 0.51,
-   "posts": 59
+   "avg_engagement": 0.49,
+   "posts": 61
   },
   {
    "weekday": "الاتنين",
@@ -142,6 +142,166 @@
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-11 09:07",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أسوار قالوا عليها إنها الأقوى في العالم… و٦ شهور قصف لحد ما اتهدّت ⚔️  فتح رودس 1522: المح"
+  },
+  {
+   "when": "2026-12-11 08:26",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "نزول أوترانتو ٢٨ يوليو ١٤٨٠ بقيادة جديك أحمد باشا، والقلعة فضلت لحد ١٠ سبتمبر ١٤٨١  إيه ال"
+  },
+  {
+   "when": "2026-12-11 07:24",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار سالونيك من يونيو ١٤٢٢ لـ٢٩ مارس ١٤٣٠ في عهد مراد الثاني، مع دعم بندقي للمدينة  إيه ال"
+  },
+  {
+   "when": "2026-12-11 06:22",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "بغداد اتاخدت ١٦٢٤، ومحاولة ١٦٣٠ فشلت بعد ٣٩ يوم، وحملة مراد الرابع ١٥ نوفمبر – ٢٥ ديسمبر ١"
+  },
+  {
+   "when": "2026-12-11 06:07",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أطول حصار في التاريخ… ٢١ سنة على مدينة واحدة 🕰️  حصار كاندية في جزيرة كريت: من 1 مايو 1648"
+  },
+  {
+   "when": "2026-12-11 05:20",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة جالديران ٢٣ أغسطس ١٥١٤: سليم الأول ضد الشاه إسماعيل الأول، ودخول تبريز  إيه اللي بيو"
+  },
+  {
+   "when": "2026-12-11 04:17",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة جربة ٩–١٤ مايو ١٥٦٠: بياله باشا ودرغوت بـ٨٦ جالير ضد أسطول إسباني-بابوي (٥٤ جالير وع"
+  },
+  {
+   "when": "2026-12-11 04:07",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "٦ أيام قصف بس… والقلعة استسلمت 🏰  حصار طرابلس 1551: قوات الدولة العثمانية بقيادة سنان باشا"
+  },
+  {
+   "when": "2026-12-11 03:14",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة بروزة ٢٨ سبتمبر ١٥٣٨: خير الدين بربروس بـ١٢٢ سفينة ضد العصبة المقدسة بقيادة أندريا د"
+  },
+  {
+   "when": "2026-12-11 02:14",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الأسطول اتحبس في البصرة ومهمته السويس، سيدي علي رئيس استلم ١٥ سفينة فبراير ١٥٥٤ وخرج ٢ يول"
+  },
+  {
+   "when": "2026-12-11 02:07",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "جيش دخل بغداد من غير معركة… والحامية هربت وسابت المدينة من غير دفاع 🏰  فتح بغداد 1534 بقيا"
+  },
+  {
+   "when": "2026-12-11 01:13",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "كوچي بك طلع في الحس أودة وتقرّب من مراد الرابع وكتب رسايل نصيحة في إدارة الدولة لمراد الرا"
+  },
+  {
+   "when": "2026-12-11 00:14",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيخلي حد يكتب في كل حاجة؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104879"
+  },
+  {
+   "when": "2026-12-11 00:07",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أول معركة بحرية في التاريخ بالمدافع… والسفن بتضرب بالنار على الماية 🔥  معركة زونكيو (أو زو"
+  },
+  {
+   "when": "2026-12-10 23:48",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حلف ملك المجر على الإنجيل، والسلطان مراد التاني على القرآن، إن الصلح يستمر 10 سنين… وبعد أ"
+  },
+  {
+   "when": "2026-12-10 23:11",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيه اللي بيخلي حد يمشي عمره كله يسجل؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104"
+  },
   {
    "when": "2026-12-10 22:12",
    "kind": "فيديو/ريل",
@@ -4804,6 +4964,6 @@
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A1fja1LP4tMCGZ07M-wM2pN\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AuW8IRtXII95sHbYLZFGgTn\"}}"
  ]
 }
