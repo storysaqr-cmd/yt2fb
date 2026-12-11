@@ -26,6 +26,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: install image-card dependency
+        run: python3 -m pip install --disable-pip-version-check Pillow
+
       - name: pace
         if: ${{ inputs.dry_run != '1' }}
         run: |
