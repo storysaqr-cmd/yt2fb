@@ -4,7 +4,9 @@
 #   FB_PAGE_TOKEN_RADAR  توكن صفحة رادار العالم (secret في GitHub)
 #   RADAR_PAGE_ID        رقم الصفحة (افتراضي 1498307010035440)
 #   RADAR_DRY_RUN=1      للتجربة: يطبع البوست من غير ما ينشر
-import json, os, re, sys, time, html, unicodedata, difflib, urllib.request, urllib.parse, urllib.error
+import json, os, re, sys, time, html, unicodedata, difflib, urllib.request, urllib.parse, urllib.error, uuid
+from io import BytesIO
+from PIL import Image, ImageDraw, ImageFont
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
@@ -180,32 +182,108 @@ def already_on_page(title, recent):
     return False
 
 
-def post_to_page(message, link=""):
-    """البوست نص بس، ولينك المصدر بيتحط في أول كومنت (الوصول أهم)."""
+def category(title):
+    if any(w in title for w in SPORT):
+        return "رياضة"
+    if any(w in title for w in ["ذهب", "دولار", "يورو", "جنيه", "تضخم", "فائدة", "بورصة", "اقتصاد", "نفط", "بترول"]):
+        return "اقتصاد"
+    if any(w in title for w in ["طقس", "أمطار", "عاصفة", "إعصار", "حرارة", "برد", "ثلوج", "cyclone", "storm", "flood", "rain"]):
+        return "طقس"
+    if any(w in title for w in ["زلزال", "فيضان", "حريق", "حرائق", "كارثة"]):
+        return "كوارث"
+    if any(w in title for w in ["انتخابات", "رئيس", "وزير", "برلمان", "حكومة", "استقالة", "تصويت"]):
+        return "سياسة"
+    return "العالم"
+
+
+def make_card(title, section):
+    """Original branded editorial card; no third-party image rights involved."""
+    width = height = 1080
+    im = Image.new("RGB", (width, height))
+    px = im.load()
+    for y in range(height):
+        for x in range(width):
+            r = ((x-width/2)/(width*.8))**2 + ((y-height*.53)/(height*.8))**2
+            glow = max(0.0, 1.0-r) ** 2
+            px[x, y] = (int(7+2*glow), int(13+35*glow), int(20+16*glow))
+    draw = ImageDraw.Draw(im, "RGBA")
+    for x in range(60, width, 120):
+        draw.line((x, 205, x, 875), fill=(82,127,115,20), width=1)
+    for y in range(230, 880, 110):
+        draw.line((55, y, width-55, y), fill=(82,127,115,20), width=1)
+    cx, cy = width//2, 575
+    for radius in (115, 205, 300, 395):
+        draw.ellipse((cx-radius,cy-radius,cx+radius,cy+radius), outline=(64,167,129,55), width=2)
+    draw.arc((cx-395,cy-395,cx+395,cy+395), 205, 300, fill=(235,174,55,170), width=5)
+    draw.line((cx,cy,cx+340,cy-240), fill=(82,213,148,55), width=3)
+    draw.rectangle((0,0,width,170), fill=(155,17,43,245))
+    draw.ellipse((66,62,98,94), fill=(238,177,54,255))
+    font_path = "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf"
+    font_reg = "/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf"
+    brand = ImageFont.truetype(font_path, 38)
+    draw.text((width-65, 55), "رادار العالم", font=brand, fill="white", anchor="ra", direction="rtl", language="ar")
+    label = ImageFont.truetype(font_path, 30)
+    draw.rounded_rectangle((70,198,width-70,270), radius=18, fill=(238,177,54,255))
+    draw.text((width//2,207), section, font=label, fill=(8,14,20,255), anchor="ma", direction="rtl", language="ar")
+    max_width=900
+    words=title.split(); lines=[]; line=""
+    for word in words:
+        candidate=(line+" "+word).strip()
+        test=ImageFont.truetype(font_path,62)
+        box=draw.textbbox((0,0),candidate,font=test,direction="rtl",language="ar")
+        if box[2]-box[0] <= max_width or not line:
+            line=candidate
+        else:
+            lines.append(line); line=word
+    if line: lines.append(line)
+    size=62 if len(lines)<=3 else 50
+    font=ImageFont.truetype(font_path,size)
+    heights=[draw.textbbox((0,0),t,font=font,direction="rtl",language="ar")[3] for t in lines]
+    total=sum(heights)+22*(len(lines)-1)
+    y=340+max(0,(490-total)//2)
+    for text,hh in zip(lines,heights):
+        draw.text((width//2,y),text,font=font,fill=(250,250,248,255),anchor="ma",direction="rtl",language="ar",stroke_width=1,stroke_fill=(5,10,14,255))
+        y+=hh+22
+    draw.line((60,920,width-60,920),fill=(238,177,54,230),width=4)
+    footer=ImageFont.truetype(font_reg,26)
+    draw.text((width-65,960),"المصادر في التعليق",font=footer,fill=(204,214,220,255),anchor="ra",direction="rtl",language="ar")
+    out=BytesIO(); im.save(out,format="JPEG",quality=90,optimize=True)
+    return out.getvalue()
+
+
+def post_to_page(message, link="", title=""):
+    """Publish an original branded image with its caption and cite source in first comment."""
     if DRY:
-        print("DRY RUN — كان هينشر:\n" + message + ("\n\nأول كومنت: " + clean_link(link) if link else ""))
+        print("DRY RUN — كان هينشر بصورة: \n" + message)
         return "dry-run"
     if not TOKEN:
         print("خطأ: مفيش توكن FB_PAGE_TOKEN_RADAR")
         sys.exit(1)
-    fields = {"message": message, "access_token": TOKEN}
-    req = urllib.request.Request(f"{GRAPH}/{PAGE_ID}/feed",
-                                 data=urllib.parse.urlencode(fields).encode(), method="POST")
+    image = make_card(title or message.splitlines()[0], category(title or message))
+    boundary = uuid.uuid4().hex
+    fields = {"caption": message, "access_token": TOKEN}
+    parts=[]
+    for key,value in fields.items():
+        parts.append(("--%s\r\nContent-Disposition: form-data; name=\"%s\"\r\n\r\n%s\r\n" % (boundary,key,value)).encode("utf-8"))
+    parts.append(("--%s\r\nContent-Disposition: form-data; name=\"source\"; filename=\"radar-card.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n" % boundary).encode("utf-8"))
+    parts.append(image); parts.append(("\r\n--%s--\r\n" % boundary).encode())
+    req=urllib.request.Request(f"{GRAPH}/{PAGE_ID}/photos",data=b"".join(parts),method="POST",headers={"Content-Type":"multipart/form-data; boundary="+boundary})
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            pid = json.load(r).get("id", "")
+        with urllib.request.urlopen(req,timeout=120) as r:
+            result=json.load(r)
+        post_id=result.get("post_id") or result.get("id") or ""
+        if not post_id:
+            print("facebook image response missing id:",json.dumps(result,ensure_ascii=False)[:400]);sys.exit(1)
     except urllib.error.HTTPError as e:
-        print("facebook error:", e.read().decode("utf-8", "ignore")[:400])
-        sys.exit(1)
-    if link and pid:
+        print("facebook error:",e.read().decode("utf-8","ignore")[:500]);sys.exit(1)
+    if link:
         try:
-            cdata = urllib.parse.urlencode({"message": "المصدر: " + clean_link(link),
-                                            "access_token": TOKEN}).encode()
-            req2 = urllib.request.Request(f"{GRAPH}/{pid}/comments", data=cdata, method="POST")
-            urllib.request.urlopen(req2, timeout=30).read()
+            data=urllib.parse.urlencode({"message":"المصدر: "+clean_link(link),"access_token":TOKEN}).encode()
+            req2=urllib.request.Request(f"{GRAPH}/{post_id}/comments",data=data,method="POST")
+            urllib.request.urlopen(req2,timeout=30).read()
         except Exception as e:
-            print("comment failed:", str(e)[:200])
-    return pid
+            print("source comment failed:",str(e)[:200])
+    return post_id
 
 
 def main():
@@ -274,7 +352,7 @@ def main():
         return
     is_sport = any(w in item["title"] for w in SPORT)
     msg = compose(item, source, is_sport)
-    post_id = post_to_page(msg, item.get("link", ""))
+    post_id = post_to_page(msg, item.get("link", ""), item["title"])
 
     st["pending"] = pending[-300:]
     st.setdefault("seen", []).append(item["title"])
