@@ -1,24 +1,31 @@
 {
- "generated": "2026-12-11 07:28 UTC",
- "followers_count": 320,
- "fan_count": 320,
+ "generated": "2026-12-12 07:09 UTC",
+ "followers_count": 327,
+ "fan_count": 327,
  "window_days": 14,
- "posts_analysed": 482,
+ "posts_analysed": 500,
  "daily": [],
  "by_kind": [
   {
    "kind": "صورة/ألبوم",
-   "posts": 148,
-   "avg_engagement": 1.15,
+   "posts": 146,
+   "avg_engagement": 0.97,
    "avg_views": null,
-   "avg_shares": 0.2
+   "avg_shares": 0.21
   },
   {
    "kind": "فيديو/ريل",
-   "posts": 301,
-   "avg_engagement": 1.14,
+   "posts": 321,
+   "avg_engagement": 0.9,
    "avg_views": null,
-   "avg_shares": 0.19
+   "avg_shares": 0.17
+  },
+  {
+   "kind": "نص",
+   "posts": 8,
+   "avg_engagement": 0.5,
+   "avg_views": null,
+   "avg_shares": 0.0
   },
   {
    "kind": "شير/لينك",
@@ -26,57 +33,50 @@
    "avg_engagement": 0.48,
    "avg_views": null,
    "avg_shares": 0.16
-  },
-  {
-   "kind": "نص",
-   "posts": 8,
-   "avg_engagement": 0.38,
-   "avg_views": null,
-   "avg_shares": 0.0
   }
  ],
  "best_hours": [
   {
-   "hour": 21,
-   "avg_engagement": 2.28,
-   "posts": 18
-  },
-  {
-   "hour": 9,
-   "avg_engagement": 2.25,
-   "posts": 12
-  },
-  {
    "hour": 13,
-   "avg_engagement": 1.94,
-   "posts": 33
-  },
-  {
-   "hour": 23,
-   "avg_engagement": 1.79,
-   "posts": 14
+   "avg_engagement": 1.88,
+   "posts": 34
   },
   {
    "hour": 12,
-   "avg_engagement": 1.67,
-   "posts": 24
+   "avg_engagement": 1.6,
+   "posts": 25
+  },
+  {
+   "hour": 9,
+   "avg_engagement": 1.58,
+   "posts": 12
+  },
+  {
+   "hour": 0,
+   "avg_engagement": 1.41,
+   "posts": 27
   },
   {
    "hour": 8,
-   "avg_engagement": 1.41,
-   "posts": 22
+   "avg_engagement": 1.35,
+   "posts": 23
+  },
+  {
+   "hour": 17,
+   "avg_engagement": 1.29,
+   "posts": 24
   }
  ],
  "best_days": [
   {
-   "weekday": "التلات",
-   "avg_engagement": 1.78,
-   "posts": 94
+   "weekday": "الأربع",
+   "avg_engagement": 1.59,
+   "posts": 82
   },
   {
-   "weekday": "الأربع",
-   "avg_engagement": 1.62,
-   "posts": 84
+   "weekday": "التلات",
+   "avg_engagement": 1.31,
+   "posts": 89
   },
   {
    "weekday": "الحد",
@@ -84,24 +84,24 @@
    "posts": 54
   },
   {
-   "weekday": "الجمعة",
-   "avg_engagement": 1.07,
-   "posts": 60
-  },
-  {
    "weekday": "السبت",
-   "avg_engagement": 0.77,
-   "posts": 56
+   "avg_engagement": 0.68,
+   "posts": 65
   },
   {
-   "weekday": "الخميس",
-   "avg_engagement": 0.49,
-   "posts": 61
+   "weekday": "الجمعة",
+   "avg_engagement": 0.63,
+   "posts": 79
   },
   {
    "weekday": "الاتنين",
    "avg_engagement": 0.4,
    "posts": 73
+  },
+  {
+   "weekday": "الخميس",
+   "avg_engagement": 0.29,
+   "posts": 58
   }
  ],
  "top_posts": [
@@ -111,13 +111,6 @@
    "when": "2026-12-01 13:53",
    "text": "إمبراطور بيزنطة جوّز بنته لسلطان عثماني... واستعان بجيشه في حرب أهلية!  أورخان غازي، تاني ",
    "permalink": "https://www.facebook.com/reel/2058380031541974/"
-  },
-  {
-   "engagement": 23,
-   "kind": "فيديو/ريل",
-   "when": "2026-11-24 21:29",
-   "text": "بامسي ليه 3 قبور؟! بامسي اتقتل غدر.. واللي قتله أقرب واحد ليه! تفتكر مين اللي قتله؟ اكتب ف",
-   "permalink": "https://www.facebook.com/reel/1123909513613640/"
   },
   {
    "engagement": 15,
@@ -139,9 +132,326 @@
    "when": "2026-12-01 17:58",
    "text": "سلطان هدّ القهاوي في إسطنبول... وقتل ناس بسبب الدخان!  مراد الرابع مسك الحكم سنة 1623 وعمر",
    "permalink": "https://www.facebook.com/reel/2938376779878261/"
+  },
+  {
+   "engagement": 9,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-04 00:21",
+   "text": "لقد حصلتُ على ما يزيد عن ‏١٠٠‏ من التفاعلات على منشوراتي الأسبوع الماضي! شكرًا للجميع على ",
+   "permalink": "https://www.facebook.com/reel/2286830915204420/"
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-12 08:58",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة عين جالوت ٣ سبتمبر ١٢٦٠ في فلسطين: قطز وبيبرس ضد كتبغا نائب هولاكو، وأول هزيمة كبيرة"
+  },
+  {
+   "when": "2026-12-12 07:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سقوط بغداد ١٢٥٨: هولاكو حاصرها من ٢٩ يناير لـ١٠ فبراير، والخليفة المستعصم اتقتل، والخلافة "
+  },
+  {
+   "when": "2026-12-12 06:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة فارنا ١٠ نوفمبر ١٤٤٤ في بلغاريا: مراد الثاني ضد الصليبيين بقيادة فلاديسلاوس الثالث م"
+  },
+  {
+   "when": "2026-12-12 05:53",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة بتروفارادين ٥ أغسطس ١٧١٦ (نوفي ساد حالياً): الصدر الأعظم داماد علي باشا حاصر القلعة،"
+  },
+  {
+   "when": "2026-12-12 04:51",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار طرابزون وانتهى ١٥ أغسطس ١٤٦١: محمد الفاتح ضد الإمبراطور ديفيد كومنينوس، حصار بري وبحر"
+  },
+  {
+   "when": "2026-12-12 03:51",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة زنتا ١١ سبتمبر ١٦٩٧ على نهر تيسا: مصطفى الثاني خرج من أدرنة ١٨ أبريل بـ١٠٠ ألف، ويوج"
+  },
+  {
+   "when": "2026-12-12 02:48",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "صلح كارلوفيتز ٢٦ يناير ١٦٩٩ في كارلوفتسي بصربيا، نهاية حرب ١٦٨٣–١٦٩٩، والنمسا خدت المجر وك"
+  },
+  {
+   "when": "2026-12-12 01:44",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار قندية (هيراكليون) في كريت ١٦٤٨–١٦٦٩: العثمانيين نزلوا كريت ١٦٤٥ بـ٦٠ ألف جندي، وخدوا "
+  },
+  {
+   "when": "2026-12-12 00:41",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة ليبانت ٧ أكتوبر ١٥٧١ في خليج باتراس: العصبة المقدسة بقيادة دون خوان النمساوي ضد الأس"
+  },
+  {
+   "when": "2026-12-11 23:29",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة الريدانية ٢٢ يناير ١٥١٧ قرب القاهرة: سليم الأول ضد طومان باي، والصدر الأعظم سنان باش"
+  },
+  {
+   "when": "2026-12-11 22:30",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار رودس ١٥٢٢: سليمان القانوني ضد فرسان القديس يوحنا بقيادة فيلييه دو ليل آدام، بعد محاول"
+  },
+  {
+   "when": "2026-12-11 22:10",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "ليبانت ١٥٧١: أكبر معركة بحرية في التاريخ الحديث.  إيه أول حاجة لفتت نظرك في الفيديو؟ قولي "
+  },
+  {
+   "when": "2026-12-11 22:10",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "رودس ١٥٢٢: ستة شهور مدفعية هدّت أقوى قلعة في البحر.  إيه أول حاجة لفتت نظرك في الفيديو؟ قو"
+  },
+  {
+   "when": "2026-12-11 22:09",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "نيقوبولس ١٣٩٦: آخر حملة صليبية كبيرة اتكسرت في يوم واحد.  إيه أول حاجة لفتت نظرك في الفيدي"
+  },
+  {
+   "when": "2026-12-11 22:09",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حلقة عن الإنكشارية: من أقوى جيش في أوروبا لنقابة مسلحة قتلت سلطانها.  نبدأ بالحقائق، وبعدي"
+  },
+  {
+   "when": "2026-12-11 21:29",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة نيقوبولس ٢٥ سبتمبر ١٣٩٦ على الدانوب في بلغاريا: جيش صليبي بقيادة سيجيسموند ملك المجر"
+  },
+  {
+   "when": "2026-12-11 21:10",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "بلغراد اتفتحت في ٢٩ أغسطس ١٥٢١ بعد حصار، وبقت بعدها واحدة من أهم مدن العثمانيين في البلقان"
+  },
+  {
+   "when": "2026-12-11 20:17",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة چيلدير ٩ أغسطس ١٥٧٨ قرب قارص: لالا مصطفى باشا ضد الصفويين، وبعدها تبليسي وكارتلي وكا"
+  },
+  {
+   "when": "2026-12-11 19:11",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "القسطنطينية وقعت بعد حصار ٥٥ يومًا، لكن الحكاية الأغرب كانت السفن اللي وصلت للقرن الذهبي م"
+  },
+  {
+   "when": "2026-12-11 19:07",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة كوسوفو الثانية ١٧–٢٠ أكتوبر ١٤٤٨: مراد الثاني ضد يوحنا هونيادي، رد على هزيمة فارنا ١"
+  },
+  {
+   "when": "2026-12-11 18:05",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "دخول بغداد ديسمبر ١٥٣٤ في حملة العراقين، والشاه طهماسب ساب المدينة وهرب  إيه اللي بيخلي مد"
+  },
+  {
+   "when": "2026-12-11 17:12",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في 29 مايو 1453، سقطت القسطنطينية بيد السلطان العثماني محمد الفاتح بعد حصار استمر 55 يومًا"
+  },
+  {
+   "when": "2026-12-11 17:02",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار بلغراد ٢٥ يونيو – ٢٩ أغسطس ١٥٢١ بقيادة سليمان القانوني، تالت محاولة عثمانية على المدي"
+  },
+  {
+   "when": "2026-12-11 15:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "موهاج الثانية ١٢ أغسطس ١٦٨٧ عند جبل هارشاني: محمد الرابع والصدر الأعظم سليمان باشا ضد شارل"
+  },
+  {
+   "when": "2026-12-11 14:52",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار إيجر ٢٠ سبتمبر – ١٢ أكتوبر ١٥٩٦: حوالي ٧ آلاف مدافع في القلعة ضد جيش عثماني حوالي ١٥ "
+  },
+  {
+   "when": "2026-12-11 13:47",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "قلعة أزوف اتاخدت بيد القوزاق ١٦٣٧، وحصار ١٦٤١ من ٢١ أبريل، والقوزاق سابوها ١٦٤٢  إيه اللي "
+  },
+  {
+   "when": "2026-12-11 12:42",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار قازان أغسطس–أكتوبر ١٥٥٢: جيش إيفان الرابع حوالي ١٥٠ ألف، وقلعة سفياتشسك الخشب ١٥٥١ عل"
+  },
+  {
+   "when": "2026-12-11 11:38",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "مرصد إسطنبول ١٥٧٧ بأمر مراد الثالث وتقي الدين الشامي، وحوالي ١٠ آلاف قطعة ذهبية، واتهدم ١٥"
+  },
+  {
+   "when": "2026-12-11 11:07",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "ملك الصرب قتل سفير المسلمين… فطلع السلطان بنفسه ومعاه ٣٠ ألف جمل 🐪  فتح بلغراد 1521: سلسلة"
+  },
+  {
+   "when": "2026-12-11 10:31",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "صلح زيتفاتوروك ١١ نوفمبر ١٦٠٦ عند مصب نهر جيتافا، أنهى الحرب الطويلة ١٣ سنة، وحوّل الجزية "
+  },
+  {
+   "when": "2026-12-11 09:29",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة سيساك ٢٢ يونيو ١٥٩٣ في كرواتيا، وبداية الحرب الطويلة اللي انتهت بصلح ١٦٠٦  إيه اللي "
+  },
   {
    "when": "2026-12-11 09:07",
    "kind": "صورة/ألبوم",
@@ -2756,8 +3066,8 @@
    "when": "2026-12-05 21:32",
    "kind": "فيديو/ريل",
    "views": null,
-   "engagement": 1,
-   "reactions": 1,
+   "engagement": 2,
+   "reactions": 2,
    "comments": 0,
    "shares": 0,
    "text": ""
@@ -3486,9 +3796,9 @@
    "when": "2026-12-04 00:21",
    "kind": "فيديو/ريل",
    "views": null,
-   "engagement": 2,
-   "reactions": 2,
-   "comments": 0,
+   "engagement": 9,
+   "reactions": 3,
+   "comments": 3,
    "shares": 0,
    "text": "لقد حصلتُ على ما يزيد عن ‏١٠٠‏ من التفاعلات على منشوراتي الأسبوع الماضي! شكرًا للجميع على "
   },
@@ -3776,8 +4086,8 @@
    "when": "2026-12-02 09:31",
    "kind": "نص",
    "views": null,
-   "engagement": 2,
-   "reactions": 2,
+   "engagement": 3,
+   "reactions": 3,
    "comments": 0,
    "shares": 0,
    "text": "ندعوكم للأنضمام لجبرول غزوات التاريخ الاسلامي علي مر العصور انضم لتجد كل جديد"
@@ -4831,139 +5141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "بامسي بيرك.. المحارب اللي ميعرفش معنى التراجع ⚔️ أقوى لحظاته متجمعة في ريل واحد. إيه أكتر "
-  },
-  {
-   "when": "2026-11-25 04:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 3,
-   "reactions": 1,
-   "comments": 1,
-   "shares": 0,
-   "text": "معركة موهاج ⚔️ في 29 أغسطس 1526، السلطان سليمان القانوني قاد جيش العثمانيين في سهل موهاج ج"
-  },
-  {
-   "when": "2026-11-25 03:20",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 2,
-   "comments": 1,
-   "shares": 0,
-   "text": "فتح القسطنطينية 🏰 في 29 مايو 1453، سلطان شاب عنده 21 سنة بس، محمد الفاتح، حقق الحلم اللي ب"
-  },
-  {
-   "when": "2026-11-24 22:38",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 10,
-   "reactions": 5,
-   "comments": 1,
-   "shares": 1,
-   "text": "الجزء التاني مقتل بامس  تابعو الصفحه ليصلكم كل جديد ولسه الي جاي كله حقائق متذكرتش في الدر"
-  },
-  {
-   "when": "2026-11-24 21:31",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 5,
-   "reactions": 5,
-   "comments": 0,
-   "shares": 0,
-   "text": "بامسي ليه 3 قبور؟! بامسي اتقتل غدر.. واللي قتله أقرب واحد ليه! تفتكر مين اللي قتله؟ اكتب ف"
-  },
-  {
-   "when": "2026-11-24 21:29",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 23,
-   "reactions": 9,
-   "comments": 4,
-   "shares": 2,
-   "text": "بامسي ليه 3 قبور؟! بامسي اتقتل غدر.. واللي قتله أقرب واحد ليه! تفتكر مين اللي قتله؟ اكتب ف"
-  },
-  {
-   "when": "2026-11-13 23:18",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 5,
-   "reactions": 5,
-   "comments": 0,
-   "shares": 0,
-   "text": "رايح الهند.. لقى أمريكا! 😱 راجل طلع يجيب فلفل.. رجع بأمريكا كلها بالغلط! ومات وهو فاكر نفس"
-  },
-  {
-   "when": "2026-11-10 14:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 3,
-   "reactions": 3,
-   "comments": 0,
-   "shares": 0,
-   "text": ""
-  },
-  {
-   "when": "2026-11-10 14:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 9,
-   "reactions": 6,
-   "comments": 0,
-   "shares": 1,
-   "text": "معركة اليرموك الي مهتم يعمل تعليق بأسم الغزوه الي عايزني اعمل حلقه عنها"
-  },
-  {
-   "when": "2026-11-06 10:18",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 8,
-   "reactions": 8,
-   "comments": 0,
-   "shares": 0,
-   "text": "🔥 الدولة العثمانية… إمبراطورية صنعت التاريخ! 🔥  من خيام الأناضول الصغيرة… إلى واحدة من أعظ"
-  },
-  {
-   "when": "2026-11-06 09:41",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 9,
-   "reactions": 7,
-   "comments": 1,
-   "shares": 0,
-   "text": "🔥 الدولة العثمانية… إمبراطورية صنعت التاريخ! 🔥  من خيام الأناضول الصغيرة… إلى واحدة من أعظ"
-  },
-  {
-   "when": "2026-11-05 23:08",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 4,
-   "comments": 0,
-   "shares": 0,
-   "text": ""
-  },
-  {
-   "when": "2026-11-05 23:08",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 5,
-   "reactions": 5,
-   "comments": 0,
-   "shares": 0,
-   "text": ""
-  },
-  {
-   "when": "2026-11-05 23:08",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 4,
-   "comments": 0,
-   "shares": 0,
-   "text": ""
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AuW8IRtXII95sHbYLZFGgTn\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AFmZGWuPHLUJGt9LkLg525O\"}}"
  ]
 }
