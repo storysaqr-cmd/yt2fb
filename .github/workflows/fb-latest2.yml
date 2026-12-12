@@ -1,0 +1,23 @@
+name: fb-latest2
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  latest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: write latest
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          set -e
+          echo 'aW1wb3J0IGpzb24sIG9zLCB1cmxsaWIucmVxdWVzdCwgdXJsbGliLnBhcnNlClRPS0VOID0gb3MuZW52aXJvblsiRkJfUEFHRV9UT0tFTiJdLnN0cmlwKCkKUEFHRSA9IGpzb24ubG9hZChvcGVuKCJjb25maWcuanNvbiIsIGVuY29kaW5nPSJ1dGYtOCIpKVsicGFnZV9pZCJdCnVybCA9ICJodHRwczovL2dyYXBoLmZhY2Vib29rLmNvbS92MjMuMC8lcy9wb3N0cz9maWVsZHM9aWQsY3JlYXRlZF90aW1lLG1lc3NhZ2UmbGltaXQ9OCZhY2Nlc3NfdG9rZW49JXMiICUgKFBBR0UsIHVybGxpYi5wYXJzZS5xdW90ZShUT0tFTikpCndpdGggdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmwsIHRpbWVvdXQ9NjApIGFzIHI6CiAgICBkID0ganNvbi5sb2FkKHIpCmxpbmVzID0gW10KZm9yIHAgaW4gZC5nZXQoImRhdGEiLCBbXSk6CiAgICBtc2cgPSAocC5nZXQoIm1lc3NhZ2UiKSBvciAiIikucmVwbGFjZSgiXG4iLCAiICIpWzo2MF0KICAgIGxpbmVzLmFwcGVuZCgifCAlcyB8ICVzIHwgJXMgfCIgJSAocFsiaWQiXSwgcFsiY3JlYXRlZF90aW1lIl0sIG1zZykpCm9wZW4oIkxBVEVTVF9QT1NUUy5tZCIsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIiMg2KPYrdiv2Ksg2KjZiNiz2KrYp9iqINin2YTYtdmB2K3YqVxuXG58IGlkIHwgY3JlYXRlZCB8IG1lc3NhZ2UgfFxufC0tLXwtLS18LS0tfFxuIiArICJcbiIuam9pbihsaW5lcykgKyAiXG4iKQpwcmludCgid3JvdGUiLCBsZW4obGluZXMpKQo=' | base64 -d > /tmp/l.py
+          python3 /tmp/l.py
+      - name: save
+        run: |
+          git config user.name "fb-latest"
+          git config user.email "fb-latest@users.noreply.github.com"
+          git add LATEST_POSTS.md
+          git diff --cached --quiet || (git commit -m "latest posts" && git pull --rebase --autostash && git push)
