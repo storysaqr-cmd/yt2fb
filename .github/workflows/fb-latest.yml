@@ -1,0 +1,17 @@
+name: fb-latest-posts
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  latest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: latest posts
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          set -e
+          echo 'aW1wb3J0IGpzb24sIG9zLCB1cmxsaWIucmVxdWVzdCwgdXJsbGliLnBhcnNlClRPS0VOID0gb3MuZW52aXJvblsiRkJfUEFHRV9UT0tFTiJdLnN0cmlwKCkKUEFHRSA9IGpzb24ubG9hZChvcGVuKCJjb25maWcuanNvbiIsIGVuY29kaW5nPSJ1dGYtOCIpKVsicGFnZV9pZCJdCnVybCA9ICJodHRwczovL2dyYXBoLmZhY2Vib29rLmNvbS92MjMuMC8lcy9wb3N0cz9maWVsZHM9aWQsY3JlYXRlZF90aW1lLG1lc3NhZ2UmbGltaXQ9NSZhY2Nlc3NfdG9rZW49JXMiICUgKFBBR0UsIHVybGxpYi5wYXJzZS5xdW90ZShUT0tFTikpCndpdGggdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmwsIHRpbWVvdXQ9NjApIGFzIHI6CiAgICBkID0ganNvbi5sb2FkKHIpCmZvciBwIGluIGQuZ2V0KCJkYXRhIiwgW10pOgogICAgbXNnID0gKHAuZ2V0KCJtZXNzYWdlIikgb3IgIiIpLnJlcGxhY2UoIlxuIiwgIiAiKVs6NTBdCiAgICBwcmludCgiUE9TVCIsIHBbImlkIl0sIHBbImNyZWF0ZWRfdGltZSJdLCAifCIsIG1zZykK' | base64 -d > /tmp/l.py
+          python3 /tmp/l.py
