@@ -1,12 +1,4 @@
-# بيانات صفحة غزوات
+# محاولة إضافة لينك المدونة في خانة الموقع
 
-## fields=name,website,about,description,link,username,emails,phone
-- **name**: ghazwat
-- **about**: من خيمة لامبراطورية حكمت العالم 600 سنة! قصة الدولة العثمانية اللي هتصدمك 😱
-
-هل تتخيل أن دولة بدأت بإمارة صغيرة يقودها عثمان بن أرطغرل سنة 1299، قدرت تحكم أوروبا وآسيا وأفريقيا؟
-
-في الحلقة دي هنحكي قصة الدولة العثمانية كاملة بأسلوب 【entity-الدحيح¦canonic
-- **link**: https://www.facebook.com/1448230888369030
-- **id**: 1448230888369030
-
+- PATCH: {"success":true}
+- بعد التعديل: {"name": "ghazwat", "website": "https://ghazwat-history.blogspot.com/", "link": "https://www.facebook.com/1448230888369030", "id": "1448230888369030"}
