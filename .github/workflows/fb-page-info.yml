@@ -1,0 +1,23 @@
+name: fb-page-info
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: read page
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          set -e
+          echo 'aW1wb3J0IGpzb24sIG9zLCB1cmxsaWIucmVxdWVzdCwgdXJsbGliLnBhcnNlClRPS0VOID0gb3MuZW52aXJvblsiRkJfUEFHRV9UT0tFTiJdLnN0cmlwKCkKUEFHRSA9IGpzb24ubG9hZChvcGVuKCJjb25maWcuanNvbiIsIGVuY29kaW5nPSJ1dGYtOCIpKVsicGFnZV9pZCJdCmZpZWxkcyA9ICJuYW1lLHdlYnNpdGUsZW1haWxzLHBob25lLGFib3V0LGRlc2NyaXB0aW9uLGdlbmVyYWxfaW5mbyxsaW5rLHVzZXJuYW1lLHBlcnNvbmFsX3dlYnNpdGUscGVyc29uYWxfaW50ZXJlc3RzLHdlYnNpdGUiCnVybCA9ICJodHRwczovL2dyYXBoLmZhY2Vib29rLmNvbS92MjMuMC8lcz9maWVsZHM9JXMmYWNjZXNzX3Rva2VuPSVzIiAlIChQQUdFLCBmaWVsZHMsIHVybGxpYi5wYXJzZS5xdW90ZShUT0tFTikpCndpdGggdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmwsIHRpbWVvdXQ9NjApIGFzIHI6CiAgICBkID0ganNvbi5sb2FkKHIpCmxpbmVzID0gWyIjINio2YrYp9mG2KfYqiDYtdmB2K3YqSDYutiy2YjYp9iqIiwgIiJdCmZvciBrLCB2IGluIGQuaXRlbXMoKToKICAgIGxpbmVzLmFwcGVuZCgiLSAqKiVzKio6ICVzIiAlIChrLCB2KSkKb3BlbigiUEFHRV9JTkZPLm1kIiwgInciLCBlbmNvZGluZz0idXRmLTgiKS53cml0ZSgiXG4iLmpvaW4obGluZXMpICsgIlxuIikKcHJpbnQoIm9rIiwgbGlzdChkLmtleXMoKSkpCg==' | base64 -d > /tmp/info.py
+          python3 /tmp/info.py
+      - name: save
+        run: |
+          git config user.name "fb-page-info"
+          git config user.email "fb-page-info@users.noreply.github.com"
+          git add PAGE_INFO.md
+          git diff --cached --quiet || (git commit -m "page info" && git pull --rebase --autostash && git push)
