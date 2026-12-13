@@ -1,0 +1,23 @@
+name: fb-set-website
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: set website
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          set -e
+          echo 'aW1wb3J0IGpzb24sIG9zLCB1cmxsaWIucmVxdWVzdCwgdXJsbGliLnBhcnNlLCB1cmxsaWIuZXJyb3IKVE9LRU4gPSBvcy5lbnZpcm9uWyJGQl9QQUdFX1RPS0VOIl0uc3RyaXAoKQpQQUdFID0ganNvbi5sb2FkKG9wZW4oImNvbmZpZy5qc29uIiwgZW5jb2Rpbmc9InV0Zi04IikpWyJwYWdlX2lkIl0KU0lURSA9ICJodHRwczovL2doYXp3YXQtaGlzdG9yeS5ibG9nc3BvdC5jb20iCm91dCA9IFsiIyDZhdit2KfZiNmE2Kkg2KXYttin2YHYqSDZhNmK2YbZgyDYp9mE2YXYr9mI2YbYqSDZgdmKINiu2KfZhtipINin2YTZhdmI2YLYuSIsICIiXQoKZGF0YSA9IHVybGxpYi5wYXJzZS51cmxlbmNvZGUoeyJ3ZWJzaXRlIjogU0lURSwgImFjY2Vzc190b2tlbiI6IFRPS0VOfSkuZW5jb2RlKCkKcmVxID0gdXJsbGliLnJlcXVlc3QuUmVxdWVzdCgiaHR0cHM6Ly9ncmFwaC5mYWNlYm9vay5jb20vdjIzLjAvIiArIFBBR0UsIGRhdGE9ZGF0YSwgbWV0aG9kPSJQT1NUIikKdHJ5OgogICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD02MCkgYXMgcjoKICAgICAgICBvdXQuYXBwZW5kKCItIFBBVENIOiAlcyIgJSByLnJlYWQoKS5kZWNvZGUoKVs6MjAwXSkKZXhjZXB0IHVybGxpYi5lcnJvci5IVFRQRXJyb3IgYXMgZToKICAgIG91dC5hcHBlbmQoIi0gUEFUQ0ggRkFJTCAlczogJXMiICUgKGUuY29kZSwgZS5yZWFkKCkuZGVjb2RlKCJ1dGYtOCIsICJyZXBsYWNlIilbOjMwMF0pKQoKdXJsID0gImh0dHBzOi8vZ3JhcGguZmFjZWJvb2suY29tL3YyMy4wLyVzP2ZpZWxkcz1uYW1lLHdlYnNpdGUsbGluayZhY2Nlc3NfdG9rZW49JXMiICUgKFBBR0UsIHVybGxpYi5wYXJzZS5xdW90ZShUT0tFTikpCnRyeToKICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmwsIHRpbWVvdXQ9NjApIGFzIHI6CiAgICAgICAgZCA9IGpzb24ubG9hZChyKQogICAgb3V0LmFwcGVuZCgiLSDYqNi52K8g2KfZhNiq2LnYr9mK2YQ6ICVzIiAlIGpzb24uZHVtcHMoZCwgZW5zdXJlX2FzY2lpPUZhbHNlKSkKZXhjZXB0IHVybGxpYi5lcnJvci5IVFRQRXJyb3IgYXMgZToKICAgIG91dC5hcHBlbmQoIi0gR0VUIEZBSUwgJXM6ICVzIiAlIChlLmNvZGUsIGUucmVhZCgpLmRlY29kZSgidXRmLTgiLCAicmVwbGFjZSIpWzozMDBdKSkKCm9wZW4oIlBBR0VfSU5GTy5tZCIsICJ3IiwgZW5jb2Rpbmc9InV0Zi04Iikud3JpdGUoIlxuIi5qb2luKG91dCkgKyAiXG4iKQpwcmludCgiZG9uZSIpCg==' | base64 -d > /tmp/setweb.py
+          python3 /tmp/setweb.py
+      - name: save
+        run: |
+          git config user.name "fb-set-website"
+          git config user.email "fb-set-website@users.noreply.github.com"
+          git add PAGE_INFO.md
+          git diff --cached --quiet || (git commit -m "page website" && git pull --rebase --autostash && git push)
