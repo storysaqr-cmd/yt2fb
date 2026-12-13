@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13 22:09",
+ "generated_at": "2026-12-13 22:13",
  "timezone": "Africa/Cairo",
  "graph_version": "v23.0",
  "page": {
@@ -11,8 +11,8 @@
  },
  "window": {
   "days": 7,
-  "from": "2026-12-06 22:09",
-  "to": "2026-12-13 22:09"
+  "from": "2026-12-06 22:13",
+  "to": "2026-12-13 22:13"
  },
  "page_metrics_7d": {},
  "page_metric_errors": {
@@ -35,27 +35,27 @@
   "page_follows/last_90d": "data_len=0",
   "page_post_engagements/last_28d": "data_len=0",
   "page_follows/60d_window": "data_len=0",
-  "control_followers_count": "ok: 326"
+  "control_followers_count": "ok: 327"
  },
  "totals_7d": {
-  "posts": 321,
+  "posts": 322,
   "reactions": 3,
   "comments": 0,
   "shares": 6,
   "engagement": 9
  },
  "by_kind": {
+  "video/reel": {
+   "posts": 224,
+   "engagement": 5,
+   "shares": 2,
+   "views": 0,
+   "views_n": 0
+  },
   "photo": {
    "posts": 69,
    "engagement": 0,
    "shares": 0,
-   "views": 0,
-   "views_n": 0
-  },
-  "video/reel": {
-   "posts": 223,
-   "engagement": 5,
-   "shares": 2,
    "views": 0,
    "views_n": 0
   },
@@ -151,6 +151,20 @@
   }
  ],
  "rows": [
+  {
+   "id": "1448230888369030_122115419235528987",
+   "when": "2026-12-13 22:12",
+   "kind": "video/reel",
+   "text": "معركة وادي لكة ١٩ يوليو ٧١١ في جنوب إسبانيا: طارق بن زياد ضد القوط بقيادة الملك ",
+   "link": "https://www.facebook.com/reel/1880770186250929/",
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "engagement": 0,
+   "views": null,
+   "viewers": null,
+   "insights_note": "empty response"
+  },
   {
    "id": "1448230888369030_122115412635528987",
    "when": "2026-12-13 21:24",
