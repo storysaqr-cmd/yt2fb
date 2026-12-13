@@ -209,17 +209,55 @@ def page_insights():
             continue
         items = (data or {}).get("data") or []
         if not items:
-            errs[metric] = "empty response (no values)"
-            debug[metric] = json.dumps(data, ensure_ascii=False)[:200]
+            errs[metric] = "empty response (data: [])"
+            debug[metric] = "data_len=0 keys=%s" % ",".join(sorted((data or {}).keys()))
             continue
         if metric in ("page_follows",):
             got[metric] = last_value(data, metric)
         else:
             got[metric] = sum_values(data, metric)
-        debug[metric] = "ok: %s" % json.dumps(
-            (items[0].get("values") or [])[-2:], ensure_ascii=False
-        )[:160]
+        debug[metric] = "ok: %d values, last=%s" % (
+            len(items[0].get("values") or []),
+            json.dumps((items[0].get("values") or [])[-1:], ensure_ascii=False)[:60],
+        )
     return got, errs, debug
+
+
+def deep_probe():
+    """لو كل الإنسايتس رجعت فاضية: نتأكد إن الفاضي ده بسبب الصلاحية مش بسبب الفترة.
+
+    بنجرب نفس المتركس على نوافذ مختلفة (٩٠ يوم / شهر) — من غير أي محاولة
+    للالتفاف على الصلاحيات. بنسجل طول الرد وبس، مفيش أي توكن في المخرجات.
+    """
+    out = {}
+    now = datetime.now(CAIRO)
+    probes = [
+        ("page_follows/last_90d", {"metric": "page_follows", "period": "day", "date_preset": "last_90d"}),
+        ("page_post_engagements/last_28d", {"metric": "page_post_engagements", "period": "day", "date_preset": "last_28d"}),
+        (
+            "page_follows/60d_window",
+            {
+                "metric": "page_follows",
+                "period": "day",
+                "since": str(int((now - timedelta(days=60)).timestamp())),
+                "until": str(int((now - timedelta(days=30)).timestamp())),
+            },
+        ),
+    ]
+    for label, params in probes:
+        data, err = api_get("/%s/insights" % PAGE_ID, params, retries=2)
+        if err:
+            out[label] = "error: %s" % err[:160]
+            continue
+        items = (data or {}).get("data") or []
+        out[label] = "data_len=%d" % len(items)
+        time.sleep(0.3)
+    # هل الـendpoint نفسه بيرفض؟ بنجرب قراءة حقل عادي معروف إنه شغال
+    check, cerr = api_get("/%s" % PAGE_ID, {"fields": "followers_count"})
+    out["control_followers_count"] = (
+        "ok: %s" % (check or {}).get("followers_count") if not cerr else "error: %s" % cerr[:160]
+    )
+    return out
 
 
 def post_insights(post_id, budget):
@@ -306,6 +344,9 @@ def main():
         time.sleep(0.25)
 
     page_metrics, page_metric_errors, page_debug = page_insights()
+    diagnostics = {}
+    if not page_metrics:
+        diagnostics = deep_probe()
 
     views_rows = [r for r in rows if r["views"] is not None]
     viewers_rows = [r for r in rows if r["viewers"] is not None]
@@ -357,6 +398,7 @@ def main():
         "page_metrics_7d": page_metrics,
         "page_metric_errors": page_metric_errors,
         "page_metric_debug": page_debug,
+        "diagnostics": diagnostics,
         "totals_7d": totals,
         "by_kind": by_kind,
         "insights_available": insights_ok,
@@ -411,6 +453,11 @@ def main():
         L.append("")
         L.append("متركسات الصفحة اللي فشلت:")
         for k, v in page_metric_errors.items():
+            L.append("- `%s` → %s" % (k, v))
+    if diagnostics:
+        L.append("")
+        L.append("تشخيص (نوافذ زمنية مختلفة، نفس التوكن):")
+        for k, v in diagnostics.items():
             L.append("- `%s` → %s" % (k, v))
     if PERMISSION_HINTS:
         L.append("")
