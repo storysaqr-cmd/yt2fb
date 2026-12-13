@@ -1,0 +1,28 @@
+name: fb-post-jp3
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: mark seen first
+        run: |
+          set -e
+          echo 'aW1wb3J0IGpzb24KVklEID0gInhlVzgtNXZTMnlvIgpzdCA9IGpzb24ubG9hZChvcGVuKCJzdGF0ZS5qc29uIiwgZW5jb2Rpbmc9InV0Zi04IikpCmlmIFZJRCBpbiBzdFsic2VlbiJdOgogICAgcHJpbnQoIkFMUkVBRFkiLCBWSUQpCmVsc2U6CiAgICBzdFsic2VlbiJdLmFwcGVuZChWSUQpCiAgICBqc29uLmR1bXAoc3QsIG9wZW4oInN0YXRlLmpzb24iLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLCBlbnN1cmVfYXNjaWk9RmFsc2UpCiAgICBwcmludCgiTUFSS0VEIiwgVklELCBsZW4oc3RbInNlZW4iXSkpCg==' | base64 -d > /tmp/mark.py
+          python3 /tmp/mark.py
+      - name: push state
+        run: |
+          git config user.name "fb-post-jp3"
+          git config user.email "fb-post-jp3@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "mark seen: xeW8-5vS2yo" && git pull --rebase --autostash && git push)
+      - name: post to page
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          set -e
+          echo 'aW1wb3J0IGpzb24sIG9zLCB1cmxsaWIucmVxdWVzdCwgdXJsbGliLnBhcnNlLCB1cmxsaWIuZXJyb3IKVE9LRU4gPSBvcy5lbnZpcm9uWyJGQl9QQUdFX1RPS0VOIl0uc3RyaXAoKQpQQUdFID0ganNvbi5sb2FkKG9wZW4oImNvbmZpZy5qc29uIiwgZW5jb2Rpbmc9InV0Zi04IikpWyJwYWdlX2lkIl0KVklEID0gInhlVzgtNXZTMnlvIgpNU0cgPSAi2LPYp9mK2LrZiCDYqtin2YPYp9mF2YjYsdmKINit2KfYsdioINin2YTYrdmD2YjZhdipINin2YTZhNmKINmH2Ygg2YbZgdiz2Ycg2KjZhtin2YfYp+KApiDYpdi12YTYp9it2KfYqiDZhdmK2KzZiiDYqNiv2KPYqiDYqNit2LHYqCDYo9mH2YTZitip2Iwg2YXYtCDYqNiu2LfYp9ioLlxuXG7Yp9mE2KzYstihINin2YTYq9in2YTYqyDZhdmGINiq2KfYsdmK2K4g2KfZhNmK2KfYqNin2YY6INin2YbZgtmE2KfYqCDZg9mK2YjYqtmIINmB2Yog2YrZhtin2YrYsSDZodmo2abZqNiMINmI2KLYrtixINmF2YLYp9mI2YXYqSDYp9iz2KrYs9mE2YXYqiDZgdmKINmK2YjZhtmK2Ygg2aHZqNmm2anYjCDZiNil2YTYutin2KEg2KfZhNmF2YbYp9i32YIg2KfZhNil2YLYt9in2LnZitipINiz2YbYqSDZodmo2afZodiMINmI2KfZhNiq2KzZhtmK2K8g2KfZhNil2YTYstin2YXZitiMINmI2KfZhNmF2KfYr9ipINin2YTYo9mI2YTZiSDZhdmGINiv2LPYqtmI2LEg2aHZqNmo2akg2KfZhNmE2Yog2KjYqtit2YXZiiDYp9mE2LPZhNin2YTYqSDYqNmC2KfZhtmI2YYg2YXZg9iq2YjYqCDZhdi0INio2KPYs9i32YjYsdipLlxuXG7YpdmK2Ycg2KPZiNmEINit2KfYrNipINmE2YHYqtiqINmG2LjYsdmDINmB2Yog2KfZhNmB2YrYr9mK2YjYnyDZgtmI2YTZiiDZgdmKINin2YTYqti52YTZitmC2KfYqiDwn5GHXG5cbtiq2KfYqNi52YbYpzpcbuKWtu+4jyDZitmI2KrZitmI2KggKNin2YTZgtmG2KfYqSk6IGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL2NoYW5uZWwvVUN6RGRmWUZoRk4tbWpSdHNKdmtIWWJRXG7wn5O4INin2YbYs9iq2KzYsdin2YU6IGh0dHBzOi8vd3d3Lmluc3RhZ3JhbS5jb20vZm91a2FsbDIzNjcvXG7wn461INiq2YrZgyDYqtmI2YM6IGh0dHBzOi8vd3d3LnRpa3Rvay5jb20vQHN0b3J5LnNhcXJcbvCfk4wg2KjZitmG2KrYsdiz2Ko6IGh0dHBzOi8vd3d3LnBpbnRlcmVzdC5jb20vc3Rvcnltb3N0YWZhL1xu8J+TnSDYp9mE2YXYr9mI2YbYqTogaHR0cHM6Ly9naGF6d2F0LWhpc3RvcnkuYmxvZ3Nwb3QuY29tXG5cbiPYqtin2LHZitiuX9in2YTZitin2KjYp9mGICPYpdi12YTYp9it2KfYql/ZhdmK2KzZiiAj2YXZitmGX9io2YrZg9iq2Khf2KfZhNiq2KfYsdmK2K4gI9iv2LPYqtmI2LFf2YXZitis2YogI9i62LLZiNin2Kpcblxu2LnYp9mK2LIg2KrZhti02LEg2K3Zg9in2YrYp9iq2YPYnyDZhdmG2LXYqSDYo9mK2KfZhSDYqNiq2YHYqtit2YTZgyDZhdiz2KfYrdipINiq2YPYqtioINmB2YrZh9inINmI2KrZiNi12YQg2YTZhtin2LMg2KjYqtit2Kgg2KfZhNiq2KfYsdmK2K4uXG7wn5SXINij2YrYp9mFICjYr9i52YjYqSk6IGh0dHBzOi8vYXl5YW0uY29tL2xvZ2luP21vZGU9Y3JlYXRlJmludj0xMDQ4Nzlcblxu8J+bje+4jyDYp9mE2YXYqtis2LE6IGh0dHBzOi8vcGF5aGlwLmNvbS9HaGF6d2F0UHVibGlzaGluZyIKZGF0YSA9IHVybGxpYi5wYXJzZS51cmxlbmNvZGUoeyJtZXNzYWdlIjogTVNHLCAibGluayI6ICJodHRwczovL3d3dy55b3V0dWJlLmNvbS93YXRjaD92PSIgKyBWSUQsICJhY2Nlc3NfdG9rZW4iOiBUT0tFTn0pLmVuY29kZSgidXRmLTgiKQpyZXEgPSB1cmxsaWIucmVxdWVzdC5SZXF1ZXN0KCJodHRwczovL2dyYXBoLmZhY2Vib29rLmNvbS92MjMuMC8iICsgUEFHRSArICIvZmVlZCIsIGRhdGE9ZGF0YSwgbWV0aG9kPSJQT1NUIikKdHJ5OgogICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD05MCkgYXMgcjoKICAgICAgICBwcmludCgiUE9TVEVEIiwganNvbi5sb2FkKHIpLmdldCgiaWQiKSkKZXhjZXB0IHVybGxpYi5lcnJvci5IVFRQRXJyb3IgYXMgZToKICAgIHByaW50KCJGQUlMIiwgZS5jb2RlLCBlLnJlYWQoKS5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKVs6NDAwXSkKICAgIHJhaXNlIFN5c3RlbUV4aXQoMSkK' | base64 -d > /tmp/post.py
+          python3 /tmp/post.py
