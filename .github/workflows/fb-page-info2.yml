@@ -1,0 +1,23 @@
+name: fb-page-info2
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: read page
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          set -e
+          echo 'aW1wb3J0IGpzb24sIG9zLCBzeXMsIHVybGxpYi5yZXF1ZXN0LCB1cmxsaWIucGFyc2UsIHVybGxpYi5lcnJvcgpUT0tFTiA9IG9zLmVudmlyb25bIkZCX1BBR0VfVE9LRU4iXS5zdHJpcCgpClBBR0UgPSBqc29uLmxvYWQob3BlbigiY29uZmlnLmpzb24iLCBlbmNvZGluZz0idXRmLTgiKSlbInBhZ2VfaWQiXQpsaW5lcyA9IFsiIyDYqNmK2KfZhtin2Kog2LXZgdit2Kkg2LrYstmI2KfYqiIsICIiXQpmb3IgZmllbGRzIGluICgibmFtZSx3ZWJzaXRlLGFib3V0LGRlc2NyaXB0aW9uLGxpbmssdXNlcm5hbWUsZW1haWxzLHBob25lIiwgIm5hbWUsd2Vic2l0ZSIsICJuYW1lIik6CiAgICB1cmwgPSAiaHR0cHM6Ly9ncmFwaC5mYWNlYm9vay5jb20vdjIzLjAvJXM/ZmllbGRzPSVzJmFjY2Vzc190b2tlbj0lcyIgJSAoUEFHRSwgZmllbGRzLCB1cmxsaWIucGFyc2UucXVvdGUoVE9LRU4pKQogICAgdHJ5OgogICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmwsIHRpbWVvdXQ9NjApIGFzIHI6CiAgICAgICAgICAgIGQgPSBqc29uLmxvYWQocikKICAgICAgICBsaW5lcy5hcHBlbmQoIiMjIGZpZWxkcz0lcyIgJSBmaWVsZHMpCiAgICAgICAgZm9yIGssIHYgaW4gZC5pdGVtcygpOgogICAgICAgICAgICBsaW5lcy5hcHBlbmQoIi0gKiolcyoqOiAlcyIgJSAoaywgdikpCiAgICAgICAgbGluZXMuYXBwZW5kKCIiKQogICAgICAgIGJyZWFrCiAgICBleGNlcHQgdXJsbGliLmVycm9yLkhUVFBFcnJvciBhcyBlOgogICAgICAgIGxpbmVzLmFwcGVuZCgiIyMgZmllbGRzPSVzIC0+IEZBSUwgJXMgJXMiICUgKGZpZWxkcywgZS5jb2RlLCBlLnJlYWQoKS5kZWNvZGUoInV0Zi04IiwgInJlcGxhY2UiKVs6MjAwXSkpCiAgICAgICAgbGluZXMuYXBwZW5kKCIiKQpvcGVuKCJQQUdFX0lORk8ubWQiLCAidyIsIGVuY29kaW5nPSJ1dGYtOCIpLndyaXRlKCJcbiIuam9pbihsaW5lcykgKyAiXG4iKQpwcmludCgiZG9uZSIpCg==' | base64 -d > /tmp/info.py
+          python3 /tmp/info.py
+      - name: save
+        run: |
+          git config user.name "fb-page-info2"
+          git config user.email "fb-page-info2@users.noreply.github.com"
+          git add PAGE_INFO.md
+          git diff --cached --quiet || (git commit -m "page info" && git pull --rebase --autostash && git push)
