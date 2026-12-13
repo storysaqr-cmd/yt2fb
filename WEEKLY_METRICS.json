@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13 22:03",
+ "generated_at": "2026-12-13 22:09",
  "timezone": "Africa/Cairo",
  "graph_version": "v23.0",
  "page": {
@@ -11,28 +11,34 @@
  },
  "window": {
   "days": 7,
-  "from": "2026-12-06 22:03",
-  "to": "2026-12-13 22:03"
+  "from": "2026-12-06 22:09",
+  "to": "2026-12-13 22:09"
  },
  "page_metrics_7d": {},
  "page_metric_errors": {
-  "page_media_view": "empty response (no values)",
-  "page_total_media_view_unique": "empty response (no values)",
-  "page_post_engagements": "empty response (no values)",
-  "page_views_total": "empty response (no values)",
-  "page_follows": "empty response (no values)",
-  "page_daily_unfollows_unique": "empty response (no values)"
+  "page_media_view": "empty response (data: [])",
+  "page_total_media_view_unique": "empty response (data: [])",
+  "page_post_engagements": "empty response (data: [])",
+  "page_views_total": "empty response (data: [])",
+  "page_follows": "empty response (data: [])",
+  "page_daily_unfollows_unique": "empty response (data: [])"
  },
  "page_metric_debug": {
-  "page_media_view": "{\"data\": [], \"paging\": {\"previous\": \"https://graph.facebook.com/v27.0/1448230888369030/insights?access_token=EAAXfZA6WWahYBTInpQIIpPVtsGoZB3QqJzq931Sld1UreKOyegJcOk0MSQZClKWKvRl4Y2OeyN1hWmnhPA8dVdiOvw",
-  "page_total_media_view_unique": "{\"data\": [], \"paging\": {\"previous\": \"https://graph.facebook.com/v27.0/1448230888369030/insights?access_token=EAAXfZA6WWahYBTInpQIIpPVtsGoZB3QqJzq931Sld1UreKOyegJcOk0MSQZClKWKvRl4Y2OeyN1hWmnhPA8dVdiOvw",
-  "page_post_engagements": "{\"data\": [], \"paging\": {\"previous\": \"https://graph.facebook.com/v27.0/1448230888369030/insights?access_token=EAAXfZA6WWahYBTInpQIIpPVtsGoZB3QqJzq931Sld1UreKOyegJcOk0MSQZClKWKvRl4Y2OeyN1hWmnhPA8dVdiOvw",
-  "page_views_total": "{\"data\": [], \"paging\": {\"previous\": \"https://graph.facebook.com/v27.0/1448230888369030/insights?access_token=EAAXfZA6WWahYBTInpQIIpPVtsGoZB3QqJzq931Sld1UreKOyegJcOk0MSQZClKWKvRl4Y2OeyN1hWmnhPA8dVdiOvw",
-  "page_follows": "{\"data\": [], \"paging\": {\"previous\": \"https://graph.facebook.com/v27.0/1448230888369030/insights?access_token=EAAXfZA6WWahYBTInpQIIpPVtsGoZB3QqJzq931Sld1UreKOyegJcOk0MSQZClKWKvRl4Y2OeyN1hWmnhPA8dVdiOvw",
-  "page_daily_unfollows_unique": "{\"data\": [], \"paging\": {\"previous\": \"https://graph.facebook.com/v27.0/1448230888369030/insights?access_token=EAAXfZA6WWahYBTInpQIIpPVtsGoZB3QqJzq931Sld1UreKOyegJcOk0MSQZClKWKvRl4Y2OeyN1hWmnhPA8dVdiOvw"
+  "page_media_view": "data_len=0 keys=data,paging",
+  "page_total_media_view_unique": "data_len=0 keys=data,paging",
+  "page_post_engagements": "data_len=0 keys=data,paging",
+  "page_views_total": "data_len=0 keys=data,paging",
+  "page_follows": "data_len=0 keys=data,paging",
+  "page_daily_unfollows_unique": "data_len=0 keys=data,paging"
+ },
+ "diagnostics": {
+  "page_follows/last_90d": "data_len=0",
+  "page_post_engagements/last_28d": "data_len=0",
+  "page_follows/60d_window": "data_len=0",
+  "control_followers_count": "ok: 326"
  },
  "totals_7d": {
-  "posts": 322,
+  "posts": 321,
   "reactions": 3,
   "comments": 0,
   "shares": 6,
@@ -40,7 +46,7 @@
  },
  "by_kind": {
   "photo": {
-   "posts": 70,
+   "posts": 69,
    "engagement": 0,
    "shares": 0,
    "views": 0,
@@ -4631,20 +4637,6 @@
    "kind": "video/reel",
    "text": "تفتكر ليه الكوبري بيدي اسم لمدينة كاملة؟ 🤔 اشترك من هنا: https://www.youtube.com",
    "link": "https://www.facebook.com/reel/2039528647204633/",
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "engagement": 0,
-   "views": null,
-   "viewers": null,
-   "insights_note": "empty response"
-  },
-  {
-   "id": "1448230888369030_122114017413528987",
-   "when": "2026-12-06 22:04",
-   "kind": "photo",
-   "text": "٨٠٠ مقاتل… هجموا بالليل على معسكر فيه آلاف، وطار راس ملك الصرب 🌙⚔️  معركة ماريتس",
-   "link": "https://www.facebook.com/122113104573528987/posts/122114017413528987",
    "reactions": 0,
    "comments": 0,
    "shares": 0,

@@ -1,11 +1,11 @@
 # أرقام أسبوعية — صفحة غزوات
 
-تاريخ القياس: 2026-12-13 22:03 (بتوقيت القاهرة) — آخر 7 يوم (2026-12-06 → 2026-12-13)
+تاريخ القياس: 2026-12-13 22:09 (بتوقيت القاهرة) — آخر 7 يوم (2026-12-06 → 2026-12-13)
 
 - الصفحة: ghazwat (id 1448230888369030)
 - المتابعين: 326
 - نسخة الـAPI: v23.0
-- البوستات/الريلز في الفترة: 322
+- البوستات/الريلز في الفترة: 321
 
 ## إجمالي آخر 7 يوم
 
@@ -24,16 +24,22 @@
 ## حالة قراءة الإنسايتس
 
 - مشاهدات البوستات: مش متاحة — الـAPI رجّع رد فاضي/خطأ
-- بوستات رجّعت مشاهدات: 0 من 322
-- بوستات رجّعت مشاهدين: 0 من 322
+- بوستات رجّعت مشاهدات: 0 من 321
+- بوستات رجّعت مشاهدين: 0 من 321
 
 متركسات الصفحة اللي فشلت:
-- `page_media_view` → empty response (no values)
-- `page_total_media_view_unique` → empty response (no values)
-- `page_post_engagements` → empty response (no values)
-- `page_views_total` → empty response (no values)
-- `page_follows` → empty response (no values)
-- `page_daily_unfollows_unique` → empty response (no values)
+- `page_media_view` → empty response (data: [])
+- `page_total_media_view_unique` → empty response (data: [])
+- `page_post_engagements` → empty response (data: [])
+- `page_views_total` → empty response (data: [])
+- `page_follows` → empty response (data: [])
+- `page_daily_unfollows_unique` → empty response (data: [])
+
+تشخيص (نوافذ زمنية مختلفة، نفس التوكن):
+- `page_follows/last_90d` → data_len=0
+- `page_post_engagements/last_28d` → data_len=0
+- `page_follows/60d_window` → data_len=0
+- `control_followers_count` → ok: 326
 
 ## أعلى ٥ بوستات بالتفاعل
 
@@ -370,13 +376,12 @@
 | 2026-12-07 00:03 | photo | أول مرة العثمانيين يشوفوا بنادق في وشهم… وحصار استمر شهور وف | 0 | 0 | 0 | 0 | - | - | https://www.facebook.com/122113104573528987/posts/122114043099528987 |
 | 2026-12-06 23:34 | video/reel | تفتكر إيه اللي بيخلّي قرية تبقى مركز إقليم في نص قرن؟ 🤔 اشتر | 3 | 1 | 0 | 2 | - | - | https://www.facebook.com/reel/2204192603805224/ |
 | 2026-12-06 22:36 | video/reel | تفتكر ليه الكوبري بيدي اسم لمدينة كاملة؟ 🤔 اشترك من هنا: htt | 0 | 0 | 0 | 0 | - | - | https://www.facebook.com/reel/2039528647204633/ |
-| 2026-12-06 22:04 | photo | ٨٠٠ مقاتل… هجموا بالليل على معسكر فيه آلاف، وطار راس ملك الص | 0 | 0 | 0 | 0 | - | - | https://www.facebook.com/122113104573528987/posts/122114017413528987 |
 
 ## تفصيل بالنوع
 
 | النوع | بوستات | تفاعل | متوسط تفاعل | شير | مشاهدات |
 |---|---|---|---|---|---|
 | video/reel | 223 | 5 | 0.02 | 2 | - |
-| photo | 70 | 0 | 0.00 | 0 | - |
+| photo | 69 | 0 | 0.00 | 0 | - |
 | link | 24 | 4 | 0.17 | 4 | - |
 | text | 5 | 0 | 0.00 | 0 | - |
