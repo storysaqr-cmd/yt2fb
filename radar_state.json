@@ -80,14 +80,16 @@
   "حرب بضغطة زر.. كيف تحاول إسرائيل توجيه ويكيبيديا والذكاء الاصطناعي لصالح روايتها؟",
   "حرب بوتين الخفية ترعب أوروبا.. هل فات أوان الاستعداد؟",
   "الاقتصاد في السودان على حافة الانهيار... هل تجبر الأزمات المتفاقمة أطراف الصراع على وقف الحرب؟",
-  "إحباط محاولة هجوم بمسيّرة في الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف مستشفيات"
+  "إحباط محاولة هجوم بمسيّرة في الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف مستشفيات",
+  "كيف يفاقم قصف الحوثيين وحصارهم أزمة القطاع الصحي بتعز؟",
+  "إمدادات النفط السعودي تسجل أعلى مستوى منذ اندلاع حرب إيران رغم تراجع الإنتاج"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 24
+  "2026-12-14": 25
  },
- "last_post": "2026-12-14T19:22:37.666296+00:00",
+ "last_post": "2026-12-14T19:47:38.072403+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -202,7 +204,9 @@
   "Japanese choose 'storm' as nation's word of the year",
   "In the absence of answers, rumours swirl over deadly Serbian explosion",
   "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-  "Teenager pleads not guilty to murder of chef in New York subway attack"
+  "Teenager pleads not guilty to murder of chef in New York subway attack",
+  "Some UK defence capabilities will soon be at lowest point, military chief warns",
+  "Thousands dress up as Santa for annual Mexico City race"
  ],
  "recent_posts": [
   {
@@ -304,6 +308,10 @@
   {
    "title": "إحباط محاولة هجوم بمسيّرة في الرياض، واتهامات بين الحوثيين والحكومة اليمنية باستهداف مستشفيات",
    "ts": "2026-12-14T19:22:37.666296+00:00"
+  },
+  {
+   "title": "إمدادات النفط السعودي تسجل أعلى مستوى منذ اندلاع حرب إيران رغم تراجع الإنتاج",
+   "ts": "2026-12-14T19:47:38.072403+00:00"
   }
  ]
 }
