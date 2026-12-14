@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-14 21:06",
+ "generated_at": "2026-12-14 23:40",
  "timezone": "Africa/Cairo",
  "graph_version": "v23.0",
  "page": {
   "id": "1448230888369030",
   "name": "ghazwat",
-  "followers_count": 328,
-  "fan_count": 328,
+  "followers_count": 327,
+  "fan_count": 327,
   "link": "https://www.facebook.com/1448230888369030"
  },
  "window": {
   "days": 7,
-  "from": "2026-12-07 21:06",
-  "to": "2026-12-14 21:06"
+  "from": "2026-12-07 23:40",
+  "to": "2026-12-14 23:40"
  },
  "page_metrics_7d": {},
  "page_metric_errors": {
@@ -35,7 +35,7 @@
   "page_follows/last_90d": "data_len=0",
   "page_post_engagements/last_28d": "data_len=0",
   "page_follows/60d_window": "data_len=0",
-  "control_followers_count": "ok: 328"
+  "control_followers_count": "ok: 327"
  },
  "totals_7d": {
   "posts": 304,
@@ -122,11 +122,11 @@
    "insights_note": "empty response"
   },
   {
-   "id": "1448230888369030_122115584163528987",
-   "when": "2026-12-14 21:01",
+   "id": "1448230888369030_122115598401528987",
+   "when": "2026-12-14 23:13",
    "kind": "video/reel",
-   "text": "حصار عكا ١١٨٩–١١٩١: صلاح الدين حاصر المدينة، واستقبلت إمداد من البحر، وسقطت في ١",
-   "link": "https://www.facebook.com/reel/4494363107374542/",
+   "text": "معركة چسما البحرية ٥ يوليو ١٧٧٠ في بحر إيجه: الروس ضد الأسطول العثماني، وحرق الأ",
+   "link": "https://www.facebook.com/reel/1898912681105572/",
    "reactions": 0,
    "comments": 0,
    "shares": 0,
@@ -136,11 +136,11 @@
    "insights_note": "empty response"
   },
   {
-   "id": "1448230888369030_122115576615528987",
-   "when": "2026-12-14 20:00",
+   "id": "1448230888369030_122115592167528987",
+   "when": "2026-12-14 22:07",
    "kind": "video/reel",
-   "text": "سقوط الرها ديسمبر ١١٤٤ على إيد عماد الدين زنكي، وأول إمارة صليبية تسقط  إيه اللي",
-   "link": "https://www.facebook.com/reel/1076228285510126/",
+   "text": "سقوط عكا ١٨ مايو ١٢٩١ على إيد الأشرف خليل بن قلاوون، ونهاية الوجود الصليبي في ال",
+   "link": "https://www.facebook.com/reel/1415998540428490/",
    "reactions": 0,
    "comments": 0,
    "shares": 0,
@@ -151,6 +151,48 @@
   }
  ],
  "rows": [
+  {
+   "id": "1448230888369030_122115598401528987",
+   "when": "2026-12-14 23:13",
+   "kind": "video/reel",
+   "text": "معركة چسما البحرية ٥ يوليو ١٧٧٠ في بحر إيجه: الروس ضد الأسطول العثماني، وحرق الأ",
+   "link": "https://www.facebook.com/reel/1898912681105572/",
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "engagement": 0,
+   "views": null,
+   "viewers": null,
+   "insights_note": "empty response"
+  },
+  {
+   "id": "1448230888369030_122115592167528987",
+   "when": "2026-12-14 22:07",
+   "kind": "video/reel",
+   "text": "سقوط عكا ١٨ مايو ١٢٩١ على إيد الأشرف خليل بن قلاوون، ونهاية الوجود الصليبي في ال",
+   "link": "https://www.facebook.com/reel/1415998540428490/",
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "engagement": 0,
+   "views": null,
+   "viewers": null,
+   "insights_note": "empty response"
+  },
+  {
+   "id": "1448230888369030_122115588363528987",
+   "when": "2026-12-14 21:36",
+   "kind": "photo",
+   "text": "طرغت ريس اتولد سنة ١٤٨٥ في كارا طوپراك على ساحل الأناضول، وطلع بحّار من غير مدرس",
+   "link": "https://www.facebook.com/122113104573528987/posts/122115588363528987",
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "engagement": 0,
+   "views": null,
+   "viewers": null,
+   "insights_note": "empty response"
+  },
   {
    "id": "1448230888369030_122115584163528987",
    "when": "2026-12-14 21:01",
@@ -4357,48 +4399,6 @@
    "kind": "photo",
    "text": "في يوم من أيام مايو 1560، قبالة جزيرة جربة، اتجمع أسطول أوروبي كبير… ورجع منه ال",
    "link": "https://www.facebook.com/122113104573528987/posts/122114254215528987",
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "engagement": 0,
-   "views": null,
-   "viewers": null,
-   "insights_note": "empty response"
-  },
-  {
-   "id": "1448230888369030_122114250465528987",
-   "when": "2026-12-07 23:34",
-   "kind": "video/reel",
-   "text": "لو لسه ما شفتش: قداش دام الحكم العثماني في الجزائر؟ | الثالثة متوسط  تابعنا: - ي",
-   "link": "https://www.facebook.com/122113104573528987/posts/122114250465528987",
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "engagement": 0,
-   "views": null,
-   "viewers": null,
-   "insights_note": "empty response"
-  },
-  {
-   "id": "1448230888369030_122114234703528987",
-   "when": "2026-12-07 22:10",
-   "kind": "video/reel",
-   "text": "تفتكر إيه اللي بيخلّي مدينة تبقى مركز علم مش مركز حكم؟ 🤔  تابعنا: يوتيوب (القناة",
-   "link": "https://www.facebook.com/reel/1471649325152183/",
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "engagement": 0,
-   "views": null,
-   "viewers": null,
-   "insights_note": "empty response"
-  },
-  {
-   "id": "1448230888369030_122114233713528987",
-   "when": "2026-12-07 22:04",
-   "kind": "photo",
-   "text": "إبراهيم باشا وصل قونية… وقعد على ستة أيام من الآستانة ⚔️  في 21 ديسمبر 1832، برّ",
-   "link": "https://www.facebook.com/122113104573528987/posts/122114233713528987",
    "reactions": 0,
    "comments": 0,
    "shares": 0,
