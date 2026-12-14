@@ -78,14 +78,15 @@
   "كسب الوقت وهجوم مضاد.. رويترز تكشف خطة ترمب لعرقلة تحقيقات الديمقراطيين",
   "لندن تتهم موسكو باستهداف قطاع الطاقة وتحذر من \"حرب تخريب\" في 2027",
   "حرب بضغطة زر.. كيف تحاول إسرائيل توجيه ويكيبيديا والذكاء الاصطناعي لصالح روايتها؟",
-  "حرب بوتين الخفية ترعب أوروبا.. هل فات أوان الاستعداد؟"
+  "حرب بوتين الخفية ترعب أوروبا.. هل فات أوان الاستعداد؟",
+  "الاقتصاد في السودان على حافة الانهيار... هل تجبر الأزمات المتفاقمة أطراف الصراع على وقف الحرب؟"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 22
+  "2026-12-14": 23
  },
- "last_post": "2026-12-14T18:32:36.846913+00:00",
+ "last_post": "2026-12-14T18:57:37.220319+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -198,7 +199,9 @@
   "At least 13 killed in armed attack in Colombia, president says",
   "Russia confirms Christmas and New Year ceasefires in Ukraine",
   "Japanese choose 'storm' as nation's word of the year",
-  "In the absence of answers, rumours swirl over deadly Serbian explosion"
+  "In the absence of answers, rumours swirl over deadly Serbian explosion",
+  "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+  "Teenager pleads not guilty to murder of chef in New York subway attack"
  ],
  "recent_posts": [
   {
@@ -292,6 +295,10 @@
   {
    "title": "حرب بوتين الخفية ترعب أوروبا.. هل فات أوان الاستعداد؟",
    "ts": "2026-12-14T18:32:36.846913+00:00"
+  },
+  {
+   "title": "الاقتصاد في السودان على حافة الانهيار... هل تجبر الأزمات المتفاقمة أطراف الصراع على وقف الحرب؟",
+   "ts": "2026-12-14T18:57:37.220319+00:00"
   }
  ]
 }
