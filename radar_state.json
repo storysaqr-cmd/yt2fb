@@ -75,14 +75,15 @@
   "رئيس الوزراء البريطاني: بوتين هو الوحيد القادر على إنهاء الحرب في أوكرانيا",
   "انفجار مرفأ بيروت: ماذا يعني استدعاء رئيس الوزراء الأسبق حسان دياب ووزراء سابقين؟",
   "ترمب يفتتح قمة العشرين وسط توتر بشأن مشاركة بوتين عبر الفيديو",
-  "كسب الوقت وهجوم مضاد.. رويترز تكشف خطة ترمب لعرقلة تحقيقات الديمقراطيين"
+  "كسب الوقت وهجوم مضاد.. رويترز تكشف خطة ترمب لعرقلة تحقيقات الديمقراطيين",
+  "لندن تتهم موسكو باستهداف قطاع الطاقة وتحذر من \"حرب تخريب\" في 2027"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 19
+  "2026-12-14": 20
  },
- "last_post": "2026-12-14T17:17:35.652815+00:00",
+ "last_post": "2026-12-14T17:42:36.112223+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -193,7 +194,8 @@
   "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
   "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
   "At least 13 killed in armed attack in Colombia, president says",
-  "Russia confirms Christmas and New Year ceasefires in Ukraine"
+  "Russia confirms Christmas and New Year ceasefires in Ukraine",
+  "Japanese choose 'storm' as nation's word of the year"
  ],
  "recent_posts": [
   {
@@ -275,6 +277,10 @@
   {
    "title": "كسب الوقت وهجوم مضاد.. رويترز تكشف خطة ترمب لعرقلة تحقيقات الديمقراطيين",
    "ts": "2026-12-14T17:17:35.652815+00:00"
+  },
+  {
+   "title": "لندن تتهم موسكو باستهداف قطاع الطاقة وتحذر من \"حرب تخريب\" في 2027",
+   "ts": "2026-12-14T17:42:36.112223+00:00"
   }
  ]
 }
