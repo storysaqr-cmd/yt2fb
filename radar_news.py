@@ -268,14 +268,29 @@ def post_to_page(message, link="", title=""):
     parts.append(("--%s\r\nContent-Disposition: form-data; name=\"source\"; filename=\"radar-card.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n" % boundary).encode("utf-8"))
     parts.append(image); parts.append(("\r\n--%s--\r\n" % boundary).encode())
     req=urllib.request.Request(f"{GRAPH}/{PAGE_ID}/photos",data=b"".join(parts),method="POST",headers={"Content-Type":"multipart/form-data; boundary="+boundary})
-    try:
-        with urllib.request.urlopen(req,timeout=120) as r:
-            result=json.load(r)
-        post_id=result.get("post_id") or result.get("id") or ""
-        if not post_id:
-            print("facebook image response missing id:",json.dumps(result,ensure_ascii=False)[:400]);sys.exit(1)
-    except urllib.error.HTTPError as e:
-        print("facebook error:",e.read().decode("utf-8","ignore")[:500]);sys.exit(1)
+    post_id=""
+    for attempt in (1,2):
+        try:
+            with urllib.request.urlopen(req,timeout=120) as r:
+                result=json.load(r)
+            post_id=result.get("post_id") or result.get("id") or ""
+            if not post_id:
+                print("facebook image response missing id:",json.dumps(result,ensure_ascii=False)[:400]);sys.exit(1)
+            break
+        except urllib.error.HTTPError as e:
+            body=e.read().decode("utf-8","ignore")
+            print("facebook error:",body[:500])
+            transient=False
+            try:
+                err=json.loads(body).get("error",{})
+                transient=bool(err.get("is_transient")) or err.get("code")==2
+            except Exception:
+                pass
+            if attempt==1 and transient:
+                print("facebook transient error - one retry in 15 minutes")
+                time.sleep(900)
+                continue
+            sys.exit(1)
     if link:
         try:
             data=urllib.parse.urlencode({"message":"المصدر: "+clean_link(link),"access_token":TOKEN}).encode()
