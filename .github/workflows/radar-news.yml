@@ -27,7 +27,10 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: install image-card dependency
-        run: python3 -m pip install --disable-pip-version-check Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core
+          python3 -m pip install --disable-pip-version-check Pillow
 
       - name: pace
         if: ${{ inputs.dry_run != '1' }}
@@ -68,7 +71,7 @@ jobs:
           git push
 
       - name: chain next run
-        if: ${{ !cancelled() && inputs.dry_run != '1' }}
+        if: ${{ success() && inputs.dry_run != '1' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
