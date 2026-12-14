@@ -45,14 +45,15 @@
   "مقتل 61 شخصاً في زلزال شمال غربي الصين والثلوج تعرقل جهود الإغاثة",
   "🔴 الصين: أكثر من 60 قتيلا وتضرر آلاف المنازل جراء زلزال في شمال غرب البلاد",
   "حكومة آيزنكوت تواصل الحرب في غزة وتتمسك بالاستيطان في الضفة",
-  "على خطى ديل بييرو وباجيو وبوفون.. 3 مواهب إيطالية تتألق في مونديال الناشئين"
+  "على خطى ديل بييرو وباجيو وبوفون.. 3 مواهب إيطالية تتألق في مونديال الناشئين",
+  "ضحايا بالآلاف وأمراض متفشية.. تحذير أممي من كارثة متعددة الأوجه في اليمن"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 3
+  "2026-12-14": 4
  },
- "last_post": "2026-12-14T10:37:29.180680+00:00",
+ "last_post": "2026-12-14T11:02:29.570881+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -153,7 +154,10 @@
   "Scores killed as earthquake strikes mountainous Chinese region",
   "Bondi surf lifesavers reflect on first anniversary of shooting",
   "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-  "Burnham says he will call out Putin if he joins G20 via video"
+  "Burnham says he will call out Putin if he joins G20 via video",
+  "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+  "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+  "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record"
  ],
  "recent_posts": [
   {
@@ -171,6 +175,10 @@
   {
    "title": "على خطى ديل بييرو وباجيو وبوفون.. 3 مواهب إيطالية تتألق في مونديال الناشئين",
    "ts": "2026-12-14T10:37:29.180680+00:00"
+  },
+  {
+   "title": "ضحايا بالآلاف وأمراض متفشية.. تحذير أممي من كارثة متعددة الأوجه في اليمن",
+   "ts": "2026-12-14T11:02:29.570881+00:00"
   }
  ]
 }
