@@ -1,0 +1,46 @@
+name: fb-del-shorts
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: delete the eight one-per-short posts from 2026-12-14 14:00
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          POST_IDS: "1448230888369030_122115526929528987,1448230888369030_122115526953528987,1448230888369030_122115526941528987,1448230888369030_122115526989528987,1448230888369030_122115527019528987,1448230888369030_122115526977528987,1448230888369030_122115527001528987,1448230888369030_122115527031528987"
+        run: |
+          cat > /tmp/del.py <<'PYEOF'
+          import json, os, urllib.request
+
+          GRAPH = "https://graph.facebook.com/v21.0"
+          TOKEN = os.environ["FB_PAGE_TOKEN"]
+          targets = [t for t in os.environ["POST_IDS"].split(",") if t.strip()]
+          cfg = json.load(open("config.json", encoding="utf-8"))
+          page_id = cfg["page_id"]
+          feed = []
+          url = "%s/%s/feed?fields=id,created_time,message&limit=100&access_token=%s" % (GRAPH, page_id, TOKEN)
+          while url:
+              data = json.load(urllib.request.urlopen(url, timeout=30))
+              feed.extend(data.get("data", []))
+              url = data.get("paging", {}).get("next")
+          present = {p["id"]: p for p in feed}
+          print("posts scanned:", len(feed))
+          for pid in targets:
+              if pid not in present:
+                  print("SKIP not in feed:", pid)
+                  continue
+              try:
+                  req = urllib.request.Request("%s/%s?access_token=%s" % (GRAPH, pid, TOKEN), method="DELETE")
+                  urllib.request.urlopen(req, timeout=30).read()
+                  print("DELETED", pid, present[pid].get("created_time", ""), (present[pid].get("message") or "")[:40].replace("\n", " "))
+              except Exception as e:
+                  print("FAILED", pid, str(e)[:200])
+          PYEOF
+          python3 /tmp/del.py
