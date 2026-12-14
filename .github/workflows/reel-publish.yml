@@ -97,8 +97,21 @@ jobs:
               fail("رد غير متوقع من فيسبوك في خطوة البداية: %s" % r1)
           print("START ok, video_id:", vid)
 
-          req = urllib.request.Request(up, data=b"", method="POST",
-              headers={"Authorization": "OAuth " + token, "file_url": vurl})
+          try:
+              with urllib.request.urlopen(vurl, timeout=300) as r:
+                  blob = r.read()
+                  ctype = r.headers.get("Content-Type", "")
+          except Exception as e:
+              fail("مقدرتش أنزّل الفيديو من اللينك: " + str(e)[:200])
+          if "video" not in ctype.lower() or blob[:12].find(b"ftyp") < 0:
+              fail("اللينك رجّع محتوى مش فيديو (Content-Type: %s، أول بايتات: %s) — غالبًا الملف مش متشارك للعامة أو جوجل بترجّع صفحة تسجيل دخول." % (ctype, blob[:32]))
+          print("DOWNLOAD ok, bytes:", len(blob))
+
+          req = urllib.request.Request(up, data=blob, method="POST",
+              headers={"Authorization": "OAuth " + token,
+                       "offset": "0",
+                       "file_size": str(len(blob)),
+                       "Content-Type": "video/mp4"})
           try:
               with urllib.request.urlopen(req, timeout=300) as r:
                   print("UPLOAD:", json.load(r))
