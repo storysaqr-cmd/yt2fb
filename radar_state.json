@@ -90,14 +90,16 @@
   "\"هدنة الميلاد\" وتبادل الأسرى.. موسكو وكييف ترسخان تقليدا من الحرب العالمية الأولى",
   "قمة العشرين: بوتين يدافع عن حرب أوكرانيا وترامب يتمسك بالرسوم الجمركية",
   "رئيس البرلمان الليبي: زيلينسكي أعلن الحرب على بلادنا",
-  "إيران مباشر.. ترمب يتطلع لتسوية الحرب وانفجارات في 8 ناقلات نفط بمضيق هرمز"
+  "إيران مباشر.. ترمب يتطلع لتسوية الحرب وانفجارات في 8 ناقلات نفط بمضيق هرمز",
+  "قمة العشرين.. هل يكفي فتح هرمز لاحتواء كلفة الحرب؟"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 30
+  "2026-12-14": 30,
+  "2026-12-15": 1
  },
- "last_post": "2026-12-14T21:52:39.648983+00:00",
+ "last_post": "2026-12-14T22:17:39.880803+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -215,7 +217,8 @@
   "Teenager pleads not guilty to murder of chef in New York subway attack",
   "Some UK defence capabilities will soon be at lowest point, military chief warns",
   "Thousands dress up as Santa for annual Mexico City race",
-  "Satellite images reveal scale of Serbia blast damage"
+  "Satellite images reveal scale of Serbia blast damage",
+  "Morocco appoints first ambassador to Israel after Eisenkot becomes PM"
  ],
  "recent_posts": [
   {
@@ -341,6 +344,10 @@
   {
    "title": "إيران مباشر.. ترمب يتطلع لتسوية الحرب وانفجارات في 8 ناقلات نفط بمضيق هرمز",
    "ts": "2026-12-14T21:52:39.648983+00:00"
+  },
+  {
+   "title": "قمة العشرين.. هل يكفي فتح هرمز لاحتواء كلفة الحرب؟",
+   "ts": "2026-12-14T22:17:39.880803+00:00"
   }
  ]
 }
