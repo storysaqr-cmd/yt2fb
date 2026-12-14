@@ -116,6 +116,38 @@ def seen_before(st, title):
     return False
 
 
+def similar_recent(st, title, hours=6, char_jac=0.08, ratio=0.6):
+    """هل الخبر ده شبه خبر اتنشر في آخر ساعات؟ (تكرار نفس الحدث بصياغة تانية)"""
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(hours=hours)
+    nt = norm(title)
+    for entry in st.get("recent_posts", []):
+        try:
+            ts = datetime.fromisoformat(entry.get("ts", ""))
+        except Exception:
+            continue
+        if ts < cutoff:
+            continue
+        old = norm(entry.get("title", ""))
+        if not old:
+            continue
+        if difflib.SequenceMatcher(None, nt, old).ratio() >= ratio:
+            return True
+        if char_jaccard(nt, old) >= char_jac:
+            return True
+    return False
+
+
+def char_jaccard(a, b, n=3):
+    a = a.replace(" ", "")
+    b = b.replace(" ", "")
+    if len(a) < n or len(b) < n:
+        return 0.0
+    ga = {a[i:i+n] for i in range(len(a)-n+1)}
+    gb = {b[i:i+n] for i in range(len(b)-n+1)}
+    return len(ga & gb) / len(ga | gb)
+
+
 def region(text):
     return "arab" if any(w in text for w in ARAB) else "world"
 
@@ -361,20 +393,31 @@ def main():
         if already_on_page(item["title"], recent):
             print("نزل على الصفحة قبل كده، اتخطى:", item["title"][:60])
             continue
+        if similar_recent(st, item["title"]):
+            print("شبه خبر اتنشر قريب، اتخطى:", item["title"][:60])
+            st.setdefault("seen", []).append(item["title"])
+            st["seen"] = st["seen"][-400:]
+            continue
         break
     else:
         print("كل الأخبار الجديدة موجودة على الصفحة بالفعل")
         return
     is_sport = any(w in item["title"] for w in SPORT)
     msg = compose(item, source, is_sport)
-    post_id = post_to_page(msg, item.get("link", ""), item["title"])
-
     st["pending"] = pending[-300:]
     st.setdefault("seen", []).append(item["title"])
     st["seen"] = st["seen"][-400:]
     st.setdefault("posted_today", {})[today] = posted_today + 1
     st["last_post"] = now.isoformat()
-    save_state(st)
+    st.setdefault("recent_posts", []).append({"title": item["title"], "ts": now.isoformat()})
+    st["recent_posts"] = [r for r in st["recent_posts"] if (now - datetime.fromisoformat(r["ts"])) < timedelta(hours=24)][-80:]
+    # الحالة بتتحفظ قبل النشر: لو النشر فشل أو الحفظ اللي بعده ضاع، الخبر مش هينشر تاني
+    if not DRY:
+        save_state(st)
+    print("state saved before publish")
+    post_id = post_to_page(msg, item.get("link", ""), item["title"])
+    if not DRY:
+        save_state(st)
     print("posted:", post_id, "|", item["title"][:80])
 
 
