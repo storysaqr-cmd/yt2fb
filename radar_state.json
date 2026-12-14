@@ -63,14 +63,15 @@
   "حملات تطوع وإغاثة عقب انفجار مصنع للمتفجرات قرب بلغراد",
   "شبح الحرب مع إيران يعود.. هل تنجح الدبلوماسية في منع مواجهة جديدة؟",
   "أعلن الأطباء وفاة أمه.. فأنعشها بيديه",
-  "قطاع غزة.. أمطار ومخاوف من كارثة إنسانية"
+  "قطاع غزة.. أمطار ومخاوف من كارثة إنسانية",
+  "انفجار صربيا.. كارثة صناعية أم حرب خفية؟"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 13
+  "2026-12-14": 14
  },
- "last_post": "2026-12-14T14:47:33.202570+00:00",
+ "last_post": "2026-12-14T15:12:33.653239+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -178,7 +179,8 @@
   "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
   "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
   "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-  "King Mohammed welcomes election of first Israeli PM with Moroccan roots"
+  "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
+  "In pictures: Lagos holds pet carnival in bid for Guinness World Record"
  ],
  "recent_posts": [
   {
@@ -236,6 +238,10 @@
   {
    "title": "قطاع غزة.. أمطار ومخاوف من كارثة إنسانية",
    "ts": "2026-12-14T14:47:33.202570+00:00"
+  },
+  {
+   "title": "انفجار صربيا.. كارثة صناعية أم حرب خفية؟",
+   "ts": "2026-12-14T15:12:33.653239+00:00"
   }
  ]
 }
