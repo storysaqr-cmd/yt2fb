@@ -66,14 +66,16 @@
   "قطاع غزة.. أمطار ومخاوف من كارثة إنسانية",
   "انفجار صربيا.. كارثة صناعية أم حرب خفية؟",
   "السودان: الحرب والجفاف يفاقمان الجوع في دارفور وأسر تفرّ إلى طويلة بحثًا عن الغذاء",
-  "ميدفيتشوك: الغرب يسعى لاستخدام دول البلطيق رأس حربة ضد روسيا"
+  "ميدفيتشوك: الغرب يسعى لاستخدام دول البلطيق رأس حربة ضد روسيا",
+  "رئيس الأركان البريطانية: روسيا لا تسعى لاندلاع حرب مع الناتو",
+  "بعد صفقة مونديال 2030.. نتفليكس تهدد عرش التلفزيون التقليدي"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 15
+  "2026-12-14": 16
  },
- "last_post": "2026-12-14T15:37:33.923408+00:00",
+ "last_post": "2026-12-14T16:02:34.385820+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -182,7 +184,8 @@
   "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
   "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
   "King Mohammed welcomes election of first Israeli PM with Moroccan roots",
-  "In pictures: Lagos holds pet carnival in bid for Guinness World Record"
+  "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+  "At least 13 killed in armed attack in Colombia, president says"
  ],
  "recent_posts": [
   {
@@ -248,6 +251,10 @@
   {
    "title": "ميدفيتشوك: الغرب يسعى لاستخدام دول البلطيق رأس حربة ضد روسيا",
    "ts": "2026-12-14T15:37:33.923408+00:00"
+  },
+  {
+   "title": "بعد صفقة مونديال 2030.. نتفليكس تهدد عرش التلفزيون التقليدي",
+   "ts": "2026-12-14T16:02:34.385820+00:00"
   }
  ]
 }
