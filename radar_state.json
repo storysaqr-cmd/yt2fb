@@ -85,14 +85,16 @@
   "إمدادات النفط السعودي تسجل أعلى مستوى منذ اندلاع حرب إيران رغم تراجع الإنتاج",
   "رئيس فنلندا يتوقع كارثة بسبب الذكاء الاصطناعي خلال 6 أشهر",
   "قمة الـ20: بوتين يرفض وصف حرب أوكرانيا بـ\"غزو\".. كيف علّق قادة غربيون؟",
-  "إسرائيل تقر لجنة تحقيق في إخفاقات 7 أكتوبر وسط انقسام أهالي الضحايا"
+  "إسرائيل تقر لجنة تحقيق في إخفاقات 7 أكتوبر وسط انقسام أهالي الضحايا",
+  "كيف أعادت الحرب رسم خريطة الاقتصاد الزراعي بالسودان؟",
+  "\"هدنة الميلاد\" وتبادل الأسرى.. موسكو وكييف ترسخان تقليدا من الحرب العالمية الأولى"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 27
+  "2026-12-14": 28
  },
- "last_post": "2026-12-14T20:37:38.734177+00:00",
+ "last_post": "2026-12-14T21:02:39.159690+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -209,7 +211,8 @@
   "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
   "Teenager pleads not guilty to murder of chef in New York subway attack",
   "Some UK defence capabilities will soon be at lowest point, military chief warns",
-  "Thousands dress up as Santa for annual Mexico City race"
+  "Thousands dress up as Santa for annual Mexico City race",
+  "Satellite images reveal scale of Serbia blast damage"
  ],
  "recent_posts": [
   {
@@ -323,6 +326,10 @@
   {
    "title": "إسرائيل تقر لجنة تحقيق في إخفاقات 7 أكتوبر وسط انقسام أهالي الضحايا",
    "ts": "2026-12-14T20:37:38.734177+00:00"
+  },
+  {
+   "title": "\"هدنة الميلاد\" وتبادل الأسرى.. موسكو وكييف ترسخان تقليدا من الحرب العالمية الأولى",
+   "ts": "2026-12-14T21:02:39.159690+00:00"
   }
  ]
 }
