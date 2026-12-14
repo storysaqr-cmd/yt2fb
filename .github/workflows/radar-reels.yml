@@ -22,7 +22,7 @@ jobs:
       - name: install dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-core
+          sudo apt-get install -y -qq fonts-noto-core ffmpeg
           python3 -m pip install --disable-pip-version-check Pillow edge-tts
 
       - name: build and publish news reel
