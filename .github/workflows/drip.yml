@@ -1,7 +1,5 @@
 name: drip
 on:
-  schedule:
-    - cron: "11 */2 * * *"
   workflow_dispatch:
 permissions:
   contents: write
