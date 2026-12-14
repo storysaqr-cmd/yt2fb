@@ -50,14 +50,17 @@
   "مونديال تحت 17 عاما: منتخب إيطاليا يتفوق على إسبانيا ويتوج بلقب كأس العالم في الدوحة",
   "بعد ملحمة المغرب في المونديال.. الركراكي أمام تحد أوروبي جديد",
   "تحذيرات من اغتيال آيزنكوت تمنع خروج قاتل رابين من السجن",
-  "ترامب:  سنناقش الحرب والسلام على هامش قمة مجموعة العشرين"
+  "ترامب:  سنناقش الحرب والسلام على هامش قمة مجموعة العشرين",
+  "ترامب يلوح بشن هجوم على إيران لإنهاء الحرب ويتهم الديمقراطيين بمحاولة عرقلته",
+  "زلزال مميت في الصين يخلّف مبانٍ مدمّرة.. وأنباء عن مقتل العشرات",
+  "مناصرو حزب الله يقطعون مداخل الحمراء في بيروت مع استمرار الاحتجاجات"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 5
+  "2026-12-14": 6
  },
- "last_post": "2026-12-14T11:27:29.965594+00:00",
+ "last_post": "2026-12-14T11:52:30.486804+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -161,7 +164,8 @@
   "Burnham says he will call out Putin if he joins G20 via video",
   "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
   "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-  "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record"
+  "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
+  "King Mohammed welcomes first Israeli prime minister with Moroccan roots"
  ],
  "recent_posts": [
   {
@@ -187,6 +191,10 @@
   {
    "title": "ترامب:  سنناقش الحرب والسلام على هامش قمة مجموعة العشرين",
    "ts": "2026-12-14T11:27:29.965594+00:00"
+  },
+  {
+   "title": "مناصرو حزب الله يقطعون مداخل الحمراء في بيروت مع استمرار الاحتجاجات",
+   "ts": "2026-12-14T11:52:30.486804+00:00"
   }
  ]
 }
