@@ -297,8 +297,9 @@ def resolve_page_token(tok):
 
 def post_reel(video_path, description):
     token = resolve_page_token(TOKEN)
-    q = urllib.parse.urlencode({"upload_phase": "start", "access_token": token})
-    with urllib.request.urlopen(f"{GRAPH}/{PAGE_ID}/video_reels?{q}", timeout=60) as r:
+    body = urllib.parse.urlencode({"upload_phase": "start", "access_token": token}).encode()
+    req = urllib.request.Request(f"{GRAPH}/{PAGE_ID}/video_reels", data=body, method="POST")
+    with urllib.request.urlopen(req, timeout=60) as r:
         start = json.load(r)
     vid, up = start.get("video_id"), start.get("upload_url")
     if not vid or not up:
@@ -326,10 +327,11 @@ def post_reel(video_path, description):
         except urllib.error.HTTPError as e:
             print("status check error:", e.read().decode("utf-8", "ignore")[:200])
         time.sleep(10)
-    q = urllib.parse.urlencode({"upload_phase": "finish", "video_id": vid,
-                                "video_state": "PUBLISHED", "description": description,
-                                "access_token": token})
-    with urllib.request.urlopen(f"{GRAPH}/{PAGE_ID}/video_reels?{q}", timeout=120) as r:
+    body = urllib.parse.urlencode({"upload_phase": "finish", "video_id": vid,
+                                   "video_state": "PUBLISHED", "description": description,
+                                   "access_token": token}).encode()
+    req = urllib.request.Request(f"{GRAPH}/{PAGE_ID}/video_reels", data=body, method="POST")
+    with urllib.request.urlopen(req, timeout=120) as r:
         fin = json.load(r)
     print("FINISH:", fin)
     return vid
