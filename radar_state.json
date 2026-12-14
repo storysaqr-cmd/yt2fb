@@ -57,14 +57,15 @@
   "رئيس الوزراء البريطاني يتعهّد بمواجهة بوتين إذا حضر الأخير قمة العشرين",
   "إشادة آسيوية بقدرات قطر التنظيمية بعد ختام مونديال الناشئين",
   "الكاميرات ترصد لحظة اهتزاز المنازل أثناء زلزال الصين",
-  "ما السبيل إلى هدنة بين طرفي الصراع في السودان؟"
+  "ما السبيل إلى هدنة بين طرفي الصراع في السودان؟",
+  "\"تقبّلني كما أنا\".. زفاف فلسطينية فقدت قدمها بقصف إسرائيلي بين خيام غزة"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
-  "2026-12-14": 8
+  "2026-12-14": 9
  },
- "last_post": "2026-12-14T12:42:31.257242+00:00",
+ "last_post": "2026-12-14T13:07:31.497962+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -169,7 +170,9 @@
   "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
   "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
   "In pictures: Lagos holds fancy pet carnival in bid for Guinness World Record",
-  "King Mohammed welcomes first Israeli prime minister with Moroccan roots"
+  "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+  "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+  "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns"
  ],
  "recent_posts": [
   {
@@ -207,6 +210,10 @@
   {
    "title": "ما السبيل إلى هدنة بين طرفي الصراع في السودان؟",
    "ts": "2026-12-14T12:42:31.257242+00:00"
+  },
+  {
+   "title": "\"تقبّلني كما أنا\".. زفاف فلسطينية فقدت قدمها بقصف إسرائيلي بين خيام غزة",
+   "ts": "2026-12-14T13:07:31.497962+00:00"
   }
  ]
 }
