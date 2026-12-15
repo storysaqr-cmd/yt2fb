@@ -98,15 +98,20 @@
   "بين ضيعة أفوكادو وصدمة الضرائب.. هكذا تتباين تجارب مغتربي المغرب العائدين للاستثمار",
   "مشتريات السعودية تدعم أسعار القمح عالميا والدولار يضغط على الذرة وفول الصويا",
   "8 مدربين ومليارات الدولارات وشبح الهبوط يطارده.. كيف انهار مانشستر يونايتد؟",
-  "اتفاقيات مع شركات سعودية ترسم ملامح تطوير قطاع الطاقة في سوريا"
+  "اتفاقيات مع شركات سعودية ترسم ملامح تطوير قطاع الطاقة في سوريا",
+  "أول هجوم تصادق عليه حكومة آيزنكوت.. إسرائيل تقصف البقاع شرقي لبنان",
+  "مدون أمريكي يطالب بمحاكمة المرتزقة الأجانب في أوكرانيا بارتكاب جرائم حرب",
+  "اليمن مباشر.. 54 غارة على مواقع الحوثيين بتعز والتحالف يحبط هجوما بالرياض",
+  "حصار نفطي وعجز في الغاز يفاقمان أزمة الطاقة في إيران",
+  "سوريا: اعتقال قيادي في تنظيم الدولة الإسلامية كان مقربا من البغدادي ومرتبط بقضية الكساسبة"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 6
+  "2026-12-15": 7
  },
- "last_post": "2026-12-15T00:22:41.594156+00:00",
+ "last_post": "2026-12-15T00:47:42.118966+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -225,7 +230,12 @@
   "Some UK defence capabilities will soon be at lowest point, military chief warns",
   "Thousands dress up as Santa for annual Mexico City race",
   "Satellite images reveal scale of Serbia blast damage",
-  "Morocco appoints first ambassador to Israel after Eisenkot becomes PM"
+  "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+  "Billionaire Warren Buffett leaves millions for longtime employees",
+  "Diplomacy and Trump branding collide at G20 summit",
+  "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+  "How India became the world's 'protest capital'",
+  "Will the Nvidia scandal help rival chip makers?"
  ],
  "recent_posts": [
   {
@@ -375,6 +385,10 @@
   {
    "title": "اتفاقيات مع شركات سعودية ترسم ملامح تطوير قطاع الطاقة في سوريا",
    "ts": "2026-12-15T00:22:41.594156+00:00"
+  },
+  {
+   "title": "سوريا: اعتقال قيادي في تنظيم الدولة الإسلامية كان مقربا من البغدادي ومرتبط بقضية الكساسبة",
+   "ts": "2026-12-15T00:47:42.118966+00:00"
   }
  ]
 }
