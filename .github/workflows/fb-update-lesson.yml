@@ -1,0 +1,66 @@
+name: fb-update-lesson
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: append one update line to the lesson post
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          POST_ID: "1448230888369030_122115521487528987"
+        run: |
+          cat > /tmp/u.py <<'PYEOF'
+          import json, os, traceback, urllib.parse, urllib.request, urllib.error
+
+          GRAPH = "https://graph.facebook.com/v21.0"
+          TOKEN = os.environ["FB_PAGE_TOKEN"]
+          POST = os.environ["POST_ID"]
+          LINE = "تحديث: الفيديو القديم بقى مش متاح. النسخة الشغالة من الدرس هنا: https://youtu.be/g4bKH2GDgyw"
+          out = []
+
+          def get(url):
+              return json.load(urllib.request.urlopen(url, timeout=30))
+
+          try:
+              info = get("%s/%s?fields=id,message,permalink_url&access_token=%s" % (GRAPH, POST, TOKEN))
+              original = info.get("message") or ""
+              out.append("post ok: %s" % info.get("id"))
+              out.append("original length: %d" % len(original))
+              if LINE in original:
+                  out.append("SKIP: line already present")
+                  out.append("permalink: %s" % info.get("permalink_url"))
+              else:
+                  new = original.rstrip() + "\n\n" + LINE
+                  data = urllib.parse.urlencode({"message": new, "access_token": TOKEN}).encode()
+                  res = json.load(urllib.request.urlopen("%s/%s" % (GRAPH, POST), data=data, timeout=30))
+                  out.append("edited: %s" % json.dumps(res, ensure_ascii=False))
+                  after = get("%s/%s?fields=message,permalink_url&access_token=%s" % (GRAPH, POST, TOKEN))
+                  msg = after.get("message") or ""
+                  out.append("new length: %d" % len(msg))
+                  out.append("line visible: %s" % str(LINE in msg))
+                  out.append("prefix preserved: %s" % str(msg.startswith(original.strip()[:60])))
+                  out.append("permalink: %s" % after.get("permalink_url"))
+                  out.append("tail: " + msg[-120:].replace("\n", " | "))
+          except urllib.error.HTTPError as e:
+              out.append("HTTP ERROR %s: %s" % (e.code, e.read().decode("utf-8", "ignore")[:600]))
+          except Exception:
+              out.append("ERROR: " + traceback.format_exc()[-600:])
+
+          print("\n".join(out))
+          with open("UPDATE_LESSON.md", "w", encoding="utf-8") as f:
+              f.write("# تحديث بوست الدرس\n\n" + "\n".join("- " + line for line in out) + "\n")
+          PYEOF
+          python3 /tmp/u.py
+      - name: save record
+        run: |
+          git config user.name "fb-update"
+          git config user.email "fb-update@users.noreply.github.com"
+          git add UPDATE_LESSON.md
+          git diff --cached --quiet || (git commit -m "update lesson post" && git push) || true
