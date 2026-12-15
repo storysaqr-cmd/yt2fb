@@ -130,15 +130,17 @@
   "القوات المسلحة الروسية تستهدف محطتين للطاقة وجسرا معلقا لنقل الأسلحة لقوات نظام كييف",
   "عبد رب الرسول سيّاف.. محطات من السجن والمنفى وساحات السياسة و الجهاد",
   "إبراهيم مازة يتصدر نجوم الجزائر ويتوج بـ\"الفنك الذهبي\".. ودافور أفضل لاعبة في 2026",
-  "مقتل 9 مدنيين وإصابة 10 بقصف وقنص حوثي في تعز خلال يومين"
+  "مقتل 9 مدنيين وإصابة 10 بقصف وقنص حوثي في تعز خلال يومين",
+  "وزير الخزانة الأمريكي: السعودية والإمارات والعراق أعادت إنتاج النفط إلى مستويات ما قبل الحرب",
+  "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 23
+  "2026-12-15": 24
  },
- "last_post": "2026-12-15T07:27:47.719293+00:00",
+ "last_post": "2026-12-15T07:52:47.976057+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -269,13 +271,10 @@
   "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
   "US signs trade deals with Vietnam and India at G20",
   "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-  "Judge throws out classified leak case against former FBI boss James Comey"
+  "Judge throws out classified leak case against former FBI boss James Comey",
+  "Ghana's controversial anti-LGBT bill heads to president for approval"
  ],
  "recent_posts": [
-  {
-   "title": "مقتل 61 شخصاً في زلزال شمال غربي الصين والثلوج تعرقل جهود الإغاثة",
-   "ts": "2026-12-14T07:47:03.903205+00:00"
-  },
   {
    "title": "🔴 الصين: أكثر من 60 قتيلا وتضرر آلاف المنازل جراء زلزال في شمال غرب البلاد",
    "ts": "2026-12-14T08:12:20+00:00"
@@ -487,6 +486,10 @@
   {
    "title": "مقتل 9 مدنيين وإصابة 10 بقصف وقنص حوثي في تعز خلال يومين",
    "ts": "2026-12-15T07:27:47.719293+00:00"
+  },
+  {
+   "title": "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني",
+   "ts": "2026-12-15T07:52:47.976057+00:00"
   }
  ]
 }
