@@ -16,7 +16,7 @@
 # - منردش مرتين على نفس التعليق، ولا على نفس الشخص مرتين في نفس المنشور.
 # - لو الصفحة ردت يدوياً على تعليق، منردش عليه تاني.
 # - بنغطي كل حاجة على الصفحة: البوستات والفيديوهات والريلز، والردود على التعليقات.
-# - بنغطي التعليقات القديمة كمان (آخر 60 يوم) اللي لسه من غير رد.
+# - بنغطي التعليقات القديمة كمان (آخر 30 يوم) اللي لسه من غير رد.
 # - حد أقصى 10 ردود في المرة، و40 في اليوم، و3 ردود لنفس الشخص في اليوم.
 # - بين كل رد والتاني من 2 لـ 5 ثواني عشوائي، ومفيش تاج ولا منشن لحد.
 #
@@ -47,7 +47,7 @@ MAX_REPLIES_PER_RUN = 10       # أقصى عدد ردود فعلية في الم
 MAX_PREVIEWS = 10              # أقصى عدد معروض في ملف المعاينة
 MAX_REPLIES_PER_DAY = 40       # سقف يومي عشان ميبقاش سبام
 MAX_PER_COMMENTER_PER_DAY = 10 # أقصى ردود لنفس الشخص في اليوم (رد واحد بس لكل بوست)
-LOOKBACK_DAYS = 60             # أقصى عمر للتعليق اللي بنرد عليه
+LOOKBACK_DAYS = 30             # أقصى عمر للتعليق اللي بنرد عليه
 POSTS_TO_SCAN = 60
 COMMENTS_PER_POST = 50
 RECENT_MEMORY = 12               # بنفتكر آخر ردود عشان منكررهاش
@@ -243,15 +243,20 @@ def api_get_soft(path, params, label=""):
         return {}
 
 
-def api_get_paged(path, params, max_pages, label=""):
-    """قراءة بصفحات: بترجع كل العناصر لحد max_pages صفحات."""
-    out, pages = [], 0
+MAX_ITEMS_PER_EDGE = 5000      # سقف أمان لعدد العناصر المقروءة من كل نوع
+
+
+def api_get_paged(path, params, max_pages=None, label="", since=None):
+    """قراءة بصفحات: بتبدأ من since وتمشي على paging.next لحد آخر المدى (سقف 5000 عنصر)."""
+    params = dict(params)
+    if since:
+        params["since"] = int(since)
+    out = []
     data = api_get_soft(path, params, label)
     while True:
         out.extend(data.get("data") or [])
         nxt = (data.get("paging") or {}).get("next")
-        pages += 1
-        if not nxt or pages >= max_pages:
+        if not nxt or len(out) >= MAX_ITEMS_PER_EDGE:
             break
         try:
             with urllib.request.urlopen(nxt, timeout=30) as r:
@@ -259,7 +264,10 @@ def api_get_paged(path, params, max_pages, label=""):
         except Exception as e:
             print("تحذير: صفحة %s: %s" % (label, str(e)[:120]))
             break
-    return out
+    return out[:MAX_ITEMS_PER_EDGE]
+
+
+SCAN_STATS = {"older": 0, "fetched": 0, "range_start": None}
 
 
 def collect_objects(page_id):
@@ -281,20 +289,19 @@ def collect_objects(page_id):
         except Exception:
             return True
 
-    posts = api_get_paged("/" + page_id + "/posts", {"fields": fields, "limit": "100"}, 3, "البوستات")
-    for p in posts:
-        if keep(p):
-            add(p.get("id"), "post", None)
+    SCAN_STATS["range_start"] = datetime.fromtimestamp(cutoff, CAIRO)
 
-    videos = api_get_paged("/" + page_id + "/videos", {"fields": fields, "limit": "100"}, 2, "الفيديوهات")
-    for v in videos:
-        if keep(v):
-            add(v.get("id"), "video", None)
+    def take(items, kind):
+        for it in items:
+            SCAN_STATS["fetched"] += 1
+            if keep(it):
+                add(it.get("id"), kind, None)
+            else:
+                SCAN_STATS["older"] += 1
 
-    reels = api_get_paged("/" + page_id + "/video_reels", {"fields": fields, "limit": "100"}, 3, "الريلز")
-    for v in reels:
-        if keep(v):
-            add(v.get("id"), "reel", None)   # تعليقات الريل بتتجاب لوحدها
+    take(api_get_paged("/" + page_id + "/posts", {"fields": fields, "limit": "100"}, None, "البوستات", since=cutoff), "post")
+    take(api_get_paged("/" + page_id + "/videos", {"fields": fields, "limit": "100"}, None, "الفيديوهات", since=cutoff), "video")
+    take(api_get_paged("/" + page_id + "/video_reels", {"fields": fields, "limit": "100"}, None, "الريلز", since=cutoff), "reel")
 
     print("المصادر: %d بوست/فيديو/ريل." % len(out))
     return out
@@ -478,6 +485,14 @@ def main():
         lines.append("# تعليقات محتاجة رد منك بنفسك")
         lines.append("")
         lines.append("آخر فحص: %s بتوقيت القاهرة" % datetime.now(CAIRO).strftime("%Y-%m-%d %H:%M"))
+        lines.append("")
+        range_start = SCAN_STATS.get("range_start")
+        lines.append("المدى الممسوح: من %s لحد %s (%d يوم)."
+                     % (range_start.strftime("%Y-%m-%d") if range_start else "؟",
+                        datetime.now(CAIRO).strftime("%Y-%m-%d"), LOOKBACK_DAYS))
+        lines.append("عدد القطع اللي اتقرت: %d (بوستات + فيديوهات + ريلز)." % SCAN_STATS.get("fetched", 0))
+        lines.append("عدد القطع الأقدم من المدى: %d (اتجاهلت)." % SCAN_STATS.get("older", 0))
+        lines.append("عدد التعليقات اللي اتقرت: %d." % seen_comments)
         lines.append("")
         lines.append("الفحص شاف %d تعليق على %d بوست/فيديو/ريل على الصفحة." % (seen_comments, len(sources)))
         lines.append("رديت لوحدي النهاردة على %d، وإجمالي الردود من الأول %d، وفيه %d تعليق هيرد عليهم في التشغيلات الجاية."
