@@ -142,15 +142,16 @@
   "\"أوجعتني الأرجنتين وأفريقيا الأصعب\".. فوزينيا يكشف كواليس المونديال وضريبة الشهرة",
   "الجيش السوداني يعلن مقتل أكثر من 150 عنصرا من الدعم السريع بقصف لنيالا",
   "محكمة الاستئناف بتونس: إقرار حكم ابتدائي بالسجن المؤبد على راشد الغنوشي في \"قضية الجهاز السري لحركة النهضة\"",
-  "ثمرة محادثات أبوظبي.. روسيا وأوكرانيا ستجريان أكبر عمليات تبادل سجناء منذ بداية الحرب"
+  "ثمرة محادثات أبوظبي.. روسيا وأوكرانيا ستجريان أكبر عمليات تبادل سجناء منذ بداية الحرب",
+  "تبادل واسع للأسرى بين موسكو وكييف على وقع هدنة الأعياد"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 31
+  "2026-12-15": 32
  },
- "last_post": "2026-12-15T10:47:51.215153+00:00",
+ "last_post": "2026-12-15T11:12:51.435525+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -287,13 +288,12 @@
   "Hope and anguish as Indian miners remain trapped since Sunday",
   "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
   "What's at stake as Trump and Xi meet for the fourth time this year?",
-  "Town's police force resigns after 70-year-old woman tasered in traffic stop"
+  "Town's police force resigns after 70-year-old woman tasered in traffic stop",
+  "South Africa's top court strikes down rape law in landmark ruling on consent",
+  "Oklahoma town reels after police force quits following violent traffic stop",
+  "South Africa's poet laureate Wally Serote dies aged 82"
  ],
  "recent_posts": [
-  {
-   "title": "ضحايا بالآلاف وأمراض متفشية.. تحذير أممي من كارثة متعددة الأوجه في اليمن",
-   "ts": "2026-12-14T11:02:29.570881+00:00"
-  },
   {
    "title": "ترامب:  سنناقش الحرب والسلام على هامش قمة مجموعة العشرين",
    "ts": "2026-12-14T11:27:29.965594+00:00"
@@ -521,6 +521,10 @@
   {
    "title": "ثمرة محادثات أبوظبي.. روسيا وأوكرانيا ستجريان أكبر عمليات تبادل سجناء منذ بداية الحرب",
    "ts": "2026-12-15T10:47:51.215153+00:00"
+  },
+  {
+   "title": "تبادل واسع للأسرى بين موسكو وكييف على وقع هدنة الأعياد",
+   "ts": "2026-12-15T11:12:51.435525+00:00"
   }
  ]
 }
