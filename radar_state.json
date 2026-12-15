@@ -139,15 +139,17 @@
   "على الخريطة.. المناطق التي ضربها الزلزال المميت في الصين",
   "3 دولارات لزجاجة المياه.. الصحفيون يدفعون ثمن تغطيتهم قمة العشرين بمنتجع ترمب",
   "حرب السودان في شهرها الـ44.. قلق إقليمي وأمريكي وسط حديث عن تسوية قريبة",
-  "\"أوجعتني الأرجنتين وأفريقيا الأصعب\".. فوزينيا يكشف كواليس المونديال وضريبة الشهرة"
+  "\"أوجعتني الأرجنتين وأفريقيا الأصعب\".. فوزينيا يكشف كواليس المونديال وضريبة الشهرة",
+  "الجيش السوداني يعلن مقتل أكثر من 150 عنصرا من الدعم السريع بقصف لنيالا",
+  "محكمة الاستئناف بتونس: إقرار حكم ابتدائي بالسجن المؤبد على راشد الغنوشي في \"قضية الجهاز السري لحركة النهضة\""
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 29
+  "2026-12-15": 30
  },
- "last_post": "2026-12-15T09:57:49.785317+00:00",
+ "last_post": "2026-12-15T10:22:50.918587+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -282,13 +284,11 @@
   "Ghana's controversial anti-LGBT bill heads to president for approval",
   "'Some of them I do not like', Trump on G20 leaders",
   "Hope and anguish as Indian miners remain trapped since Sunday",
-  "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing"
+  "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+  "What's at stake as Trump and Xi meet for the fourth time this year?",
+  "Town's police force resigns after 70-year-old woman tasered in traffic stop"
  ],
  "recent_posts": [
-  {
-   "title": "حكومة آيزنكوت تواصل الحرب في غزة وتتمسك بالاستيطان في الضفة",
-   "ts": "2026-12-14T10:12:28.579029+00:00"
-  },
   {
    "title": "على خطى ديل بييرو وباجيو وبوفون.. 3 مواهب إيطالية تتألق في مونديال الناشئين",
    "ts": "2026-12-14T10:37:29.180680+00:00"
@@ -516,6 +516,10 @@
   {
    "title": "\"أوجعتني الأرجنتين وأفريقيا الأصعب\".. فوزينيا يكشف كواليس المونديال وضريبة الشهرة",
    "ts": "2026-12-15T09:57:49.785317+00:00"
+  },
+  {
+   "title": "محكمة الاستئناف بتونس: إقرار حكم ابتدائي بالسجن المؤبد على راشد الغنوشي في \"قضية الجهاز السري لحركة النهضة\"",
+   "ts": "2026-12-15T10:22:50.918587+00:00"
   }
  ]
 }
