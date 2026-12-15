@@ -17,30 +17,35 @@ jobs:
           POST_ID: "1448230888369030_122115521487528987"
         run: |
           cat > /tmp/c.py <<'PYEOF'
-          import json, os, urllib.parse, urllib.request
+          import json, os, traceback, urllib.parse, urllib.request, urllib.error
 
           GRAPH = "https://graph.facebook.com/v21.0"
           TOKEN = os.environ["FB_PAGE_TOKEN"]
           POST = os.environ["POST_ID"]
           MSG = "الفيديو القديم بقى مش متاح. النسخة الشغالة من الدرس هنا: https://youtu.be/g4bKH2GDgyw"
+          out = []
 
-          info = json.load(urllib.request.urlopen(
-              "%s/%s?fields=id,created_time,message&access_token=%s" % (GRAPH, POST, TOKEN), timeout=30))
-          print("post:", info.get("id"), info.get("created_time"))
-          print("post head:", (info.get("message") or "")[:80].replace("\n", " "))
+          def get(url):
+              return json.load(urllib.request.urlopen(url, timeout=30))
 
-          data = urllib.parse.urlencode({"message": MSG, "access_token": TOKEN}).encode()
-          res = json.load(urllib.request.urlopen("%s/%s/comments" % (GRAPH, POST), data=data, timeout=30))
-          cid = res.get("id")
-          print("comment id:", cid)
+          try:
+              info = get("%s/%s?fields=id,created_time,message&access_token=%s" % (GRAPH, POST, TOKEN))
+              out.append("post ok: %s %s" % (info.get("id"), info.get("created_time")))
+              out.append("post head: " + (info.get("message") or "")[:80].replace("\n", " "))
+              data = urllib.parse.urlencode({"message": MSG, "access_token": TOKEN}).encode()
+              res = json.load(urllib.request.urlopen("%s/%s/comments" % (GRAPH, POST), data=data, timeout=30))
+              cid = res.get("id")
+              out.append("comment id: %s" % cid)
+              link = get("%s/%s?fields=permalink_url&access_token=%s" % (GRAPH, cid, TOKEN))
+              out.append("permalink: %s" % link.get("permalink_url"))
+          except urllib.error.HTTPError as e:
+              out.append("HTTP ERROR %s: %s" % (e.code, e.read().decode("utf-8", "ignore")[:600]))
+          except Exception:
+              out.append("ERROR: " + traceback.format_exc()[-600:])
 
-          link = json.load(urllib.request.urlopen(
-              "%s/%s?fields=permalink_url,message&access_token=%s" % (GRAPH, cid, TOKEN), timeout=30))
-          print("permalink:", link.get("permalink_url"))
-
+          print("\n".join(out))
           with open("COMMENT_LESSON.md", "w", encoding="utf-8") as f:
-              f.write("# تعليق الدرس\n\n- post: %s\n- comment: %s\n- permalink: %s\n- message: %s\n"
-                      % (POST, cid, link.get("permalink_url"), MSG))
+              f.write("# تعليق الدرس\n\n" + "\n".join("- " + line for line in out) + "\n")
           PYEOF
           python3 /tmp/c.py
       - name: save record
@@ -48,4 +53,4 @@ jobs:
           git config user.name "fb-comment"
           git config user.email "fb-comment@users.noreply.github.com"
           git add COMMENT_LESSON.md
-          git diff --cached --quiet || (git commit -m "comment lesson" && git push)
+          git diff --cached --quiet || (git commit -m "comment lesson" && git push) || true
