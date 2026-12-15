@@ -150,15 +150,20 @@
   "سوريا.. إطلاق سراح 40 موقوفا من السجن المركزي في الحسكة",
   "الاتحاد الأوروبي يفعّل آلية الحماية المدنية لمساعدة صربيا في مواجهة تداعيات كارثة مصنع المتفجرات",
   "بيتكوين تتراجع 2% وسط مخاوف الفائدة وأمن التشفير",
-  "\"حرموه من التتويج\".. وكيل لامين جمال يفتح النار على جائزة الكرة الذهبية"
+  "\"حرموه من التتويج\".. وكيل لامين جمال يفتح النار على جائزة الكرة الذهبية",
+  "روسيا وأوكرانيا تتبادلان أسرى الحرب وفق صيغة \"500 مقابل 500\" - الدفاع الروسية",
+  "هجوم على خفر سواحل عدن والعليمي يبحث مع قوات التحالف تطورات \"فجر اليمن\"",
+  "بين حروب الظل وإرث الفساد.. ماذا وراء انفجار مصنع المتفجرات في صربيا؟",
+  "\"آسف يا كريستيانو\".. فرديناند يكشف سبب عدم تصويته لرونالدو في الكرة الذهبية",
+  "تحشيد لأنصار \"حسينة\" واستنفار لمنع عودة حزبها لحكم بنغلاديش"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 39
+  "2026-12-15": 40
  },
- "last_post": "2026-12-15T14:07:54.168695+00:00",
+ "last_post": "2026-12-15T14:32:54.389282+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -306,13 +311,11 @@
   "'Some of them I do not like': Trump on G20 leaders",
   "Top court asks for Air India crash report to be submitted confidentially",
   "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war",
-  "Burnham insists UK's Ukraine stance unchanged after Johnson criticism"
+  "Burnham insists UK's Ukraine stance unchanged after Johnson criticism",
+  "Tesla's self-driving system approved for whole of EU",
+  "Three people injured after planes clip tails at JFK airport in New York"
  ],
  "recent_posts": [
-  {
-   "title": "أعلن الأطباء وفاة أمه.. فأنعشها بيديه",
-   "ts": "2026-12-14T14:22:32.805461+00:00"
-  },
   {
    "title": "قطاع غزة.. أمطار ومخاوف من كارثة إنسانية",
    "ts": "2026-12-14T14:47:33.202570+00:00"
@@ -540,6 +543,10 @@
   {
    "title": "\"حرموه من التتويج\".. وكيل لامين جمال يفتح النار على جائزة الكرة الذهبية",
    "ts": "2026-12-15T14:07:54.168695+00:00"
+  },
+  {
+   "title": "تحشيد لأنصار \"حسينة\" واستنفار لمنع عودة حزبها لحكم بنغلاديش",
+   "ts": "2026-12-15T14:32:54.389282+00:00"
   }
  ]
 }
