@@ -133,15 +133,16 @@
   "مقتل 9 مدنيين وإصابة 10 بقصف وقنص حوثي في تعز خلال يومين",
   "وزير الخزانة الأمريكي: السعودية والإمارات والعراق أعادت إنتاج النفط إلى مستويات ما قبل الحرب",
   "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني",
-  "بعد الزلزال.. آلاف الصينيين يواجهون الثلوج ودرجات حرارة دون الصفر"
+  "بعد الزلزال.. آلاف الصينيين يواجهون الثلوج ودرجات حرارة دون الصفر",
+  "عاجل| مصدر رفيع بالجيش السوداني: قصفنا مقرا عسكريا للدعم السريع بنيالا أدى لمقتل أكثر من 150 عنصرا"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 25
+  "2026-12-15": 26
  },
- "last_post": "2026-12-15T08:17:48.329646+00:00",
+ "last_post": "2026-12-15T08:42:48.578620+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -274,7 +275,9 @@
   "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
   "Judge throws out classified leak case against former FBI boss James Comey",
   "Ghana's controversial anti-LGBT bill heads to president for approval",
-  "'Some of them I do not like', Trump on G20 leaders"
+  "'Some of them I do not like', Trump on G20 leaders",
+  "Hope and anguish as Indian miners remain trapped since Sunday",
+  "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing"
  ],
  "recent_posts": [
   {
@@ -492,6 +495,10 @@
   {
    "title": "بعد الزلزال.. آلاف الصينيين يواجهون الثلوج ودرجات حرارة دون الصفر",
    "ts": "2026-12-15T08:17:48.329646+00:00"
+  },
+  {
+   "title": "عاجل| مصدر رفيع بالجيش السوداني: قصفنا مقرا عسكريا للدعم السريع بنيالا أدى لمقتل أكثر من 150 عنصرا",
+   "ts": "2026-12-15T08:42:48.578620+00:00"
   }
  ]
 }
