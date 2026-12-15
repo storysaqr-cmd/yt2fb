@@ -148,15 +148,16 @@
   "اليمن.. نزوح متصاعد وتدفق مستمر للمهاجرين رغم الحرب",
   "هجوم جديد على خفر السواحل في عدن والسعودية تعلن اعتراض صاروخ وست مسيّرات",
   "سوريا.. إطلاق سراح 40 موقوفا من السجن المركزي في الحسكة",
-  "الاتحاد الأوروبي يفعّل آلية الحماية المدنية لمساعدة صربيا في مواجهة تداعيات كارثة مصنع المتفجرات"
+  "الاتحاد الأوروبي يفعّل آلية الحماية المدنية لمساعدة صربيا في مواجهة تداعيات كارثة مصنع المتفجرات",
+  "بيتكوين تتراجع 2% وسط مخاوف الفائدة وأمن التشفير"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 37
+  "2026-12-15": 38
  },
- "last_post": "2026-12-15T13:17:53.287574+00:00",
+ "last_post": "2026-12-15T13:42:53.660617+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -302,13 +303,10 @@
   "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
   "Massive search operation after mine explosion in West Bengal",
   "'Some of them I do not like': Trump on G20 leaders",
-  "Top court asks for Air India crash report to be submitted confidentially"
+  "Top court asks for Air India crash report to be submitted confidentially",
+  "Russia and Ukraine to swap 3,000 prisoners in largest exchange of war"
  ],
  "recent_posts": [
-  {
-   "title": "حملات تطوع وإغاثة عقب انفجار مصنع للمتفجرات قرب بلغراد",
-   "ts": "2026-12-14T13:32:31.795534+00:00"
-  },
   {
    "title": "شبح الحرب مع إيران يعود.. هل تنجح الدبلوماسية في منع مواجهة جديدة؟",
    "ts": "2026-12-14T13:57:32.292294+00:00"
@@ -536,6 +534,10 @@
   {
    "title": "الاتحاد الأوروبي يفعّل آلية الحماية المدنية لمساعدة صربيا في مواجهة تداعيات كارثة مصنع المتفجرات",
    "ts": "2026-12-15T13:17:53.287574+00:00"
+  },
+  {
+   "title": "بيتكوين تتراجع 2% وسط مخاوف الفائدة وأمن التشفير",
+   "ts": "2026-12-15T13:42:53.660617+00:00"
   }
  ]
 }
