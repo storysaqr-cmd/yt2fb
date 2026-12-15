@@ -143,15 +143,16 @@
   "الجيش السوداني يعلن مقتل أكثر من 150 عنصرا من الدعم السريع بقصف لنيالا",
   "محكمة الاستئناف بتونس: إقرار حكم ابتدائي بالسجن المؤبد على راشد الغنوشي في \"قضية الجهاز السري لحركة النهضة\"",
   "ثمرة محادثات أبوظبي.. روسيا وأوكرانيا ستجريان أكبر عمليات تبادل سجناء منذ بداية الحرب",
-  "تبادل واسع للأسرى بين موسكو وكييف على وقع هدنة الأعياد"
+  "تبادل واسع للأسرى بين موسكو وكييف على وقع هدنة الأعياد",
+  "مقتل طفل ومحتجز وإصابة 8 بانفجار أمام مركز للشرطة جنوبي باكستان"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 32
+  "2026-12-15": 33
  },
- "last_post": "2026-12-15T11:12:51.435525+00:00",
+ "last_post": "2026-12-15T11:37:51.661062+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -291,13 +292,14 @@
   "Town's police force resigns after 70-year-old woman tasered in traffic stop",
   "South Africa's top court strikes down rape law in landmark ruling on consent",
   "Oklahoma town reels after police force quits following violent traffic stop",
-  "South Africa's poet laureate Wally Serote dies aged 82"
+  "South Africa's poet laureate Wally Serote dies aged 82",
+  "Venezuela pardons more than 1,000 people detained over political protests",
+  "US star Dionne Warwick, 86, announces retirement from performing",
+  "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
+  "Massive search operation after mine explosion in West Bengal",
+  "'Some of them I do not like': Trump on G20 leaders"
  ],
  "recent_posts": [
-  {
-   "title": "ترامب:  سنناقش الحرب والسلام على هامش قمة مجموعة العشرين",
-   "ts": "2026-12-14T11:27:29.965594+00:00"
-  },
   {
    "title": "مناصرو حزب الله يقطعون مداخل الحمراء في بيروت مع استمرار الاحتجاجات",
    "ts": "2026-12-14T11:52:30.486804+00:00"
@@ -525,6 +527,10 @@
   {
    "title": "تبادل واسع للأسرى بين موسكو وكييف على وقع هدنة الأعياد",
    "ts": "2026-12-15T11:12:51.435525+00:00"
+  },
+  {
+   "title": "مقتل طفل ومحتجز وإصابة 8 بانفجار أمام مركز للشرطة جنوبي باكستان",
+   "ts": "2026-12-15T11:37:51.661062+00:00"
   }
  ]
 }
