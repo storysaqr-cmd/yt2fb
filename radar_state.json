@@ -145,15 +145,16 @@
   "ثمرة محادثات أبوظبي.. روسيا وأوكرانيا ستجريان أكبر عمليات تبادل سجناء منذ بداية الحرب",
   "تبادل واسع للأسرى بين موسكو وكييف على وقع هدنة الأعياد",
   "مقتل طفل ومحتجز وإصابة 8 بانفجار أمام مركز للشرطة جنوبي باكستان",
-  "اليمن.. نزوح متصاعد وتدفق مستمر للمهاجرين رغم الحرب"
+  "اليمن.. نزوح متصاعد وتدفق مستمر للمهاجرين رغم الحرب",
+  "هجوم جديد على خفر السواحل في عدن والسعودية تعلن اعتراض صاروخ وست مسيّرات"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 34
+  "2026-12-15": 35
  },
- "last_post": "2026-12-15T12:02:52.147550+00:00",
+ "last_post": "2026-12-15T12:27:52.379163+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -298,13 +299,10 @@
   "US star Dionne Warwick, 86, announces retirement from performing",
   "UK stance on Ukraine unchanged, Burnham says after Johnson criticism",
   "Massive search operation after mine explosion in West Bengal",
-  "'Some of them I do not like': Trump on G20 leaders"
+  "'Some of them I do not like': Trump on G20 leaders",
+  "Top court asks for Air India crash report to be submitted confidentially"
  ],
  "recent_posts": [
-  {
-   "title": "رئيس الوزراء البريطاني يتعهّد بمواجهة بوتين إذا حضر الأخير قمة العشرين",
-   "ts": "2026-12-14T12:17:30.848885+00:00"
-  },
   {
    "title": "ما السبيل إلى هدنة بين طرفي الصراع في السودان؟",
    "ts": "2026-12-14T12:42:31.257242+00:00"
@@ -532,6 +530,10 @@
   {
    "title": "اليمن.. نزوح متصاعد وتدفق مستمر للمهاجرين رغم الحرب",
    "ts": "2026-12-15T12:02:52.147550+00:00"
+  },
+  {
+   "title": "هجوم جديد على خفر السواحل في عدن والسعودية تعلن اعتراض صاروخ وست مسيّرات",
+   "ts": "2026-12-15T12:27:52.379163+00:00"
   }
  ]
 }
