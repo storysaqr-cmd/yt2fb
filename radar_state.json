@@ -115,15 +115,16 @@
   "السعودية تعلن إحباط هجوم حوثي على الرياض وإيران تهدد باستهداف السفن الأمريكية",
   "الحكومة الإسرائيلية تقرّ تشكيل لجنة تحقيق بإخفاقات هجوم 7 تشرين الأول/أكتوبر",
   "قمة العشرين في ميامي: خلافات حول أوكرانيا ومضيق هرمز على جدول المباحثات",
-  "كأس العالم 2026 و كأس الأمم الإفريقية 2025.. عودة على تتويج لاروخا و السنغال"
+  "كأس العالم 2026 و كأس الأمم الإفريقية 2025.. عودة على تتويج لاروخا و السنغال",
+  "روبيو يرحب بإطلاق السجناء: ملتزمون بدعم انتقال فنزويلا نحو الديمقراطية"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 12
+  "2026-12-15": 13
  },
- "last_post": "2026-12-15T02:52:43.989653+00:00",
+ "last_post": "2026-12-15T03:17:44.325397+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -247,7 +248,9 @@
   "Diplomacy and Trump branding collide at G20 summit",
   "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
   "How India became the world's 'protest capital'",
-  "Will the Nvidia scandal help rival chip makers?"
+  "Will the Nvidia scandal help rival chip makers?",
+  "Guterres laments deepening conflict and division in farewell to United Nations",
+  "First major redesign of Euro banknotes revealed"
  ],
  "recent_posts": [
   {
@@ -421,6 +424,10 @@
   {
    "title": "كأس العالم 2026 و كأس الأمم الإفريقية 2025.. عودة على تتويج لاروخا و السنغال",
    "ts": "2026-12-15T02:52:43.989653+00:00"
+  },
+  {
+   "title": "روبيو يرحب بإطلاق السجناء: ملتزمون بدعم انتقال فنزويلا نحو الديمقراطية",
+   "ts": "2026-12-15T03:17:44.325397+00:00"
   }
  ]
 }
