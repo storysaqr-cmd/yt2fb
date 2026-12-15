@@ -1,83 +1,73 @@
 {
- "generated": "2026-12-14 07:53 UTC",
- "followers_count": 326,
- "fan_count": 326,
+ "generated": "2026-12-15 07:33 UTC",
+ "followers_count": 327,
+ "fan_count": 327,
  "window_days": 14,
  "posts_analysed": 500,
  "daily": [],
  "by_kind": [
-  {
-   "kind": "نص",
-   "posts": 7,
-   "avg_engagement": 0.57,
-   "avg_views": null,
-   "avg_shares": 0.0
-  },
-  {
-   "kind": "صورة/ألبوم",
-   "posts": 121,
-   "avg_engagement": 0.56,
-   "avg_views": null,
-   "avg_shares": 0.16
-  },
-  {
-   "kind": "فيديو/ريل",
-   "posts": 347,
-   "avg_engagement": 0.53,
-   "avg_views": null,
-   "avg_shares": 0.12
-  },
   {
    "kind": "شير/لينك",
    "posts": 25,
    "avg_engagement": 0.48,
    "avg_views": null,
    "avg_shares": 0.16
+  },
+  {
+   "kind": "صورة/ألبوم",
+   "posts": 113,
+   "avg_engagement": 0.16,
+   "avg_views": null,
+   "avg_shares": 0.05
+  },
+  {
+   "kind": "فيديو/ريل",
+   "posts": 357,
+   "avg_engagement": 0.15,
+   "avg_views": null,
+   "avg_shares": 0.03
+  },
+  {
+   "kind": "نص",
+   "posts": 5,
+   "avg_engagement": 0.0,
+   "avg_views": null,
+   "avg_shares": 0.0
   }
  ],
  "best_hours": [
   {
-   "hour": 13,
-   "avg_engagement": 1.38,
-   "posts": 34
+   "hour": 9,
+   "avg_engagement": 0.58,
+   "posts": 12
   },
   {
-   "hour": 9,
-   "avg_engagement": 1.36,
-   "posts": 14
+   "hour": 22,
+   "avg_engagement": 0.45,
+   "posts": 22
+  },
+  {
+   "hour": 23,
+   "avg_engagement": 0.44,
+   "posts": 16
   },
   {
    "hour": 0,
-   "avg_engagement": 1.12,
+   "avg_engagement": 0.39,
+   "posts": 23
+  },
+  {
+   "hour": 20,
+   "avg_engagement": 0.36,
    "posts": 25
   },
   {
-   "hour": 12,
-   "avg_engagement": 1.0,
-   "posts": 25
-  },
-  {
-   "hour": 5,
-   "avg_engagement": 0.82,
-   "posts": 11
-  },
-  {
-   "hour": 4,
-   "avg_engagement": 0.74,
-   "posts": 19
+   "hour": 8,
+   "avg_engagement": 0.33,
+   "posts": 21
   }
  ],
  "best_days": [
-  {
-   "weekday": "التلات",
-   "avg_engagement": 1.31,
-   "posts": 89
-  },
-  {
-   "weekday": "الأربع",
-   "avg_engagement": 0.99,
-   "posts": 70
-  },
   {
    "weekday": "الجمعة",
    "avg_engagement": 0.44,
@@ -90,8 +80,8 @@
   },
   {
    "weekday": "الاتنين",
-   "avg_engagement": 0.21,
-   "posts": 58
+   "avg_engagement": 0.15,
+   "posts": 79
   },
   {
    "weekday": "السبت",
@@ -102,46 +92,376 @@
    "weekday": "الخميس",
    "avg_engagement": 0.12,
    "posts": 50
+  },
+  {
+   "weekday": "الأربع",
+   "avg_engagement": 0.04,
+   "posts": 56
+  },
+  {
+   "weekday": "التلات",
+   "avg_engagement": 0.0,
+   "posts": 82
   }
  ],
  "top_posts": [
-  {
-   "engagement": 37,
-   "kind": "فيديو/ريل",
-   "when": "2026-12-01 13:53",
-   "text": "إمبراطور بيزنطة جوّز بنته لسلطان عثماني... واستعان بجيشه في حرب أهلية!  أورخان غازي، تاني ",
-   "permalink": "https://www.facebook.com/reel/2058380031541974/"
-  },
-  {
-   "engagement": 15,
-   "kind": "صورة/ألبوم",
-   "when": "2026-12-02 12:04",
-   "text": "أسطول عثماني ومصري كامل اتدمر في ساعات… في آخر معركة كبرى بالسفن الشراعية ⚓ في 20 أكتوبر 1",
-   "permalink": "https://www.facebook.com/122113104573528987/posts/122113106067528987"
-  },
-  {
-   "engagement": 11,
-   "kind": "فيديو/ريل",
-   "when": "2026-12-01 00:36",
-   "text": "فيديو جديد على القناة: أرطغرل الحقيقي: الحقيقة اللي مفيش فيديو عربي قالها!",
-   "permalink": "https://www.facebook.com/122113104573528987/posts/122112794937528987"
-  },
-  {
-   "engagement": 10,
-   "kind": "فيديو/ريل",
-   "when": "2026-12-01 17:58",
-   "text": "سلطان هدّ القهاوي في إسطنبول... وقتل ناس بسبب الدخان!  مراد الرابع مسك الحكم سنة 1623 وعمر",
-   "permalink": "https://www.facebook.com/reel/2938376779878261/"
-  },
   {
    "engagement": 9,
    "kind": "فيديو/ريل",
    "when": "2026-12-04 00:21",
    "text": "لقد حصلتُ على ما يزيد عن ‏١٠٠‏ من التفاعلات على منشوراتي الأسبوع الماضي! شكرًا للجميع على ",
    "permalink": "https://www.facebook.com/reel/2286830915204420/"
+  },
+  {
+   "engagement": 7,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-06 23:34",
+   "text": "تفتكر إيه اللي بيخلّي قرية تبقى مركز إقليم في نص قرن؟ 🤔 اشترك من هنا: https://www.youtube.",
+   "permalink": "https://www.facebook.com/reel/2204192603805224/"
+  },
+  {
+   "engagement": 7,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-06 11:59",
+   "text": "تفتكر ليه كانت قلعة صغيرة كده صعبة لدرجة دي؟ 🤔 اشترك من هنا: https://www.youtube.com/chann",
+   "permalink": "https://www.facebook.com/reel/1849154742784250/"
+  },
+  {
+   "engagement": 6,
+   "kind": "شير/لينك",
+   "when": "2026-12-07 20:36",
+   "text": "بقينا موجودين على «أيام» كمان.  لو حابب تتابعنا هناك أو تجرب المنصة، سجل من اللينك ده: htt",
+   "permalink": "https://www.facebook.com/122113104573528987/posts/122114221923528987"
+  },
+  {
+   "engagement": 6,
+   "kind": "شير/لينك",
+   "when": "2026-12-07 19:20",
+   "text": "في صباح ٢ يناير ١٤٩٢، خرج رجل من باب غرناطة على فرس، ومعه حاشية قليلة، والجو بارد.  لم تكن",
+   "permalink": "https://www.facebook.com/122113104573528987/posts/122114206995528987"
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-15 08:41",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "دخول ألفونسو السادس مدينة طليطلة سنة ٤٧٨ هجري، وسقوط أهم مدن الثغر الأوسط في الأندلس  إيه "
+  },
+  {
+   "when": "2026-12-15 07:38",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار القسطنطينية سنة ٩٩ هجري بقيادة مسلمة بن عبد الملك، وانتهى بانسحاب المسلمين  إيه اللي "
+  },
+  {
+   "when": "2026-12-15 06:36",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة ذات الصواري سنة ٣٥ هجري: أول معركة بحرية كبيرة للمسلمين ضد البيزنطيين في البحر المتو"
+  },
+  {
+   "when": "2026-12-15 05:35",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة سبيطلة سنة ٢٧ هجري في تونس: المسلمين بقيادة عبد الله بن سعد بن أبي سرح ضد البيزنطيين"
+  },
+  {
+   "when": "2026-12-15 04:30",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "دخول عمرو بن العاص مصر سنة ٢٠ هجري وتأسيس الفسطاط بعد حصار حصن بابليون  إيه اللي بيثبت فتح"
+  },
+  {
+   "when": "2026-12-15 03:27",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "فتح دمشق سنة ١٤ هجري: المسلمين حاصروا المدينة واتفقوا مع أهلها على صلح، وبقت قاعدة للمسلمي"
+  },
+  {
+   "when": "2026-12-15 02:22",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة فحل سنة ١٣ هجري في وادي الأردن: المسلمين بقيادة أبو عبيدة بن الجراح ضد الروم، وانتصا"
+  },
+  {
+   "when": "2026-12-15 01:19",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سقوط بخارى فبراير ١٢٢٠ على إيد المغول بقيادة جنكيز خان  إيه اللي بيضيع من مدينة: سورها ولا"
+  },
+  {
+   "when": "2026-12-15 00:19",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة أبي قير البحرية أغسطس ١٧٩٨ قرب الإسكندرية: الأسطول البريطاني بقيادة نيلسون ضد الأسطو"
+  },
+  {
+   "when": "2026-12-14 23:13",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة چسما البحرية ٥ يوليو ١٧٧٠ في بحر إيجه: الروس ضد الأسطول العثماني، وحرق الأسطول في ال"
+  },
+  {
+   "when": "2026-12-14 22:07",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سقوط عكا ١٨ مايو ١٢٩١ على إيد الأشرف خليل بن قلاوون، ونهاية الوجود الصليبي في الشام  إيه ا"
+  },
+  {
+   "when": "2026-12-14 21:36",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "طرغت ريس اتولد سنة ١٤٨٥ في كارا طوپراك على ساحل الأناضول، وطلع بحّار من غير مدرسة، لحد ما "
+  },
+  {
+   "when": "2026-12-14 21:01",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار عكا ١١٨٩–١١٩١: صلاح الدين حاصر المدينة، واستقبلت إمداد من البحر، وسقطت في ١٢ يوليو ١١"
+  },
+  {
+   "when": "2026-12-14 20:00",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سقوط الرها ديسمبر ١١٤٤ على إيد عماد الدين زنكي، وأول إمارة صليبية تسقط  إيه اللي بيكسر هيب"
+  },
+  {
+   "when": "2026-12-14 19:03",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "بطل «المؤسس أورهان» رايح نتفليكس  مرت يازيجي أوغلو بمسلسل نتفليكس بالاسم المؤكد المؤقت «آر"
+  },
+  {
+   "when": "2026-12-14 17:58",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سقوط أنطاكية ٣ يونيو ١٠٩٨ في الحملة الصليبية الأولى، وبعدها حاصر كربوغا المدينة نفسها  إيه"
+  },
+  {
+   "when": "2026-12-14 16:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أرطغرل رجع للشاشة.. بس مش في مسلسل تاريخي  إنجين ألتان دوزياتان رجع لقناة تي آر تي واحد بم"
+  },
+  {
+   "when": "2026-12-14 16:05",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "🏮 أغنية «غزوات» — جد كرتوني في حارة مصرية قديمة، فانوس وقعدة، والعيال حواليه بسمعوا حكايات"
+  },
+  {
+   "when": "2026-12-14 16:04",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "بيبرس اتولد في سهول القبشاق واتبيع في سوق العبيد، وبعد سنين قاد مقدمة الجيش اللي كسرت المغ"
+  },
+  {
+   "when": "2026-12-14 16:04",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أوروبا تعلّمت من الحضارة الإسلامية | الثالثة متوسط  إيه أول حاجة لفتت نظرك في الفيديو؟ قول"
+  },
+  {
+   "when": "2026-12-14 15:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "بداية الفتح الإسلامي لصقلية سنة ٢١٢ هجري بأسطول الأغالبة بقيادة أسد بن الفرات  إيه اللي بي"
+  },
+  {
+   "when": "2026-12-14 14:58",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "٣ مسلسلات تركية اتأجلت في يوم واحد  نامحرم لإنجين أكيوريك، وحمال لأوكتاي كاينارجا وفهرية أ"
+  },
+  {
+   "when": "2026-12-14 13:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "المسلسل بيخلّي السلطان يخبي مرضه عن جيشه، والتاريخ بيقول إن المرض اللي خلّص الفاتح كان الن"
+  },
+  {
+   "when": "2026-12-14 13:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "فتح الديبل في السند على إيد محمد بن القاسم الثقفي سنة ٩٣ هجري في عهد الوليد بن عبد الملك  "
+  },
+  {
+   "when": "2026-12-14 13:10",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سلطان عثماني واحد بس جنوده هما اللي قتلوه.  عثمان الثاني مسك الحكم سنة ١٦١٨ وهو لسه مراهق،"
+  },
+  {
+   "when": "2026-12-14 13:10",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الطباعة بالحروف المتحركة خلّت الكتاب يتنسخ بسرعة، والفكرة تلف أوروبا بدل ما تفضل محبوسة في"
+  },
+  {
+   "when": "2026-12-14 13:10",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "النهضة الأوروبية مش جملة تحفظها: سبع مظاهر تقدر تراجعها في خمس دقايق.  الأدب والفلسفة والإ"
+  },
+  {
+   "when": "2026-12-14 12:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "تأسيس القيروان سنة ٥٠ هجري على إيد عقبة بن نافع في تونس، وأول مركز ثابت للمسلمين في إفريقي"
+  },
+  {
+   "when": "2026-12-14 12:20",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في ٢٠ يوليو ١٤٠٢، على سهل چوبوك قرب أنقرة، التقى جيش السلطان بايزيد الأول بجيش تيمورلنك في"
+  },
+  {
+   "when": "2026-12-14 11:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة أجنادين ٣٠ يوليو ٦٣٤ في فلسطين: المسلمين ضد الروم، وأول معركة كبيرة في الشام  إيه ال"
+  },
+  {
+   "when": "2026-12-14 10:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة نهاوند سنة ٢١ هجري في جبال زاگرس غرب إيران: المسلمين بقيادة النعمان بن مقرن ضد الفرس"
+  },
+  {
+   "when": "2026-12-14 09:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة الزاب ٢٥ يناير ٧٥٠ قرب نهر الزاب الكبير شمال العراق: مروان بن محمد ضد عبد الله بن عل"
+  },
   {
    "when": "2026-12-14 08:53",
    "kind": "فيديو/ريل",
@@ -4821,329 +5141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "تفتكر إيه أغرب حاجة في خريطة بيري ريس؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCz"
-  },
-  {
-   "when": "2026-12-02 15:13",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: فتح القرم ١٤٧٥ | الجزء ١: المدينة اللي كان بيحكمها بنك، وسوق عبيد ف"
-  },
-  {
-   "when": "2026-12-02 13:41",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 8,
-   "reactions": 1,
-   "comments": 2,
-   "shares": 1,
-   "text": "لو كنت مكان الفرسان، كنت هتقاوم ولا تنسحب؟ 🤔 اشترك من هنا: https://www.youtube.com/channel"
-  },
-  {
-   "when": "2026-12-02 12:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 15,
-   "reactions": 1,
-   "comments": 1,
-   "shares": 4,
-   "text": "أسطول عثماني ومصري كامل اتدمر في ساعات… في آخر معركة كبرى بالسفن الشراعية ⚓ في 20 أكتوبر 1"
-  },
-  {
-   "when": "2026-12-02 11:48",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 9,
-   "reactions": 1,
-   "comments": 1,
-   "shares": 2,
-   "text": "لو كنت مكانه، كنت هتسيب الحكم ولا تكمل؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UC"
-  },
-  {
-   "when": "2026-12-02 09:36",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 1,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو كنت مكان إمبراطور بيزنطة، كنت هتسلّم المدينة ولا تقاوم لآخر واحد؟ 🤔 اشترك من هنا: https"
-  },
-  {
-   "when": "2026-12-02 09:31",
-   "kind": "نص",
-   "views": null,
-   "engagement": 3,
-   "reactions": 3,
-   "comments": 0,
-   "shares": 0,
-   "text": "ندعوكم للأنضمام لجبرول غزوات التاريخ الاسلامي علي مر العصور انضم لتجد كل جديد"
-  },
-  {
-   "when": "2026-12-02 08:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 3,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 1,
-   "text": "قصر عاش فيه سلاطين الدولة العثمانية 4 قرون… واسمه الأصلي مكانش طوب قابي 🏛️ بعد فتح القسطنط"
-  },
-  {
-   "when": "2026-12-02 07:33",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "إيه اللي بيخلّي جيشك ينقلب عليك في نص المعركة؟ 🤔 اشترك من هنا: https://www.youtube.com/cha"
-  },
-  {
-   "when": "2026-12-02 05:32",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "لو كنت مكان ملك المجر، كنت هتحارب ولا تستنى؟ 🤔 اشترك من هنا: https://www.youtube.com/chann"
-  },
-  {
-   "when": "2026-12-02 04:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "في 1492 سقطت غرناطة… وسلطان عثماني بعت أسطوله يجيب الناس اللي هربوا ⛵ بايزيد الثاني، ابن م"
-  },
-  {
-   "when": "2026-12-02 03:18",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "إيه اللي يخلّي قرصان يوصل لقائد أسطول الخلافة؟ 🤔 اشترك من هنا: https://www.youtube.com/cha"
-  },
-  {
-   "when": "2026-12-02 02:06",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "لو لسه ما شفتش: سقطت في أقل من أسبوع… فتح القرم ١٤٧٥"
-  },
-  {
-   "when": "2026-12-02 01:01",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "لو إنت الشاه إسماعيل، كنت هتقف قصاد المدافع؟ 🤔 اشترك من هنا: https://www.youtube.com/chann"
-  },
-  {
-   "when": "2026-12-02 00:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "سلطان مسك الحكم عنده 23 سنة، وحاول يصلّح الجيش… فولّعوا النار في العاصمة 🔥 محمود الثاني بق"
-  },
-  {
-   "when": "2026-12-01 22:03",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "مين المسؤول عن هزيمة فيينا؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-mj"
-  },
-  {
-   "when": "2026-12-01 20:40",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 5,
-   "reactions": 2,
-   "comments": 0,
-   "shares": 1,
-   "text": ""
-  },
-  {
-   "when": "2026-12-01 20:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "بعد القسطنطينية بـ8 سنين… سقطت آخر إمبراطورية بيزنطية 🏰 في 15 أغسطس 1461 دخل العثمانيون مد"
-  },
-  {
-   "when": "2026-12-01 17:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 10,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 3,
-   "text": "سلطان هدّ القهاوي في إسطنبول... وقتل ناس بسبب الدخان!  مراد الرابع مسك الحكم سنة 1623 وعمر"
-  },
-  {
-   "when": "2026-12-01 16:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "حصار واحد قعد 21 سنة… أطول حصار في التاريخ ⚔️ حصار كاندية بدأ في مايو 1648، لما حاصرت القو"
-  },
-  {
-   "when": "2026-12-01 13:53",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 37,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 12,
-   "text": "إمبراطور بيزنطة جوّز بنته لسلطان عثماني... واستعان بجيشه في حرب أهلية!  أورخان غازي، تاني "
-  },
-  {
-   "when": "2026-12-01 13:21",
-   "kind": "نص",
-   "views": null,
-   "engagement": 1,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 0,
-   "text": "قالب جديد من غزوات: حط لقطتك القديمة والجديدة، وخلي الحكاية تتحول لزمن تاني 👑 جربه من هنا:"
-  },
-  {
-   "when": "2026-12-01 12:05",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "سلطان حاول يعمل جيش جديد على الطريقة الأوروبية… فالجيش القديم خلعه وقتله ⚔️ سليم الثالث، ا"
-  },
-  {
-   "when": "2026-12-01 11:55",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 9,
-   "reactions": 1,
-   "comments": 1,
-   "shares": 2,
-   "text": "فيديو جديد على القناة: قايي: نسب ولا شرعية سياسية؟ #Shorts"
-  },
-  {
-   "when": "2026-12-01 09:48",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 8,
-   "reactions": 1,
-   "comments": 2,
-   "shares": 1,
-   "text": "جيش اتأسس عشان يحمي السلطان... وبعد كده بقى هو اللي بيقتل السلاطين!  الإنكشارية، نخبة الجي"
-  },
-  {
-   "when": "2026-12-01 08:07",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "سلطان عمره 14 سنة لما مسك الحكم… وطلع أول سلطان في تاريخ الدولة العثمانية جيشه هو اللي يقت"
-  },
-  {
-   "when": "2026-12-01 05:42",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "سلطان اتقتل في لحظة انتصاره... واتدفن في مكانين!  مراد الأول، تالت سلطان عثماني، حكم من سن"
-  },
-  {
-   "when": "2026-12-01 04:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "الجيش العثماني بيعبر جسر على نهر تيسا… والأمير أوجين مستنيه على الضفة التانية ⚔️ في 11 سبت"
-  },
-  {
-   "when": "2026-12-01 01:26",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "تخيل تمسك الحكم بعد سليمان القانوني!  سليم الثاني، ابن سليمان القانوني والسلطانة خرم، حكم "
-  },
-  {
-   "when": "2026-12-01 00:36",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 11,
-   "reactions": 1,
-   "comments": 2,
-   "shares": 2,
-   "text": "فيديو جديد على القناة: أرطغرل الحقيقي: الحقيقة اللي مفيش فيديو عربي قالها!"
-  },
-  {
-   "when": "2026-12-01 00:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "معركة بحرية قدام سواحل تونس... الأسطول العثماني قدام أسطول أوروبي كامل! ⚓ معركة جربة وقعت "
-  },
-  {
-   "when": "2026-11-30 22:26",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو لسه ما شفتش: أرطغرل تحت الاختبار: 3 أسئلة تفرّق التاريخ عن المسلسل"
-  },
-  {
-   "when": "2026-11-30 21:57",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": ""
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A-Wnxz9Akf4G3HczE1Yi-Tm\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVJp2_xImspftnIImwTTncD\"}}"
  ]
 }
