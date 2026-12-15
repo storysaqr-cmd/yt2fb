@@ -521,6 +521,24 @@ def main():
                 lines.append("وفيه %d تعليق غيرهم محتاجين ردك." % (len(skipped_entries) - 20))
         else:
             lines.append("مفيش تعليقات محتاجة ردك دلوقتي.")
+
+        lines.append("")
+        lines.append("## التعليقات المستنية رد بالتفصيل")
+        lines.append("")
+        if candidates:
+            for ts, obj_id, cid, commenter, name, text in candidates[:10]:
+                fam, why = classify(text)
+                lines.append("- **%s**: \"%s\"" % (name, text[:150]))
+                if fam:
+                    _, rep = pick_reply(fam, cid, name)
+                    lines.append("  - رد مقترح: \"%s\"" % rep)
+                else:
+                    lines.append("  - محتاج ردك: %s" % why)
+                lines.append("")
+            if len(candidates) > 10:
+                lines.append("وفيه %d تعليق كمان." % (len(candidates) - 10))
+        else:
+            lines.append("مفيش.")
         lines.append("")
         if SOFT_ERRORS:
             lines.append("## أخطاء قراءة")
@@ -540,6 +558,10 @@ def main():
         if skipped_entries:
             print("اتخطّى %d تعليق محتاجين رد منك بنفسك (مسجلين في %s)." % (len(skipped_entries), SKIPPED_FILE))
         print("تعليقات مستنية رد: %d." % len(candidates))
+        for ts, obj_id, cid, commenter, name, text in candidates[:5]:
+            fam, why = classify(text)
+            rep = pick_reply(fam, cid, name)[1] if fam else "-"
+            print("  - %s: %s | مقترح: %s" % (name, text[:120].replace("\n", " "), rep))
         if reply_blocked:
             print("تحذير: مفيش ردود اتبعتت - الرمز ناقصه إذن pages_manage_engagement (كود 200). الفحص والملفات اتكتبت عادي.")
 
