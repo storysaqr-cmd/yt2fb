@@ -448,6 +448,7 @@ def main():
     else:
         done = 0
         deferred = 0
+        reply_blocked = False
         skipped_entries = []
         for ts, obj_id, cid, commenter, name, text in candidates:
             family, reason = classify(text)
@@ -464,7 +465,12 @@ def main():
             if key in replied_commenters:
                 continue
             tpl, reply = pick_reply(family, cid, name, state, commenter)
-            api_post("/" + cid + "/comments", {"message": reply})
+            try:
+                api_post("/" + cid + "/comments", {"message": reply})
+            except SystemExit:
+                # الرمز مش معاه إذن الرد: بنوقف الرد بس، والفحص بيكمل عشان الملفات تتكتب
+                reply_blocked = True
+                break
             replied_ids.add(cid)
             replied_commenters.add(key)
             recent = list(state.get("recent_replies") or [])
@@ -497,6 +503,11 @@ def main():
         lines.append("الفحص شاف %d تعليق على %d بوست/فيديو/ريل على الصفحة." % (seen_comments, len(sources)))
         lines.append("رديت لوحدي النهاردة على %d، وإجمالي الردود من الأول %d، وفيه %d تعليق هيرد عليهم في التشغيلات الجاية."
                      % (day_count, len(replied_ids), deferred))
+        lines.append("تعليقات مستنية رد: %d (منهم %d محتاجين ردك بنفسك)."
+                     % (len(candidates), len(skipped_entries)))
+        if reply_blocked:
+            lines.append("")
+            lines.append("⚠️ الرد التلقائي متوقف: رمز الصفحة مش معاه إذن pages_manage_engagement، فمفيش أي رد اتبعت في الفحص ده.")
         lines.append("")
         lines.append("البرنامج بيرد لوحده على التعليقات البسيطة (مدح، شكر، دعاء، تحية)،")
         lines.append("وبيتخطى الأسئلة والشكاوى والروابط والتعليقات الطويلة عشان ترد عليها بنفسك:")
@@ -528,6 +539,9 @@ def main():
             print("فيه %d تعليق مستني دوره في التشغيل الجاي (سقف الردود)." % deferred)
         if skipped_entries:
             print("اتخطّى %d تعليق محتاجين رد منك بنفسك (مسجلين في %s)." % (len(skipped_entries), SKIPPED_FILE))
+        print("تعليقات مستنية رد: %d." % len(candidates))
+        if reply_blocked:
+            print("تحذير: مفيش ردود اتبعتت - الرمز ناقصه إذن pages_manage_engagement (كود 200). الفحص والملفات اتكتبت عادي.")
 
     state["replied_ids"] = list(replied_ids)[-MAX_STORED:]
     state["replied_commenters"] = list(replied_commenters)[-MAX_STORED:]
