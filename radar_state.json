@@ -132,15 +132,16 @@
   "إبراهيم مازة يتصدر نجوم الجزائر ويتوج بـ\"الفنك الذهبي\".. ودافور أفضل لاعبة في 2026",
   "مقتل 9 مدنيين وإصابة 10 بقصف وقنص حوثي في تعز خلال يومين",
   "وزير الخزانة الأمريكي: السعودية والإمارات والعراق أعادت إنتاج النفط إلى مستويات ما قبل الحرب",
-  "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني"
+  "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني",
+  "بعد الزلزال.. آلاف الصينيين يواجهون الثلوج ودرجات حرارة دون الصفر"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 24
+  "2026-12-15": 25
  },
- "last_post": "2026-12-15T07:52:47.976057+00:00",
+ "last_post": "2026-12-15T08:17:48.329646+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -272,13 +273,10 @@
   "US signs trade deals with Vietnam and India at G20",
   "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
   "Judge throws out classified leak case against former FBI boss James Comey",
-  "Ghana's controversial anti-LGBT bill heads to president for approval"
+  "Ghana's controversial anti-LGBT bill heads to president for approval",
+  "'Some of them I do not like', Trump on G20 leaders"
  ],
  "recent_posts": [
-  {
-   "title": "🔴 الصين: أكثر من 60 قتيلا وتضرر آلاف المنازل جراء زلزال في شمال غرب البلاد",
-   "ts": "2026-12-14T08:12:20+00:00"
-  },
   {
    "title": "حكومة آيزنكوت تواصل الحرب في غزة وتتمسك بالاستيطان في الضفة",
    "ts": "2026-12-14T10:12:28.579029+00:00"
@@ -490,6 +488,10 @@
   {
    "title": "بسبب هجمات الثلاجات.. عقوبات أوروبية على وحدة سيبرانية تابعة للحرس الثوري الإيراني",
    "ts": "2026-12-15T07:52:47.976057+00:00"
+  },
+  {
+   "title": "بعد الزلزال.. آلاف الصينيين يواجهون الثلوج ودرجات حرارة دون الصفر",
+   "ts": "2026-12-15T08:17:48.329646+00:00"
   }
  ]
 }
