@@ -117,15 +117,17 @@
   "قمة العشرين في ميامي: خلافات حول أوكرانيا ومضيق هرمز على جدول المباحثات",
   "كأس العالم 2026 و كأس الأمم الإفريقية 2025.. عودة على تتويج لاروخا و السنغال",
   "روبيو يرحب بإطلاق السجناء: ملتزمون بدعم انتقال فنزويلا نحو الديمقراطية",
-  "نتنياهو إلى السجن ومعه نهجه القديم - إلى أين ستقود الحكومة الجديدة إسرائيل؟"
+  "نتنياهو إلى السجن ومعه نهجه القديم - إلى أين ستقود الحكومة الجديدة إسرائيل؟",
+  "قمة العشرين: القادة الأوروبيون يتوحدون في مواجهة موقف بوتين من حرب أوكرانيا",
+  "انفجارات في مصانع الأسلحة تهز صربيا"
  ],
  "posted_today": {
   "2026-12-10": 16,
   "2026-12-11": 26,
   "2026-12-14": 30,
-  "2026-12-15": 14
+  "2026-12-15": 15
  },
- "last_post": "2026-12-15T03:42:44.565403+00:00",
+ "last_post": "2026-12-15T04:07:45.178894+00:00",
  "pending": [
   "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
   "FBI Director Kash Patel made unannounced Russia visit, US confirms",
@@ -251,7 +253,8 @@
   "How India became the world's 'protest capital'",
   "Will the Nvidia scandal help rival chip makers?",
   "Guterres laments deepening conflict and division in farewell to United Nations",
-  "First major redesign of Euro banknotes revealed"
+  "First major redesign of Euro banknotes revealed",
+  "First major redesign of euro banknotes revealed"
  ],
  "recent_posts": [
   {
@@ -433,6 +436,10 @@
   {
    "title": "نتنياهو إلى السجن ومعه نهجه القديم - إلى أين ستقود الحكومة الجديدة إسرائيل؟",
    "ts": "2026-12-15T03:42:44.565403+00:00"
+  },
+  {
+   "title": "انفجارات في مصانع الأسلحة تهز صربيا",
+   "ts": "2026-12-15T04:07:45.178894+00:00"
   }
  ]
 }
