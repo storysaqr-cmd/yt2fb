@@ -148,6 +148,10 @@ jobs:
                   print("permalink error:", e)
               time.sleep(10)
 
+          if link and link.startswith("/"):
+              link = "https://www.facebook.com" + link
+          elif link and not link.startswith("http"):
+              link = "https://www.facebook.com/" + link.lstrip("/")
           comment("تم نشر الريل على الصفحة ✅\nرقم الفيديو: %s%s" % (vid, ("\nاللينك: " + link) if link else ""))
           close_issue()
           print("PUBLISHED:", vid, link)
