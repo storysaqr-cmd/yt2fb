@@ -28,6 +28,10 @@ on:
         description: "لو فيه قيمة: يحذف البوست/الفيديو بالـid ده ويقف (مش بيرفع حاجة)"
         required: false
         default: ""
+      page:
+        description: "الصفحة: ghazwat (افتراضي) أو radar"
+        required: false
+        default: "ghazwat"
 
 permissions:
   contents: read
@@ -40,6 +44,8 @@ jobs:
       - name: upload video to the page
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_TOKEN_RADAR: ${{ secrets.FB_PAGE_TOKEN_RADAR }}
+          PAGE_SEL: ${{ inputs.page }}
           VIDEO_URL: ${{ inputs.video_url }}
           CAPTION: ${{ inputs.caption }}
           FILENAME: ${{ inputs.filename }}
@@ -50,16 +56,22 @@ jobs:
           import json, os, sys, time, urllib.parse, urllib.request, urllib.error, uuid
 
           GRAPH = "https://graph.facebook.com/v21.0"
-          TOKEN = (os.environ.get("FB_PAGE_TOKEN") or "").strip()
-          PAGE = json.load(open("config.json", encoding="utf-8"))["page_id"]
+          SEL = (os.environ.get("PAGE_SEL") or "ghazwat").strip().lower()
+          if SEL == "radar":
+              TOKEN = (os.environ.get("FB_PAGE_TOKEN_RADAR") or "").strip()
+              PAGE = "1498307010035440"
+          else:
+              TOKEN = (os.environ.get("FB_PAGE_TOKEN") or "").strip()
+              PAGE = json.load(open("config.json", encoding="utf-8"))["page_id"]
           URL = (os.environ.get("VIDEO_URL") or "").strip()
           CAPTION = os.environ.get("CAPTION") or ""
           FILENAME = (os.environ.get("FILENAME") or "clip.mp4").strip() or "clip.mp4"
           DRY = (os.environ.get("DRY_RUN") or "0").strip() == "1"
           DELETE_ID = (os.environ.get("DELETE_ID") or "").strip()
 
+          print("PAGE:", SEL, PAGE)
           if not TOKEN:
-              print("خطأ: مفيش FB_PAGE_TOKEN")
+              print("خطأ: مفيش توكن للصفحة " + SEL)
               sys.exit(1)
 
           def graph_delete(path):
