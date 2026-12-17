@@ -26,9 +26,24 @@ jobs:
 
       - name: install image-card dependency
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-core
-          python3 -m pip install --disable-pip-version-check Pillow
+          set -euo pipefail
+          python3 -m pip install --disable-pip-version-check --no-input "Pillow==12.3.0" \
+            || python3 -m pip install --disable-pip-version-check --no-input --break-system-packages "Pillow==12.3.0"
+          sudo mkdir -p /usr/share/fonts/truetype/noto
+          for f in NotoSansArabic-Bold.ttf NotoSansArabic-Regular.ttf; do
+            curl -fsSL --retry 3 --retry-delay 5 --max-time 120 \
+              "https://github.com/notofonts/notofonts.github.io/raw/main/fonts/NotoSansArabic/hinted/ttf/$f" \
+              -o "/tmp/$f"
+            sudo install -m 0644 "/tmp/$f" "/usr/share/fonts/truetype/noto/$f"
+          done
+          python3 - <<'PY'
+          from PIL import ImageFont, features
+          for name in ("NotoSansArabic-Bold.ttf", "NotoSansArabic-Regular.ttf"):
+              path = "/usr/share/fonts/truetype/noto/" + name
+              f = ImageFont.truetype(path, 40)
+              print("font ok:", name, f.getbbox("رادار العالم"))
+          print("raqm:", features.check("raqm"))
+          PY
 
       - name: pace
         if: ${{ inputs.dry_run != '1' }}
