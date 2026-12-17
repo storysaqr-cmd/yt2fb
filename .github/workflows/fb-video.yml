@@ -111,28 +111,65 @@ jobs:
               print("FAILED download:", str(e)[:300])
               sys.exit(1)
 
-          # درايف بيرجّع صفحة تأكيد HTML للملفات الكبيرة — بنكمّل الفورم وننزّل تاني
-          if b"ftyp" not in blob[:16] and b"<form" in blob[:300000]:
-              import re as _re
-              html = blob.decode("utf-8", "ignore")
+          # درايف بيرجّع صفحة تأكيد HTML للملفات الكبيرة — بنجرّب مسارات التنزيل المباشرة الأول
+          import re as _re
+
+          def drive_file_id(u):
+              m = _re.search(r'[?&]id=([A-Za-z0-9_-]{10,})', u or "")
+              return m.group(1) if m else ""
+
+          def follow_confirm(html):
               m = _re.search(r'<form[^>]+action="([^"]+)"', html)
               if m:
                   action = m.group(1).replace("&amp;", "&")
-                  params = dict(_re.findall(r'<input[^>]+name="([^"]+)"[^>]+value="([^"]*)"', html))
+                  params = dict(_re.findall(r'<input[^>]+name="([^"]+)"[^>]*value="([^"]*)"', html))
                   params = dict((k, v.replace("&amp;", "&")) for k, v in params.items())
-                  url2 = action + ("&" if "?" in action else "?") + urllib.parse.urlencode(params)
-                  print("drive confirm follow:", action[:80])
-                  try:
-                      blob = grab(url2)
-                  except Exception as e:
-                      print("FAILED confirm download:", str(e)[:300])
-              else:
-                  m2 = _re.search(r'href="(https://[^"]*confirm=[^"]+)"', html)
-                  if m2:
+                  u2 = action + ("&" if "?" in action else "?") + urllib.parse.urlencode(params)
+                  print("confirm form ->", u2[:120])
+                  return u2
+              m2 = _re.search(r'href="(https://[^"]*confirm=[^"]+)"', html)
+              if m2:
+                  return m2.group(1).replace("&amp;", "&")
+              m3 = _re.search(r'name="confirm"\s+value="([^"]+)"', html)
+              if m3:
+                  return "https://drive.google.com/uc?export=download&id=%s&confirm=%s" % (drive_file_id(URL), m3.group(1))
+              return ""
+
+          fid = drive_file_id(URL)
+          tries = []
+          if fid:
+              tries.append("https://drive.usercontent.google.com/download?id=%s&export=download&confirm=t" % fid)
+          tries.append(URL)
+          if fid:
+              tries.append("https://drive.google.com/uc?export=download&id=%s&confirm=t" % fid)
+
+          blob = None
+          for tu in tries:
+              if blob is not None:
+                  break
+              try:
+                  b = grab(tu)
+              except Exception as e:
+                  print("try failed:", tu[:70], str(e)[:150])
+                  continue
+              print("try", tu[:90], "->", len(b), b[:12])
+              if b"ftyp" in b[:16]:
+                  blob = b
+                  break
+              low = b[:400000].decode("utf-8", "ignore").lower()
+              if "<html" in low or "<!doctype" in low:
+                  u2 = follow_confirm(b[:400000].decode("utf-8", "ignore"))
+                  if u2:
                       try:
-                          blob = grab(m2.group(1).replace("&amp;", "&"))
+                          b2 = grab(u2)
+                          print("confirm retry ->", len(b2), b2[:12])
+                          if b"ftyp" in b2[:16]:
+                              blob = b2
                       except Exception as e:
-                          print("FAILED confirm link:", str(e)[:300])
+                          print("FAILED confirm download:", str(e)[:200])
+          if blob is None:
+              print("FAILED: مفيش mp4 بعد كل محاولات التنزيل")
+              sys.exit(1)
 
           open(PATH, "wb").write(blob)
           size = os.path.getsize(PATH)
