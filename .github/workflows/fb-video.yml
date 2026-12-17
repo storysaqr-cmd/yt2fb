@@ -98,14 +98,43 @@ jobs:
               sys.exit(1)
 
           PATH = "/tmp/upload.mp4"
-          req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0"})
+          UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+
+          def grab(u):
+              req = urllib.request.Request(u, headers=UA)
+              with urllib.request.urlopen(req, timeout=600) as r:
+                  return r.read()
+
           try:
-              with urllib.request.urlopen(req, timeout=600) as r, open(PATH, "wb") as f:
-                  f.write(r.read())
+              blob = grab(URL)
           except Exception as e:
               print("FAILED download:", str(e)[:300])
               sys.exit(1)
 
+          # درايف بيرجّع صفحة تأكيد HTML للملفات الكبيرة — بنكمّل الفورم وننزّل تاني
+          if b"ftyp" not in blob[:16] and b"<form" in blob[:300000]:
+              import re as _re
+              html = blob.decode("utf-8", "ignore")
+              m = _re.search(r'<form[^>]+action="([^"]+)"', html)
+              if m:
+                  action = m.group(1).replace("&amp;", "&")
+                  params = dict(_re.findall(r'<input[^>]+name="([^"]+)"[^>]+value="([^"]*)"', html))
+                  params = dict((k, v.replace("&amp;", "&")) for k, v in params.items())
+                  url2 = action + ("&" if "?" in action else "?") + urllib.parse.urlencode(params)
+                  print("drive confirm follow:", action[:80])
+                  try:
+                      blob = grab(url2)
+                  except Exception as e:
+                      print("FAILED confirm download:", str(e)[:300])
+              else:
+                  m2 = _re.search(r'href="(https://[^"]*confirm=[^"]+)"', html)
+                  if m2:
+                      try:
+                          blob = grab(m2.group(1).replace("&amp;", "&"))
+                      except Exception as e:
+                          print("FAILED confirm link:", str(e)[:300])
+
+          open(PATH, "wb").write(blob)
           size = os.path.getsize(PATH)
           head = open(PATH, "rb").read(16)
           print("downloaded", size, "bytes; head=", head[:12])
