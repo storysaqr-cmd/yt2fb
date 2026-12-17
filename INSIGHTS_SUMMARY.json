@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-16 06:35 UTC",
- "followers_count": 327,
- "fan_count": 327,
+ "generated": "2026-12-17 06:37 UTC",
+ "followers_count": 328,
+ "fan_count": 328,
  "window_days": 14,
  "posts_analysed": 500,
  "daily": [],
  "by_kind": [
   {
    "kind": "شير/لينك",
-   "posts": 25,
-   "avg_engagement": 0.48,
+   "posts": 26,
+   "avg_engagement": 0.46,
    "avg_views": null,
-   "avg_shares": 0.16
+   "avg_shares": 0.15
   },
   {
    "kind": "فيديو/ريل",
-   "posts": 367,
-   "avg_engagement": 0.12,
+   "posts": 370,
+   "avg_engagement": 0.11,
    "avg_views": null,
-   "avg_shares": 0.03
+   "avg_shares": 0.02
   },
   {
    "kind": "صورة/ألبوم",
-   "posts": 103,
+   "posts": 99,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -38,33 +38,33 @@
  "best_hours": [
   {
    "hour": 22,
-   "avg_engagement": 0.43,
-   "posts": 23
+   "avg_engagement": 0.45,
+   "posts": 22
   },
   {
    "hour": 23,
-   "avg_engagement": 0.41,
-   "posts": 17
+   "avg_engagement": 0.44,
+   "posts": 16
   },
   {
    "hour": 20,
-   "avg_engagement": 0.36,
-   "posts": 25
+   "avg_engagement": 0.39,
+   "posts": 23
   },
   {
    "hour": 19,
-   "avg_engagement": 0.23,
-   "posts": 26
-  },
-  {
-   "hour": 11,
-   "avg_engagement": 0.22,
-   "posts": 37
+   "avg_engagement": 0.25,
+   "posts": 24
   },
   {
    "hour": 16,
-   "avg_engagement": 0.22,
-   "posts": 27
+   "avg_engagement": 0.25,
+   "posts": 24
+  },
+  {
+   "hour": 11,
+   "avg_engagement": 0.21,
+   "posts": 38
   }
  ],
  "best_days": [
@@ -84,24 +84,24 @@
    "posts": 80
   },
   {
-   "weekday": "الجمعة",
-   "avg_engagement": 0.08,
-   "posts": 65
-  },
-  {
    "weekday": "التلات",
    "avg_engagement": 0.06,
    "posts": 104
   },
   {
+   "weekday": "الجمعة",
+   "avg_engagement": 0.03,
+   "posts": 36
+  },
+  {
    "weekday": "الأربع",
-   "avg_engagement": 0.02,
-   "posts": 55
+   "avg_engagement": 0.01,
+   "posts": 76
   },
   {
    "weekday": "الخميس",
    "avg_engagement": 0.0,
-   "posts": 37
+   "posts": 45
   }
  ],
  "top_posts": [
@@ -142,6 +142,296 @@
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-17 08:19",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "خالد بن الوليد قابل ٧٠ ألف فارسي بـ١٥ ألف، والمعركة اتسمت نهر الدم  إيه اللي بيبني جيش: ال"
+  },
+  {
+   "when": "2026-12-17 07:14",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "جلال الدين خوارزم شاه خسر جيشه في ياسي جمن قدام السلاجقة  إيه اللي بيسهل الطريق على غازي: "
+  },
+  {
+   "when": "2026-12-17 06:09",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "مراد الثاني وقف حملة هونياد في ممر زلاتيتسا في ١٢ ديسمبر، في عز الشتا  إيه اللي بيوقف حملة"
+  },
+  {
+   "when": "2026-12-17 05:10",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إبراهيم باشا قابل ٨٠ ألف عثماني بـ٥٠ ألف مصري في نزب، والعثمانيين خسروا ٥٠ ألف قتيل و١٢ أل"
+  },
+  {
+   "when": "2026-12-17 04:05",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إبراهيم باشا قصف عكا لحد ما وقعت في إيد الجيش المصري  إيه اللي بيسقط مدينة، مدافع أحسن ولا"
+  },
+  {
+   "when": "2026-12-17 03:00",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "طرغت ريس حاصر قاعدة الفرسان في شمال إفريقيا وخد طرابلس وخلاها قاعدة عثمانية  إيه اللي بيغي"
+  },
+  {
+   "when": "2026-12-17 01:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الأمير يوجين حاصر بلغراد وهو مصاب وخدها من العثمانيين  إيه اللي بيسقط قلعة، المدافع ولا إن"
+  },
+  {
+   "when": "2026-12-17 00:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الأفشين قبض على بابك الخرمي بعد ثورة قعدت حوالي عشرين سنة  إيه اللي بيطفي ثورة، القوة ولا "
+  },
+  {
+   "when": "2026-12-16 23:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "المماليك جمعوا جيش جديد في أيام بعد مرج دابق، وسليم الأول كسره تاني في خان يونس  إيه اللي "
+  },
+  {
+   "when": "2026-12-16 22:50",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "المعتصم خرج بنفسه على رأس ٨٠ ألف مقاتل لعمورية، وأقوى حصن بيزنطي في الأناضول وقع  إيه اللي"
+  },
+  {
+   "when": "2026-12-16 21:45",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "النبي حاصر حصون خيبر لحد ما وقعت واحدة ورا التانية واتفق مع أهلها على حقن الدم  إيه اللي ب"
+  },
+  {
+   "when": "2026-12-16 21:30",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أقوى ست في الدولة العثمانية، ماتت مخنوقة جوه القصر، ومحدش متأكد مين اللي قتلها.  كوسم سلطا"
+  },
+  {
+   "when": "2026-12-16 20:52",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "عبد الرحمن بن معاوية، اللي اتلقب بصقر قريش، كان لسه شاب لما العباسيين قتلوا بني أمية في ال"
+  },
+  {
+   "when": "2026-12-16 20:40",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "محمد الفاتح حاصر بلغراد بنفسه بعد فتح القسطنطينية ورجع مصاب من غير ما ياخدها  إيه اللي بين"
+  },
+  {
+   "when": "2026-12-16 19:36",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "عبد الرحمن بن ربيعة خسر جيشه في بلنجر في القوقاز  إيه اللي بيوقف جيش داخل بعيد: الخصم اللي"
+  },
+  {
+   "when": "2026-12-16 18:30",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "مسيح باشا حاصر رودس شهرين و٣ أسابيع ورجع من غيرها  إيه اللي بيكسر حملة، أسوار الجزيرة ولا "
+  },
+  {
+   "when": "2026-12-16 18:29",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في ١٩٥٢ كان في مصر ملك وبرلمان وأحزاب ودستور، وفي ١٩٥٣ بقت جمهورية. بس السؤال الحقيقي مش ا"
+  },
+  {
+   "when": "2026-12-16 17:26",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أسطول عثماني كبير حاصر قاعدة البرتغاليين في الهند ورجع من غير ما ياخدها  إيه اللي بيكسر أس"
+  },
+  {
+   "when": "2026-12-16 16:23",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "العباسيين دخلوا طبرستان وثبّتوا الفتح بحاميات واتفاقات، مش بجيش واحد  إيه اللي بيثبت فتح ص"
+  },
+  {
+   "when": "2026-12-16 15:31",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سلطان مالوش نسب، ومسك مصر والشام في أخطر ١٧ سنة في تاريخهم.  الجزء التاني من حكاية الظاهر "
+  },
+  {
+   "when": "2026-12-16 15:22",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "فتح مكة سنة ٨ هجري: النبي دخل مكة بجيش كبير والمدينة سلمت  إيه اللي بيثبت النصر: القوة الل"
+  },
+  {
+   "when": "2026-12-16 14:19",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة سينوپ سنة ١٢٧٠ هجري في البحر الأسود: أسطول روسي هجم على سفن عثمانية واقفة في الميناء"
+  },
+  {
+   "when": "2026-12-16 13:16",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "ثورة الزنج سنة ٢٥٥ هجري في جنوب العراق: واحدة من أطول الثورات في تاريخ المنطقة  إيه اللي ب"
+  },
+  {
+   "when": "2026-12-16 12:31",
+   "kind": "شير/لينك",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "٣ حكايات من التاريخ في دقايق ⏱️  ١) قطز: اللي وقف للمغول سنة ١٢٦٠، وبعد ما بغداد اتدمرت، و"
+  },
+  {
+   "when": "2026-12-16 12:22",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "شجر الدر كانت جارية اشتراها السلطان الصالح أيوب، أعتقها وجوّزها، وبقت من أقرب الناس ليه. و"
+  },
+  {
+   "when": "2026-12-16 12:12",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حصار قارص سنة ١٢٧٢ هجري في حرب القرم: الروس حاصروا مدينة قارص العثمانية لحد ما سلمت  إيه ا"
+  },
+  {
+   "when": "2026-12-16 11:12",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معركة جلولاء سنة ١٦ هجري: آخر تجمع كبير لجيوش الفرس بعد القادسية انكسر  إيه اللي بينهي إمب"
+  },
+  {
+   "when": "2026-12-16 10:07",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "غزوة مؤتة سنة ٨ هجري: جيش مسلم صغير قابل قوات بيزنطية أكبر في الشام  إيه الشجاعة: إنك تكمّ"
+  },
+  {
+   "when": "2026-12-16 09:05",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حملة صليبية خامسة سنة ٦١٦ هجري نزلت على دمياط وخططت تاخد الدلتا وتتقدم ناحية القاهرة  إيه "
+  },
   {
    "when": "2026-12-16 08:01",
    "kind": "فيديو/ريل",
@@ -4851,299 +5141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "رحّالة ماشي 40 سنة، وكتب أكبر كتاب رحلات في التاريخ العثماني ✍️🐎 ده أوليا جلبي (چلبي)، اتو"
-  },
-  {
-   "when": "2026-12-04 23:39",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه كان هيحصل في إيطاليا لو الفاتح عاش؟ 🤔 اشترك من هنا: https://www.youtube.com/chan"
-  },
-  {
-   "when": "2026-12-04 23:05",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كانت كافا مهمة كده للعثمانيين؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/U"
-  },
-  {
-   "when": "2026-12-04 22:29",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كانت بغداد تستاهل إن السلطان يقود الحصار؟ 🤔 اشترك من هنا: https://www.youtube.co"
-  },
-  {
-   "when": "2026-12-04 22:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "جارية اتخطفت وبقت أول «خاصكي سلطان» في تاريخ الدولة العثمانية 👑 السلطانة خُرَّم، وبتتعرف ك"
-  },
-  {
-   "when": "2026-12-04 21:54",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كان السلطان مصمم يقود الحملة بنفسه؟ 🤔 اشترك من هنا: https://www.youtube.com/chan"
-  },
-  {
-   "when": "2026-12-04 21:24",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه كان هيحصل لو السلطان مشي؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdf"
-  },
-  {
-   "when": "2026-12-04 21:10",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: فريق النور في مصر! 🐪 مغامرة النيل اللي محدش حكاها قبل كده | حكاية ا"
-  },
-  {
-   "when": "2026-12-04 20:48",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي حسم المعركة، الخطة ولا النار؟ 🤔 اشترك من هنا: https://www.youtube.com/chann"
-  },
-  {
-   "when": "2026-12-04 20:18",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر الحصار الطويل كان يستاهل؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhF"
-  },
-  {
-   "when": "2026-12-04 20:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "476 مبنى في حياة واحدة… ولسه 196 منهم واقفين لحد النهاردة 🕌 ده المعمار سنان، أشهر معماري ع"
-  },
-  {
-   "when": "2026-12-04 20:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "476 مبنى في حياة واحدة… ولسه 196 منهم واقفين لحد النهاردة 🕌 ده المعمار سنان، أشهر معماري ع"
-  },
-  {
-   "when": "2026-12-04 19:48",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "هي كانت أصعب نقطة في الحملة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-m"
-  },
-  {
-   "when": "2026-12-04 19:13",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه السبب الحقيقي لفشل الحملة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDd"
-  },
-  {
-   "when": "2026-12-04 19:08",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: 3000 ضحكوا على 200,000!"
-  },
-  {
-   "when": "2026-12-04 18:35",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: سليمان شاه مات غرق ولا في معركة؟ | الحقيقة اللي المسلسل ما قالهاش"
-  },
-  {
-   "when": "2026-12-04 18:33",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي حسم المعركة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-mj"
-  },
-  {
-   "when": "2026-12-04 18:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "السلطان مات في وسط المعركة… والوزير كتم الخبر عن الجيش كله 🤫 سنة 1566، السلطان سليمان القا"
-  },
-  {
-   "when": "2026-12-04 18:00",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه خسر المماليك رغم قوتهم؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYF"
-  },
-  {
-   "when": "2026-12-04 17:20",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر السلاح الناري هو اللي حسم الموقف؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UC"
-  },
-  {
-   "when": "2026-12-04 17:13",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: معركة اليرموك كاملة | 36 ألف ضد 240 ألف .. الخطة اللي دمرت جيش الرو"
-  },
-  {
-   "when": "2026-12-04 16:41",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه أهم سبب للهزيمة في رأيك؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-m"
-  },
-  {
-   "when": "2026-12-04 16:35",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نزل دلوقتي: سليمان شاه غرق ولا لأ؟ . قولي رأيك في التعليقات"
-  },
-  {
-   "when": "2026-12-04 16:03",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "ليه كان المحيط الهندي مهم للعثمانيين؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzD"
-  },
-  {
-   "when": "2026-12-04 16:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "سلطان مات… وفضلت الدولة 41 يوم مخبية الخبر عن الجيش! 😳 ده السلطان محمد الأول (محمد جلبي)، "
-  },
-  {
-   "when": "2026-12-04 15:27",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 4,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 1,
-   "text": "تفتكر الاستسلام كان الاختيار الصح؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfY"
-  },
-  {
-   "when": "2026-12-04 15:25",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو لسه ما شفتش: عمرو بن العاص | داهية العرب اللي فتح مصر وبنى أول مسجد فيها .. القصة الكام"
-  },
-  {
-   "when": "2026-12-04 14:51",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "ليه فشل الفاتح ونجح القانوني؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-"
-  },
-  {
-   "when": "2026-12-04 14:17",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه سر النصر؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-mjRtsJvkHY"
-  },
-  {
-   "when": "2026-12-04 14:05",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "جارية اتباعت واتشالت لإسطنبول… وبقت من أقوى نساء التاريخ العثماني 👑 السلطانة كوسم، واسمها "
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9XjQGtfoUOYMQ3loDsHYeW\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3wYX1GxOb3LP2ID_PZw4Sf\"}}"
  ]
 }
