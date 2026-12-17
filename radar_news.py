@@ -278,13 +278,17 @@ def make_card(title, section):
         y+=hh+22
     draw.line((60,920,width-60,920),fill=(238,177,54,230),width=4)
     footer=ImageFont.truetype(font_reg,26)
-    draw.text((width-65,960),"المصادر في التعليق",font=footer,fill=(204,214,220,255),anchor="ra",direction="rtl",language="ar")
+    draw.text((width-65,960),"رادار العالم",font=footer,fill=(204,214,220,255),anchor="ra",direction="rtl",language="ar")
     out=BytesIO(); im.save(out,format="JPEG",quality=90,optimize=True)
     return out.getvalue()
 
 
 def post_to_page(message, link="", title=""):
-    """Publish an original branded image with its caption and cite source in first comment."""
+    """Publish an original branded image with its caption.
+
+    المصدر مكتوب في نص البوست نفسه؛ التعليق بلينك المصدر محاولة إضافية ولو فشلت (توكن من غير
+    pages_manage_engagement) البوست بينزل عادي — عشان كده الفوتر مش بيوعد بحاجة.
+    """
     if DRY:
         print("DRY RUN — كان هينشر بصورة: \n" + message)
         return "dry-run"
@@ -329,7 +333,7 @@ def post_to_page(message, link="", title=""):
             req2=urllib.request.Request(f"{GRAPH}/{post_id}/comments",data=data,method="POST")
             urllib.request.urlopen(req2,timeout=30).read()
         except Exception as e:
-            print("source comment failed:",str(e)[:200])
+            print("source comment skipped (best effort, needs pages_manage_engagement):",str(e)[:200])
     return post_id
 
 
@@ -423,3 +427,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
