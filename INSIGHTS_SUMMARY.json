@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 06:37 UTC",
- "followers_count": 328,
- "fan_count": 328,
+ "generated": "2026-12-18 06:33 UTC",
+ "followers_count": 326,
+ "fan_count": 326,
  "window_days": 14,
  "posts_analysed": 500,
  "daily": [],
@@ -15,14 +15,14 @@
   },
   {
    "kind": "فيديو/ريل",
-   "posts": 370,
+   "posts": 371,
    "avg_engagement": 0.11,
    "avg_views": null,
    "avg_shares": 0.02
   },
   {
    "kind": "صورة/ألبوم",
-   "posts": 99,
+   "posts": 98,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -48,8 +48,8 @@
   },
   {
    "hour": 20,
-   "avg_engagement": 0.39,
-   "posts": 23
+   "avg_engagement": 0.38,
+   "posts": 24
   },
   {
    "hour": 19,
@@ -64,7 +64,7 @@
   {
    "hour": 11,
    "avg_engagement": 0.21,
-   "posts": 38
+   "posts": 39
   }
  ],
  "best_days": [
@@ -74,14 +74,14 @@
    "posts": 80
   },
   {
+   "weekday": "السبت",
+   "avg_engagement": 0.16,
+   "posts": 67
+  },
+  {
    "weekday": "الاتنين",
    "avg_engagement": 0.15,
    "posts": 79
-  },
-  {
-   "weekday": "السبت",
-   "avg_engagement": 0.14,
-   "posts": 80
   },
   {
    "weekday": "التلات",
@@ -91,7 +91,7 @@
   {
    "weekday": "الجمعة",
    "avg_engagement": 0.03,
-   "posts": 36
+   "posts": 40
   },
   {
    "weekday": "الأربع",
@@ -101,7 +101,7 @@
   {
    "weekday": "الخميس",
    "avg_engagement": 0.0,
-   "posts": 45
+   "posts": 54
   }
  ],
  "top_posts": [
@@ -142,6 +142,136 @@
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-18 06:40",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "خالد بن الوليد قفل آخر معركة ليه في العراق في الفراض، ولقى فيها الفرس والروم في جبهة واحدة"
+  },
+  {
+   "when": "2026-12-18 03:35",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "خالد بن الوليد قابل ٣٠ لـ٥٠ ألف فارسي بـ١٥ ألف في الولجة، والفرس خسروا أكتر من ٢٠ ألف  إيه"
+  },
+  {
+   "when": "2026-12-18 01:11",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الصور من قمة العشرين حلوة: قادة، مصافحة، أعلام، ومكان فخم. بس اللي حصل ورا اللقطة مختلف شو"
+  },
+  {
+   "when": "2026-12-18 00:33",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "خالد بن الوليد نحر إبله وردم بيها خندق الأنبار وعدّى عليه، ورماته أصابوا ألف عين في رشقة و"
+  },
+  {
+   "when": "2026-12-17 21:29",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "خالد بن الوليد قتل قائدي دومة الجندل الاتنين وخد القلعة  إيه اللي بيسقط حصن: قوة اللي بره "
+  },
+  {
+   "when": "2026-12-17 20:52",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "بيري ريس اتولد في كليبولة حوالي سنة ١٤٧٠، وطلع بحّار في الأسطول العثماني، وبقى أميرال سنة "
+  },
+  {
+   "when": "2026-12-17 18:27",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "المثنى بن حارثة قابل ١٠٠ ألف فارسي بـ١٠ آلاف مسلم في النمارق  إيه اللي بيجهّز نصر كبير: ال"
+  },
+  {
+   "when": "2026-12-17 15:31",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "مين أحسن: مصر الملكية ولا مصر الجمهورية؟ الإجابة الصح إن السؤال نفسه محتاج تفكيك.  الحلقة "
+  },
+  {
+   "when": "2026-12-17 15:25",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أهل الحيرة رفضوا التسليم، ولما المسلمين اقتحموا قصورهم طلبوا الصلح على الجزية  إيه اللي بي"
+  },
+  {
+   "when": "2026-12-17 12:28",
+   "kind": "شير/لينك",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "٣ معارك غيّرت شكل المنطقة في ٣ شورتس ⏱️  ١) بيبرس: السلطان اللي وقّف المغول والصليبيين واح"
+  },
+  {
+   "when": "2026-12-17 12:25",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الأشرف موسى صاحب حمص كسر المغول في حمص بعد عين جالوت  إيه اللي بيوقف موجة: دولة كبيرة ولا "
+  },
+  {
+   "when": "2026-12-17 11:53",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "خير الدين بربروس ما بدأش عسكري. هو وأخوه عروج اتربّوا في جزيرة ميديلّي (ليسبوس) في بحر إيج"
+  },
+  {
+   "when": "2026-12-17 09:22",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "خالد بن الوليد كسر طليحة بن خويلد في بزاخة بعد وفاة النبي  إيه اللي بينهي حركة: كسر جيشها "
+  },
   {
    "when": "2026-12-17 08:19",
    "kind": "فيديو/ريل",
@@ -5011,139 +5141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "قضى عمره محبوس في «القفص»… وفجأة اتنصّب سلطان في عز الأزمة 😮 ده السلطان سليمان الثاني، ابن"
-  },
-  {
-   "when": "2026-12-05 05:10",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر كان ده قرار ذكي؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-mjRtsJv"
-  },
-  {
-   "when": "2026-12-05 04:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "سلطان شاف إن الخطر الحقيقي جاي من روسيا… فبدأ يبني جيش حديث 🛡️ ده السلطان مصطفى الثالث (17"
-  },
-  {
-   "when": "2026-12-05 03:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه سر صمود القلعة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-mjRt"
-  },
-  {
-   "when": "2026-12-05 03:27",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "المتجر خلاص فتح، وكل اللي عملناه بقى في مكان واحد وبسعر صغير على قد الإيد 👇  🛒 https://sto"
-  },
-  {
-   "when": "2026-12-05 03:26",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كانت القاعدة دي مهددة للطرق العثمانية؟ 🤔 اشترك من هنا: https://www.youtube.com/c"
-  },
-  {
-   "when": "2026-12-05 02:52",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر كان الحصار يستاهل الثمن ده؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYF"
-  },
-  {
-   "when": "2026-12-05 02:18",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه كان مصير البلقان من غير الفتح ده؟ 🤔 اشترك من هنا: https://www.youtube.com/channe"
-  },
-  {
-   "when": "2026-12-05 02:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "سلطان استلم الحكم بعد عزل عمه… وفي عهده العثمانيين استعادوا شوية من هيبتهم 🦅 ده السلطان مح"
-  },
-  {
-   "when": "2026-12-05 01:46",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كانت ميديلي خطر على بحر إيجه؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UC"
-  },
-  {
-   "when": "2026-12-05 01:15",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كانت أدرنة مهمة لنقل العاصمة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UC"
-  },
-  {
-   "when": "2026-12-05 00:44",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه أهم سبب لفتح ساقز؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-m"
-  },
-  {
-   "when": "2026-12-05 00:11",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر مين كان الأحق بالعرش؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-mj"
-  },
-  {
-   "when": "2026-12-05 00:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "رحّالة ماشي 40 سنة، وكتب أكبر كتاب رحلات في التاريخ العثماني ✍️🐎 ده أوليا جلبي (چلبي)، اتو"
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3wYX1GxOb3LP2ID_PZw4Sf\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AygHlX7btW9nSpEsiygf_N2\"}}"
  ]
 }
