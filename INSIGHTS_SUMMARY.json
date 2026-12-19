@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-18 06:33 UTC",
- "followers_count": 326,
- "fan_count": 326,
+ "generated": "2026-12-19 06:29 UTC",
+ "followers_count": 327,
+ "fan_count": 327,
  "window_days": 14,
  "posts_analysed": 500,
  "daily": [],
  "by_kind": [
   {
    "kind": "شير/لينك",
-   "posts": 26,
-   "avg_engagement": 0.46,
+   "posts": 30,
+   "avg_engagement": 0.4,
    "avg_views": null,
-   "avg_shares": 0.15
+   "avg_shares": 0.13
   },
   {
    "kind": "فيديو/ريل",
-   "posts": 371,
+   "posts": 370,
    "avg_engagement": 0.11,
    "avg_views": null,
    "avg_shares": 0.02
   },
   {
    "kind": "صورة/ألبوم",
-   "posts": 98,
+   "posts": 95,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -48,8 +48,8 @@
   },
   {
    "hour": 20,
-   "avg_engagement": 0.38,
-   "posts": 24
+   "avg_engagement": 0.36,
+   "posts": 25
   },
   {
    "hour": 19,
@@ -75,8 +75,8 @@
   },
   {
    "weekday": "السبت",
-   "avg_engagement": 0.16,
-   "posts": 67
+   "avg_engagement": 0.2,
+   "posts": 55
   },
   {
    "weekday": "الاتنين",
@@ -90,8 +90,8 @@
   },
   {
    "weekday": "الجمعة",
-   "avg_engagement": 0.03,
-   "posts": 40
+   "avg_engagement": 0.02,
+   "posts": 52
   },
   {
    "weekday": "الأربع",
@@ -142,6 +142,156 @@
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-19 07:07",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "العثمانيين حاصروا فيينا شهور، وجيش التحالف كسرهم بره الأسوار في ١٢ سبتمبر ١٦٨٣  إيه اللي ب"
+  },
+  {
+   "when": "2026-12-19 04:03",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "تيمورلنك أسر السلطان بايزيد الأول في أنقرة سنة ١٤٠٢، والدولة العثمانية قعدت من غير سلطان و"
+  },
+  {
+   "when": "2026-12-19 00:58",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حمزة بن عبد المطلب اتقتل في أحد، والجيش اللي كسب بدر اتهزم بعدها بسنة  إيه اللي بيحوّل نصر"
+  },
+  {
+   "when": "2026-12-18 21:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "النبي قابل ألف مقاتل من قريش بتلاتمية وتلتاشر راجل في بدر، وقريش خرجت بسبعين قتيل وسبعين أ"
+  },
+  {
+   "when": "2026-12-18 21:44",
+   "kind": "شير/لينك",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "تلاتة من تاريخنا القريب والبعيد، كل واحدة فيهم بزاوية مختلفة:  ⚔️ الفاتح وصربيا ١٤٥٤–١٤٥٥:"
+  },
+  {
+   "when": "2026-12-18 20:51",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "خرم سلطان اتولدت حوالي سنة ١٥٠٥ في روثينيا، اللي هي أوكرانيا النهاردة، وكانت من عيلة أرثوذ"
+  },
+  {
+   "when": "2026-12-18 18:53",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "تيمورلنك حاصر دمشق ٤ شهور ودخلها، وسلطان المماليك ماوصلش ينقذها  إيه اللي بيسقط مدينة كبير"
+  },
+  {
+   "when": "2026-12-18 18:31",
+   "kind": "شير/لينك",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "حجر تحت الرمل غيّر حكايتين من تاريخ مصر:  🏺 درج تحت الرمل: ٤ نوفمبر ١٩٢٢، هوارد كارتر كان "
+  },
+  {
+   "when": "2026-12-18 15:47",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "عبد الرحمن الغافقي دخل بجيشه لجوّه فرنسا، وقتل في بلاط الشهداء والجيش انسحب  إيه اللي بيوق"
+  },
+  {
+   "when": "2026-12-18 15:29",
+   "kind": "شير/لينك",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "٣ معارك غيّرت مصير الدولة العثمانية… كل واحدة فيهم في دقايق:  🏹 أنقرة ١٤٠٢: تيمورلنك وقف ق"
+  },
+  {
+   "when": "2026-12-18 13:16",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في يوم واحد، ١٨ ديسمبر: مركب المايفلاور بترسي في أمريكا، تعديل دستوري بيلغي العبودية، ديكت"
+  },
+  {
+   "when": "2026-12-18 12:45",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إيلغازي بن أرتق قتل روجر صاحب أنطاكية في ساحة الدم سنة ١١١٩  إيه اللي بيوقف إمارة صليبية، "
+  },
+  {
+   "when": "2026-12-18 12:30",
+   "kind": "شير/لينك",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "٣ حكايات غيّرت خريطة العالم… كل واحدة فيهم في ٣ دقايق:  🏝️ مالطا ١٥٦٥: جزيرة صغيرة في البح"
+  },
+  {
+   "when": "2026-12-18 11:51",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سليمان القانوني حكم ٤٦ سنة، من ١٥٢٠ لحد ١٥٦٦ ميلادي، ومات في المجر مش في قصره في إسطنبول. "
+  },
+  {
+   "when": "2026-12-18 09:41",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الصليبيين حاصروا نيقية شهر، والسلاجقة سلموها للبيزنطيين مش ليهم  إيه اللي بيضيع تعب حملة ك"
+  },
   {
    "when": "2026-12-18 06:40",
    "kind": "فيديو/ريل",
@@ -4991,159 +5141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "تفتكر ليه الإنكشارية كانوا حاسمين في المعركة دي؟ 🤔 اشترك من هنا: https://www.youtube.com/c"
-  },
-  {
-   "when": "2026-12-05 15:00",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي خلّى أهل يانيا يقبلوا؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzD"
-  },
-  {
-   "when": "2026-12-05 14:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "قعدوا في خيمة السلطان مستنيين يمشوا… فقالهم: لسه الحساء الأسود جاي! ☕🏰 في 21 أغسطس سنة 154"
-  },
-  {
-   "when": "2026-12-05 14:02",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه فضّلوا التسليم؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfYFhFN-mjRt"
-  },
-  {
-   "when": "2026-12-05 13:02",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كانت نيش مهمة لطرق البلقان؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzD"
-  },
-  {
-   "when": "2026-12-05 12:06",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "مش حملة واحدة خلصتها… الفتح العثماني للبوسنة والهرسك خد حوالي قرنين كاملين 🏰 بحسب المقالة،"
-  },
-  {
-   "when": "2026-12-05 12:03",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه قرر السلطان يتنازل في الوقت ده؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/"
-  },
-  {
-   "when": "2026-12-05 11:05",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كانت عاصمة الصرب الأخيرة تستاهل الحصار ده؟ 🤔 اشترك من هنا: https://www.youtube.c"
-  },
-  {
-   "when": "2026-12-05 10:08",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه اهتم بإعمارها بعد الفتح؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdfY"
-  },
-  {
-   "when": "2026-12-05 10:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "جزيرة بحجم مملكة… وحصار فاماغوستا استمر 11 شهر 🏰⚓ قبرص كانت تحت حكم البنادقة من 1489، وبحس"
-  },
-  {
-   "when": "2026-12-05 09:10",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر مين كان أقوى عامل في المقاومة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDd"
-  },
-  {
-   "when": "2026-12-05 08:09",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر الغارة دي كانت نصر حقيقي ولا ضربة معنوية؟ 🤔 اشترك من هنا: https://www.youtube.com/ch"
-  },
-  {
-   "when": "2026-12-05 08:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حكم 13 شهر بس… وانتهى حكمه بانقلاب مضاد 👑⚔️ ده السلطان مصطفى الرابع، ابن عبد الحميد الأول،"
-  },
-  {
-   "when": "2026-12-05 07:11",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه الوصول السريع حسم المعركة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDd"
-  },
-  {
-   "when": "2026-12-05 06:11",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه رجع السلطان بعد ما فتح الطريق؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/U"
-  },
-  {
-   "when": "2026-12-05 06:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "قضى عمره محبوس في «القفص»… وفجأة اتنصّب سلطان في عز الأزمة 😮 ده السلطان سليمان الثاني، ابن"
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AygHlX7btW9nSpEsiygf_N2\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Acs6ZiAXt1l5W_NYrpb1iwu\"}}"
  ]
 }
