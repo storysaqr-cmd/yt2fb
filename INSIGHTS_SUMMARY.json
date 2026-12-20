@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19 06:29 UTC",
- "followers_count": 327,
- "fan_count": 327,
+ "generated": "2026-12-20 06:31 UTC",
+ "followers_count": 332,
+ "fan_count": 332,
  "window_days": 14,
  "posts_analysed": 500,
  "daily": [],
@@ -15,14 +15,14 @@
   },
   {
    "kind": "فيديو/ريل",
-   "posts": 370,
-   "avg_engagement": 0.11,
+   "posts": 372,
+   "avg_engagement": 0.09,
    "avg_views": null,
    "avg_shares": 0.02
   },
   {
    "kind": "صورة/ألبوم",
-   "posts": 95,
+   "posts": 93,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -47,19 +47,19 @@
    "posts": 16
   },
   {
-   "hour": 20,
-   "avg_engagement": 0.36,
-   "posts": 25
+   "hour": 16,
+   "avg_engagement": 0.27,
+   "posts": 22
   },
   {
    "hour": 19,
-   "avg_engagement": 0.25,
-   "posts": 24
+   "avg_engagement": 0.27,
+   "posts": 22
   },
   {
-   "hour": 16,
-   "avg_engagement": 0.25,
-   "posts": 24
+   "hour": 20,
+   "avg_engagement": 0.26,
+   "posts": 23
   },
   {
    "hour": 11,
@@ -70,18 +70,18 @@
  "best_days": [
   {
    "weekday": "الحد",
-   "avg_engagement": 0.26,
-   "posts": 80
-  },
-  {
-   "weekday": "السبت",
-   "avg_engagement": 0.2,
-   "posts": 55
+   "avg_engagement": 0.25,
+   "posts": 83
   },
   {
    "weekday": "الاتنين",
    "avg_engagement": 0.15,
    "posts": 79
+  },
+  {
+   "weekday": "السبت",
+   "avg_engagement": 0.12,
+   "posts": 52
   },
   {
    "weekday": "التلات",
@@ -142,6 +142,116 @@
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-20 06:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "السلطان برسباي رجع من حملته على قبرص سنة ٨٢٩هـ ومعه ملك الجزيرة نفسه أسير، وجانوس خرج بعد "
+  },
+  {
+   "when": "2026-12-20 04:00",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "لويس التاسع مات في معسكره في تونس سنة ٦٦٨هـ بعد ما قاد حملة صليبية تانية بعد أسره في مصر، "
+  },
+  {
+   "when": "2026-12-20 00:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الظاهر بيبرس هزم جيش المغول في ألبستان سنة ٦٧٥هـ، والمعركة كانت في الأناضول مش في مصر ولا "
+  },
+  {
+   "when": "2026-12-19 21:59",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "السلطان سنجر خسر في قطوان سنة ٥٣٦هـ أول هزيمة عسكرية في مسيرته قدّام جيش القراخطاي، وخسر م"
+  },
+  {
+   "when": "2026-12-19 18:06",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في كل مسلسل في شرير محترم، بيعمل غلطة واحدة بس: بيحكي خطته 😈  يجمع أتباعه في أوضة صغيرة، و"
+  },
+  {
+   "when": "2026-12-19 17:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "طغرل بك هزم السلطان مسعود الغزنوي في دندانقان سنة ٤٣١هـ، رغم إن جيش مسعود كان مجهّز، الجوع"
+  },
+  {
+   "when": "2026-12-19 16:23",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سلمان الفارسي اقترح حفر خندق، وحوالي تلات آلاف مسلم دافعوا عن المدينة قدام جيش الأحزاب الل"
+  },
+  {
+   "when": "2026-12-19 13:19",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "لويس التاسع ملك فرنسا وقع في الأسر في قرية منية أبي عبد الله بعد هزيمة جيشه في فارسكور سنة"
+  },
+  {
+   "when": "2026-12-19 12:30",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في يوم واحد، ١٩ ديسمبر: ديكنز نشر «ترنيمة كريسماس» وخلصت طبعتها الأولى قبل ليلة العيد، حرب"
+  },
+  {
+   "when": "2026-12-19 12:01",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الكامل الأيوبي سلّم القدس لفريدريك التاني بمعاهدة، من غير ما جيش الحملة الصليبية السادسة ي"
+  },
+  {
+   "when": "2026-12-19 10:14",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "اثناشر ألف مسلم دخلوا وادي حنين وأول حاجة عملوها إنهم هربوا، وبعدها رجعوا وكسروا هوازن  إي"
+  },
   {
    "when": "2026-12-19 07:07",
    "kind": "فيديو/ريل",
@@ -5031,119 +5141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "تونس غيّرت إيد تلات مرات في 40 سنة… وسنة 1574 العثمانيين قفلوا الموضوع 🌊⚓ الفتح العثماني ل"
-  },
-  {
-   "when": "2026-12-05 21:57",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه سكّنوا ناس من بعيد في أسكوب بالذات؟ 🤔 اشترك من هنا: https://www.youtube.com/chan"
-  },
-  {
-   "when": "2026-12-05 21:32",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 2,
-   "reactions": 2,
-   "comments": 0,
-   "shares": 0,
-   "text": ""
-  },
-  {
-   "when": "2026-12-05 20:57",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 3,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 1,
-   "text": "تفتكر إيه سر إنه فضل قائد مؤثر كل السنين دي؟ 🤔 اشترك من هنا: https://www.youtube.com/chann"
-  },
-  {
-   "when": "2026-12-05 20:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الإمبراطور بقى «إمبراطور» في عين السلطان… وغرامة الحرب اتدفعت 💰🤝 في 11 نوفمبر سنة 1606 اتو"
-  },
-  {
-   "when": "2026-12-05 19:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كان تمن الحرب في ألبانيا غالي كده على الطرفين؟ 🤔 اشترك من هنا: https://www.youtu"
-  },
-  {
-   "when": "2026-12-05 19:00",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كانت بلجراد صعبة كده على العثمانيين؟ 🤔 اشترك من هنا: https://www.youtube.com/cha"
-  },
-  {
-   "when": "2026-12-05 18:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الجيش كان منهزم… والطباخين وسايسين الخيل هما اللي قلبوا المعركة 🍲🐎 في 24–26 أكتوبر سنة 159"
-  },
-  {
-   "when": "2026-12-05 17:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه مدينة صغيرة طلعت علماء وشعراء كتير كده؟ 🤔 اشترك من هنا: https://www.youtube.com/"
-  },
-  {
-   "when": "2026-12-05 16:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه اهتم بالمية قبل أي حاجة تانية؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/U"
-  },
-  {
-   "when": "2026-12-05 16:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "السلطان مات في خيمته… والجيش كمّل الحرب تلات أسابيع وهو بيتظاهر إنه لسه عايش ☠️🏰 في 8 سبتم"
-  },
-  {
-   "when": "2026-12-05 16:02",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه الإنكشارية كانوا حاسمين في المعركة دي؟ 🤔 اشترك من هنا: https://www.youtube.com/c"
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Acs6ZiAXt1l5W_NYrpb1iwu\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AHul2SfVbnuj2a0WvKttT_j\"}}"
  ]
 }
