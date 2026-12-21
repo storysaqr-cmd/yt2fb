@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20 06:31 UTC",
- "followers_count": 332,
- "fan_count": 332,
+ "generated": "2026-12-21 06:57 UTC",
+ "followers_count": 327,
+ "fan_count": 327,
  "window_days": 14,
  "posts_analysed": 500,
  "daily": [],
@@ -15,14 +15,14 @@
   },
   {
    "kind": "فيديو/ريل",
-   "posts": 372,
-   "avg_engagement": 0.09,
+   "posts": 375,
+   "avg_engagement": 0.08,
    "avg_views": null,
    "avg_shares": 0.02
   },
   {
    "kind": "صورة/ألبوم",
-   "posts": 93,
+   "posts": 90,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -37,24 +37,19 @@
  ],
  "best_hours": [
   {
-   "hour": 22,
-   "avg_engagement": 0.45,
-   "posts": 22
-  },
-  {
    "hour": 23,
-   "avg_engagement": 0.44,
-   "posts": 16
-  },
-  {
-   "hour": 16,
-   "avg_engagement": 0.27,
-   "posts": 22
+   "avg_engagement": 0.47,
+   "posts": 15
   },
   {
    "hour": 19,
    "avg_engagement": 0.27,
    "posts": 22
+  },
+  {
+   "hour": 16,
+   "avg_engagement": 0.26,
+   "posts": 23
   },
   {
    "hour": 20,
@@ -65,23 +60,23 @@
    "hour": 11,
    "avg_engagement": 0.21,
    "posts": 39
+  },
+  {
+   "hour": 22,
+   "avg_engagement": 0.2,
+   "posts": 20
   }
  ],
  "best_days": [
   {
    "weekday": "الحد",
-   "avg_engagement": 0.25,
-   "posts": 83
+   "avg_engagement": 0.26,
+   "posts": 82
   },
   {
    "weekday": "الاتنين",
-   "avg_engagement": 0.15,
-   "posts": 79
-  },
-  {
-   "weekday": "السبت",
-   "avg_engagement": 0.12,
-   "posts": 52
+   "avg_engagement": 0.14,
+   "posts": 83
   },
   {
    "weekday": "التلات",
@@ -102,6 +97,11 @@
    "weekday": "الخميس",
    "avg_engagement": 0.0,
    "posts": 54
+  },
+  {
+   "weekday": "السبت",
+   "avg_engagement": 0.0,
+   "posts": 49
   }
  ],
  "top_posts": [
@@ -142,6 +142,96 @@
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-21 08:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "فوكاشين ملك الصرب اتقتل في معركة ماريتسا سنة 773هـ، وبعد الهزيمة العثمانيين بقوا أقوى في ا"
+  },
+  {
+   "when": "2026-12-21 05:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "زياد بن صالح قاد الجيش اللي هزم قوات أسرة تانغ الصينية عند نهر طلاس سنة 133هـ، والمعركة ان"
+  },
+  {
+   "when": "2026-12-21 02:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أحمد بن بويه دخل بغداد سنة 334هـ، والخليفة العباسي نفسه إدّاله لقب «معز الدولة»، والخلافة "
+  },
+  {
+   "when": "2026-12-21 01:00",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أبو عبد الله الشيعي دخل رقّادة سنة 296هـ بعد ما آخر أمير أغلبي هرب لمصر، وبعدها اتجه لسجلم"
+  },
+  {
+   "when": "2026-12-20 21:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الصدر الأعظم علي باشا، اللي بعته بايزيد التاني يوقف تمرد شاه قُلي سنة 917هـ، اتقتل في المو"
+  },
+  {
+   "when": "2026-12-20 16:40",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "السلطان بايزيد الأول اتأسر في معركة أنقرة سنة ١٤٠٢ ومات في الأسر بعد تلات شهور، والدولة ال"
+  },
+  {
+   "when": "2026-12-20 15:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "عمور بك خسر قلعة ميناء إزمير سنة ٧٤٥هـ، لكن الحملة اللي أخدتها ما خدتش المدينة كلها، وظل ي"
+  },
+  {
+   "when": "2026-12-20 12:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "نقفور فوقاس أخد عاصمة إمارة كريت سنة ٣٥٠هـ بعد محاولات بيزنطية فشلت قبل كده، وبسقوط العاصم"
+  },
+  {
+   "when": "2026-12-20 09:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "معين الدين أنر صد الحملة الصليبية التانية عن دمشق سنة ٥٤٣هـ، والحصار اتفك بعد أربع أيام بع"
+  },
   {
    "when": "2026-12-20 06:56",
    "kind": "فيديو/ريل",
@@ -5051,99 +5141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "ست أيام قصف بس… وحصن فرسان القديس يوحنا في طرابلس سلّم 🏰⚓ في 15 أغسطس سنة 1551 سقطت قلعة ط"
-  },
-  {
-   "when": "2026-12-06 03:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كان موقعها مهم للتجارة بين الأدرياتيكي والروملي؟ 🤔 اشترك من هنا: https://www.you"
-  },
-  {
-   "when": "2026-12-06 02:57",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة تبقى عاصمة إقليم كامل؟ 🤔 اشترك من هنا: https://www.youtube.com"
-  },
-  {
-   "when": "2026-12-06 02:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "مدافع عثمانية بقت أجراس كنايس في إندونيسيا… إزاي؟ 🔔⚓ الحملة العثمانية إلى آتشيه بدأت حوالي"
-  },
-  {
-   "when": "2026-12-06 01:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر هل التدمير كان حل صح لوقف الحملة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UC"
-  },
-  {
-   "when": "2026-12-06 00:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه كانت صوفيا مهمة للجيوش على طريق البلقان؟ 🤔 اشترك من هنا: https://www.youtube.com"
-  },
-  {
-   "when": "2026-12-06 00:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أكبر أسطول عثماني وصل المحيط الهندي… وانسحب من قدام ديو 🌊⚓ في سبتمبر 1538 حاصر الأسطول الع"
-  },
-  {
-   "when": "2026-12-05 23:56",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه ما فضلش حاجة من المدينة زيه؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCz"
-  },
-  {
-   "when": "2026-12-05 22:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 6,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 2,
-   "text": "تفتكر إيه اللي خلّى مدينة تتحول بالسرعة دي؟ 🤔 اشترك من هنا: https://www.youtube.com/channe"
-  },
-  {
-   "when": "2026-12-05 22:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تونس غيّرت إيد تلات مرات في 40 سنة… وسنة 1574 العثمانيين قفلوا الموضوع 🌊⚓ الفتح العثماني ل"
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AHul2SfVbnuj2a0WvKttT_j\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AeCR9gOGo6Ap7YJFZTnIyLC\"}}"
  ]
 }
