@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21 06:57 UTC",
+ "generated": "2026-12-22 06:43 UTC",
  "followers_count": 327,
  "fan_count": 327,
  "window_days": 14,
@@ -15,14 +15,14 @@
   },
   {
    "kind": "فيديو/ريل",
-   "posts": 375,
-   "avg_engagement": 0.08,
+   "posts": 379,
+   "avg_engagement": 0.07,
    "avg_views": null,
    "avg_shares": 0.02
   },
   {
    "kind": "صورة/ألبوم",
-   "posts": 90,
+   "posts": 86,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -38,8 +38,8 @@
  "best_hours": [
   {
    "hour": 23,
-   "avg_engagement": 0.47,
-   "posts": 15
+   "avg_engagement": 0.44,
+   "posts": 16
   },
   {
    "hour": 19,
@@ -53,13 +53,13 @@
   },
   {
    "hour": 20,
-   "avg_engagement": 0.26,
-   "posts": 23
+   "avg_engagement": 0.25,
+   "posts": 24
   },
   {
    "hour": 11,
-   "avg_engagement": 0.21,
-   "posts": 39
+   "avg_engagement": 0.2,
+   "posts": 41
   },
   {
    "hour": 22,
@@ -70,18 +70,18 @@
  "best_days": [
   {
    "weekday": "الحد",
-   "avg_engagement": 0.26,
-   "posts": 82
+   "avg_engagement": 0.25,
+   "posts": 72
   },
   {
    "weekday": "الاتنين",
-   "avg_engagement": 0.14,
-   "posts": 83
+   "avg_engagement": 0.15,
+   "posts": 91
   },
   {
    "weekday": "التلات",
    "avg_engagement": 0.06,
-   "posts": 104
+   "posts": 106
   },
   {
    "weekday": "الجمعة",
@@ -143,11 +143,111 @@
  ],
  "posts": [
   {
-   "when": "2026-12-21 08:56",
+   "when": "2026-12-22 05:58",
    "kind": "فيديو/ريل",
    "views": null,
    "engagement": 0,
    "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في سنة 350هـ نقفور فوقاس قدر ياخد عاصمة إمارة كريت بعد محاولات بيزنطية فاشلة قبل كده، وبسق"
+  },
+  {
+   "when": "2026-12-22 02:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في سنة 543هـ حاصرت الحملة الصليبية التانية دمشق، ومعين الدين أنار دافع عن المدينة، والحصار"
+  },
+  {
+   "when": "2026-12-21 23:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "السلطان برسباي رجع من حملته على قبرص سنة 829هـ ومعه ملك الجزيرة نفسه أسير، وجانوس خرج بعد "
+  },
+  {
+   "when": "2026-12-21 20:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "لويس التاسع مات في معسكره في تونس سنة 668هـ بعد ما قاد حملة صليبية تانية بعد أسره في مصر، "
+  },
+  {
+   "when": "2026-12-21 17:59",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الظاهر بيبرس هزم جيش المغول في ألبستان سنة 675هـ، والمعركة كانت في الأناضول مش في مصر ولا "
+  },
+  {
+   "when": "2026-12-21 15:30",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "قصيدة «صعيدي وأم الدنيا» — حب مصر بالعود.  مصر مش جغرافيا بس… دي حكاية كل واحد فينا، من ال"
+  },
+  {
+   "when": "2026-12-21 14:59",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "السلطان سنجر خسر في قطوان سنة 536هـ أول هزيمة عسكرية في مسيرته قدّام جيش القراخطاي، وخسر م"
+  },
+  {
+   "when": "2026-12-21 12:26",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "في يوم واحد، ٢٠ ديسمبر: أمريكا اشترت لويزيانا بـ١٥ مليون دولار، وساوث كارولينا خرجت من الا"
+  },
+  {
+   "when": "2026-12-21 11:59",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "طغرل بك هزم السلطان مسعود الغزنوي في دندانقان سنة 431هـ، رغم إن جيش مسعود كان مجهّز، الجوع"
+  },
+  {
+   "when": "2026-12-21 11:32",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في سبتمبر ١٣٩٦ اتجمعت أكبر حملة صليبية في القرن كله، وقادها سيغيسموند ملك المجر… وخلصت في "
+  },
+  {
+   "when": "2026-12-21 08:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
    "comments": 0,
    "shares": 0,
    "text": "فوكاشين ملك الصرب اتقتل في معركة ماريتسا سنة 773هـ، وبعد الهزيمة العثمانيين بقوا أقوى في ا"
@@ -5041,109 +5141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "تفتكر إيه اللي خلّى الجنود دول يكملوا في الخدمة؟ 🤔 اشترك من هنا: https://www.youtube.com/c"
-  },
-  {
-   "when": "2026-12-06 10:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "محمد الفاتح ما بناش قصور وحصون بس... كان فيه سوق بيبدأ حكاية جديدة لإسطنبول! 🏮  في شتاء 14"
-  },
-  {
-   "when": "2026-12-06 09:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 1,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه فضّل أمير يبقى تابع بدل ما يقاتل؟ 🤔 اشترك من هنا: https://www.youtube.com/channe"
-  },
-  {
-   "when": "2026-12-06 08:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 1,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي خلّى أكينجي يفضل نشيط كل السنين دي؟ 🤔 اشترك من هنا: https://www.youtube.com"
-  },
-  {
-   "when": "2026-12-06 08:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "رحلة كانت بتاخد 40 يوم... القطر خلّاها خمسة بس! 🚂  ده الفرق اللي عمله خط حديد الحجاز في ال"
-  },
-  {
-   "when": "2026-12-06 07:56",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إزاي موقف واحد قدر يغيّر مصير دولة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/"
-  },
-  {
-   "when": "2026-12-06 07:00",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه اختلفت الروايات على أصل أسرة بالأهمية دي؟ 🤔 اشترك من هنا: https://www.youtube.co"
-  },
-  {
-   "when": "2026-12-06 06:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "خدع البرتغاليين مرة… وهما رجعوا واستنوه في مكان تاني، وهو ما اكتشفش الحكاية أبدًا 🌊⚓ معركة"
-  },
-  {
-   "when": "2026-12-06 05:56",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 1,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي خلّى الرحالة ينبهروا بالمدينة دي؟ 🤔 اشترك من هنا: https://www.youtube.com/c"
-  },
-  {
-   "when": "2026-12-06 04:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي خلّى عدد السكان يزيد بالسرعة دي؟ 🤔 اشترك من هنا: https://www.youtube.com/ch"
-  },
-  {
-   "when": "2026-12-06 04:05",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "ست أيام قصف بس… وحصن فرسان القديس يوحنا في طرابلس سلّم 🏰⚓ في 15 أغسطس سنة 1551 سقطت قلعة ط"
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AeCR9gOGo6Ap7YJFZTnIyLC\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmVR01frNzj0YI2_GuYfL8H\"}}"
  ]
 }
