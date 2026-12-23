@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-22 06:43 UTC",
- "followers_count": 327,
- "fan_count": 327,
+ "generated": "2026-12-23 06:42 UTC",
+ "followers_count": 329,
+ "fan_count": 329,
  "window_days": 14,
- "posts_analysed": 500,
+ "posts_analysed": 400,
  "daily": [],
  "by_kind": [
   {
-   "kind": "شير/لينك",
-   "posts": 30,
-   "avg_engagement": 0.4,
-   "avg_views": null,
-   "avg_shares": 0.13
-  },
-  {
    "kind": "فيديو/ريل",
-   "posts": 379,
-   "avg_engagement": 0.07,
+   "posts": 322,
+   "avg_engagement": 0.05,
    "avg_views": null,
-   "avg_shares": 0.02
+   "avg_shares": 0.01
   },
   {
    "kind": "صورة/ألبوم",
-   "posts": 86,
+   "posts": 59,
+   "avg_engagement": 0.0,
+   "avg_views": null,
+   "avg_shares": 0.0
+  },
+  {
+   "kind": "شير/لينك",
+   "posts": 14,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -37,51 +37,51 @@
  ],
  "best_hours": [
   {
-   "hour": 23,
-   "avg_engagement": 0.44,
-   "posts": 16
-  },
-  {
-   "hour": 19,
-   "avg_engagement": 0.27,
-   "posts": 22
-  },
-  {
    "hour": 16,
-   "avg_engagement": 0.26,
-   "posts": 23
-  },
-  {
-   "hour": 20,
-   "avg_engagement": 0.25,
-   "posts": 24
-  },
-  {
-   "hour": 11,
-   "avg_engagement": 0.2,
-   "posts": 41
+   "avg_engagement": 0.33,
+   "posts": 18
   },
   {
    "hour": 22,
-   "avg_engagement": 0.2,
-   "posts": 20
+   "avg_engagement": 0.25,
+   "posts": 16
+  },
+  {
+   "hour": 17,
+   "avg_engagement": 0.07,
+   "posts": 15
+  },
+  {
+   "hour": 8,
+   "avg_engagement": 0.07,
+   "posts": 15
+  },
+  {
+   "hour": 11,
+   "avg_engagement": 0.06,
+   "posts": 18
+  },
+  {
+   "hour": 15,
+   "avg_engagement": 0.05,
+   "posts": 21
   }
  ],
  "best_days": [
   {
+   "weekday": "التلات",
+   "avg_engagement": 0.12,
+   "posts": 74
+  },
+  {
    "weekday": "الحد",
-   "avg_engagement": 0.25,
-   "posts": 72
+   "avg_engagement": 0.08,
+   "posts": 51
   },
   {
    "weekday": "الاتنين",
-   "avg_engagement": 0.15,
-   "posts": 91
-  },
-  {
-   "weekday": "التلات",
-   "avg_engagement": 0.06,
-   "posts": 106
+   "avg_engagement": 0.05,
+   "posts": 42
   },
   {
    "weekday": "الجمعة",
@@ -91,7 +91,7 @@
   {
    "weekday": "الأربع",
    "avg_engagement": 0.01,
-   "posts": 76
+   "posts": 78
   },
   {
    "weekday": "الخميس",
@@ -106,20 +106,6 @@
  ],
  "top_posts": [
   {
-   "engagement": 7,
-   "kind": "فيديو/ريل",
-   "when": "2026-12-06 23:34",
-   "text": "تفتكر إيه اللي بيخلّي قرية تبقى مركز إقليم في نص قرن؟ 🤔 اشترك من هنا: https://www.youtube.",
-   "permalink": "https://www.facebook.com/reel/2204192603805224/"
-  },
-  {
-   "engagement": 7,
-   "kind": "فيديو/ريل",
-   "when": "2026-12-06 11:59",
-   "text": "تفتكر ليه كانت قلعة صغيرة كده صعبة لدرجة دي؟ 🤔 اشترك من هنا: https://www.youtube.com/chann",
-   "permalink": "https://www.facebook.com/reel/1849154742784250/"
-  },
-  {
    "engagement": 6,
    "kind": "فيديو/ريل",
    "when": "2026-12-15 16:22",
@@ -127,21 +113,115 @@
    "permalink": "https://www.facebook.com/reel/1563232438961125/"
   },
   {
-   "engagement": 6,
-   "kind": "شير/لينك",
-   "when": "2026-12-07 20:36",
-   "text": "بقينا موجودين على «أيام» كمان.  لو حابب تتابعنا هناك أو تجرب المنصة، سجل من اللينك ده: htt",
-   "permalink": "https://www.facebook.com/122113104573528987/posts/122114221923528987"
+   "engagement": 4,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-13 22:55",
+   "text": "الصين عندها أقدم قاعدة في كتابة التاريخ: كل أسرة جديدة بتكتب تاريخ الأسرة اللي قبلها، وطبع",
+   "permalink": "https://www.facebook.com/122113104573528987/posts/122115423657528987"
   },
   {
-   "engagement": 6,
-   "kind": "شير/لينك",
-   "when": "2026-12-07 19:20",
-   "text": "في صباح ٢ يناير ١٤٩٢، خرج رجل من باب غرناطة على فرس، ومعه حاشية قليلة، والجو بارد.  لم تكن",
-   "permalink": "https://www.facebook.com/122113104573528987/posts/122114206995528987"
+   "engagement": 1,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-22 20:57",
+   "text": "عثمان التاني رجع من حصار خوتين سنة 1030هـ من غير نصر، وبعد شهور الجيش خلعه وقتله.  إيه الل",
+   "permalink": "https://www.facebook.com/reel/2223548218265240/"
+  },
+  {
+   "engagement": 1,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-22 17:57",
+   "text": "العثمانيين أخدوا أوترانت في إيطاليا سنة 885هـ، والروايات بتقول إن أكتر من 800 من أهلها اتق",
+   "permalink": "https://www.facebook.com/reel/2639603359863076/"
+  },
+  {
+   "engagement": 1,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-22 15:00",
+   "text": "مراد الأول اتقتل في كوسوڤو سنة 791هـ، وأول مرة سلطان عثماني يموت في معركة، والأمير الصربي ",
+   "permalink": "https://www.facebook.com/reel/1565098598787574/"
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-23 05:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الفاطميين بعتوا بني هلال لتونس عشان يأدبوا الزيريين سنة 442هـ، وبعد معركة حيدران القيروان "
+  },
+  {
+   "when": "2026-12-23 02:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "جلال الدين خوارزمشاه كسر المغول في پروان، وبعدها بسنتين اتقتل في سيلوان سنة 628هـ وعمره ما"
+  },
+  {
+   "when": "2026-12-22 23:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الخليفة العباسي المتوكل على الله قتله حراسه الأتراك في سامراء سنة 247هـ، وابنه المنتصر مسك"
+  },
+  {
+   "when": "2026-12-22 20:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "عثمان التاني رجع من حصار خوتين سنة 1030هـ من غير نصر، وبعد شهور الجيش خلعه وقتله.  إيه الل"
+  },
+  {
+   "when": "2026-12-22 17:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "العثمانيين أخدوا أوترانت في إيطاليا سنة 885هـ، والروايات بتقول إن أكتر من 800 من أهلها اتق"
+  },
+  {
+   "when": "2026-12-22 15:00",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "مراد الأول اتقتل في كوسوڤو سنة 791هـ، وأول مرة سلطان عثماني يموت في معركة، والأمير الصربي "
+  },
+  {
+   "when": "2026-12-22 11:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سليمان القانوني كسب موهاكس سنة 932هـ، وملك المجر لويس التاني غرق في جدول وهو هارب، والمجر "
+  },
+  {
+   "when": "2026-12-22 08:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "عمور بك خسر قلعة ميناء إزمير سنة 745هـ، لكن الحملة اللي أخدتها ما خدتش المدينة كلها، وظل ي"
+  },
   {
    "when": "2026-12-22 05:58",
    "kind": "فيديو/ريل",
@@ -4061,1089 +4141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "صورة ٢٨٣ ك.ب بقت ٣٣ ك.ب — وفّرت ٨٨٪.  في الفيديو: اخترت أقصى عرض ١٦٠٠ بكسل (مقال)، الجودة "
-  },
-  {
-   "when": "2026-12-08 12:57",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الفرق بين صورة بتترفض ترفع وصورة بتعدّي: ٢٨٣ كيلو بقت ٣٣ كيلو.  في التجربة: صورة ٢٤٠٠×١٣٥٠"
-  },
-  {
-   "when": "2026-12-08 12:15",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي حرفة واحدة تعمل سمعة لمدينة كاملة؟ 🤔  تابعنا: يوتيوب (القناة): https"
-  },
-  {
-   "when": "2026-12-08 12:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "قبطان عثماني رسم خريطة للعالم فيها أمريكا… قبل ما حد في أوروبا يعرف شكلها كده 🗺️  بيري ريس"
-  },
-  {
-   "when": "2026-12-08 11:37",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "خمس أدوات صغيرة، وكل واحدة بسعرها وحدود تجربتها — من غير كلام كبير:  • ضاغط الصور — ٧٩ ج /"
-  },
-  {
-   "when": "2026-12-08 11:35",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نفس الأداة، هدف مختلف = محتوى مختلف.  في «خطة محتوى أسبوعية» بتختار هدفك (زيادة متابعين، م"
-  },
-  {
-   "when": "2026-12-08 11:35",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إمتى تحتاج «موزّع اللينكات»؟ لما يكون عندك أكتر من حساب أو منصة، وبتكتب في البايو لينك واح"
-  },
-  {
-   "when": "2026-12-08 11:35",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٣ أخطاء بتخلي بايوك مبيجيبش متابعين: ١) بايو واحد على كل منصة — X عندها ١٦٠ حرف، إنستجرام "
-  },
-  {
-   "when": "2026-12-08 11:34",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الحدود بالأرقام: X ٢٨٠ حرف، ثريدز ٥٠٠، إنستجرام ٢٢٠٠، لينكدإن ٣٠٠٠، تلجرام ٤٠٩٦، واتساب ٤٠"
-  },
-  {
-   "when": "2026-12-08 11:34",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "في الفيديو: كتبت المجال «التاريخ الإسلامي والعثماني» والخدمة «سكريبتات فيديو تاريخي»، واخت"
-  },
-  {
-   "when": "2026-12-08 11:34",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "قبل ما تنزّل صورة على الصفحة: العرض الغلط بيخلي الصورة تقيلة أو مبكسلة.  «ضاغط الصور» فيه "
-  },
-  {
-   "when": "2026-12-08 11:31",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٥ برامج صغيرة بتوفّر وقت الشغل اليومي، كلها بتشتغل من المتصفح:  • ضاغط الصور — ٧٩ج: بتضغط "
-  },
-  {
-   "when": "2026-12-08 11:29",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بتقعد كل يوم تفكر «أنشر إيه النهاردة؟» — دي خطة أسبوع كاملة في ١٠ ثواني.  «خطة محتوى أسبوع"
-  },
-  {
-   "when": "2026-12-08 11:28",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو بتقعد كل يوم تفكر «أنشر إيه النهاردة؟» — «خطة محتوى أسبوعية» بتديك ٧ أيام جاهزة: نوع ال"
-  },
-  {
-   "when": "2026-12-08 11:25",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بايو واحد مش ماشي على كل منصة: X عندها ١٦٠ حرف، إنستجرام ١٥٠، لينكدإن ٢٦٠٠. «صانع البايو» "
-  },
-  {
-   "when": "2026-12-08 11:25",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بايو واحد مش ماشي على كل منصة: X عندها ١٦٠ حرف، إنستجرام ١٥٠، لينكدإن ٢٦٠٠. «صانع البايو» "
-  },
-  {
-   "when": "2026-12-08 11:24",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "عندك نص طويل وعايز تنشره ثريد على X أو بوستات على تلجرام؟ «مقسّم البوستات» بيقسّمه لبوستات"
-  },
-  {
-   "when": "2026-12-08 11:24",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "صورك بتطلع تقيلة على واتساب وفيسبوك وبتترفض ترفع؟ «ضاغط الصور» بيصغّرها من غير ما ترفعها ع"
-  },
-  {
-   "when": "2026-12-08 11:23",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نص طويل وعايز تنشره ثريد على X أو بوستات على تلجرام؟ «مقسّم البوستات» بيقسّمه لبوستات مرقّ"
-  },
-  {
-   "when": "2026-12-08 11:22",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "صورة ٣٣٨ كيلو بقت ١٦٩ كيلو في ثانية، من غير ما ترفعها على أي سيرفر.  «ضاغط الصور» أداة عرب"
-  },
-  {
-   "when": "2026-12-08 11:19",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بتشتري وتبيع ومش عارف مخزونك بكام ولا ربحك كام؟ «حساباتي» برنامج عربي للمحل: أصناف ومخزون "
-  },
-  {
-   "when": "2026-12-08 11:16",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نفس اللينك في البايو، وكل زائر بيوصله حساب مختلف: مرة يوتيوب، مرة تيك توك، مرة تلجرام.  «م"
-  },
-  {
-   "when": "2026-12-08 11:16",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "عندك يوتيوب وتيك توك وتلجرام وكل واحد بياخد لينك مختلف؟ «موزّع اللينكات» بيخلي كل زائر يتح"
-  },
-  {
-   "when": "2026-12-08 11:12",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "المواعيد الفاضية بتتحسب لوحدها، وكل حجز بيوصل للعميل برسالة تأكيد على واتساب.  «مواعيدي» ب"
-  },
-  {
-   "when": "2026-12-08 11:08",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "كل فاتورة بتكتبها بإيدك في ورق أو على واتساب = فلوس بتنساها.  «فواتيري» برنامج عربي بيفتح "
-  },
-  {
-   "when": "2026-12-08 11:06",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فاتورة في دقيقة، وترقيم بيتسلسل لوحده، ورصيد كل عميل بيتحسب من غير ورقة ولا حسابات على الآ"
-  },
-  {
-   "when": "2026-12-08 10:54",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "سقوط غرناطة مكانش معركة واحدة. كان عشر سنين من الغلط: بيت حاكم بيمزّق نفسه، ومدينة بتقاوم "
-  },
-  {
-   "when": "2026-12-08 10:14",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة على الحدود تفضل محط أنظار الدولتين؟ 🤔  تابعنا: يوتيوب (القناة)"
-  },
-  {
-   "when": "2026-12-08 10:11",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "صبي مسيحي من قرية في البلقان، يتاخد من أهله وهو عنده 8 سنين… ويكبر يبقى صدر أعظم، وأقوى را"
-  },
-  {
-   "when": "2026-12-08 08:11",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي مدينة تستحمل قرن كامل من الوباء والمجاعة؟ 🤔  تابعنا: يوتيوب (القناة):"
-  },
-  {
-   "when": "2026-12-08 08:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "راجل واحد بنى أو صمّم 476 مبنى… ومنهم جامع السليمانية والسليمية 🕌  معمار سنان، أشهر معماري"
-  },
-  {
-   "when": "2026-12-08 06:11",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي ولاية بعيدة تبقى كنز للدولة؟ 🤔  تابعنا: يوتيوب (القناة): https://www."
-  },
-  {
-   "when": "2026-12-08 06:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "في 12 سبتمبر 1683، قدام أسوار فيينا، اتكسرت آخر محاولة عثمانية كبيرة لدخول قلب أوروبا 🏰  د"
-  },
-  {
-   "when": "2026-12-08 04:10",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي أهل مدينة يقرروا مصيرهم لوحدهم؟ 🤔  تابعنا: يوتيوب (القناة): https://w"
-  },
-  {
-   "when": "2026-12-08 04:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "غلام اتاخد من بلده وهو صغير… وبقى أقوى رجل في الدولة العثمانية، وبعدين اتقتل بسكين في الدي"
-  },
-  {
-   "when": "2026-12-08 02:08",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيفضل من مدينة بعد ما يسيبها نص أهلها؟ 🤔  تابعنا: يوتيوب (القناة): https://"
-  },
-  {
-   "when": "2026-12-08 02:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "7 أكتوبر 1571، في خليج باتراس، حصلت معركة بحرية كبيرة غيّرت صورة العثمانيين في عيون أوروبا"
-  },
-  {
-   "when": "2026-12-08 00:09",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بردية الإضراب، محفوظة في المتحف المصري في تورينو، بتحكي إن العمال في دير المدينة وقفوا الش"
-  },
-  {
-   "when": "2026-12-08 00:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "في يوم من أيام مايو 1560، قبالة جزيرة جربة، اتجمع أسطول أوروبي كبير… ورجع منه القليل 🚢  ال"
-  },
-  {
-   "when": "2026-12-07 23:34",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو لسه ما شفتش: قداش دام الحكم العثماني في الجزائر؟ | الثالثة متوسط  تابعنا: - يوتيوب (الق"
-  },
-  {
-   "when": "2026-12-07 22:10",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة تبقى مركز علم مش مركز حكم؟ 🤔  تابعنا: يوتيوب (القناة): https:/"
-  },
-  {
-   "when": "2026-12-07 22:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إبراهيم باشا وصل قونية… وقعد على ستة أيام من الآستانة ⚔️  في 21 ديسمبر 1832، برّه مدينة قو"
-  },
-  {
-   "when": "2026-12-07 20:36",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 6,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 2,
-   "text": "بقينا موجودين على «أيام» كمان.  لو حابب تتابعنا هناك أو تجرب المنصة، سجل من اللينك ده: htt"
-  },
-  {
-   "when": "2026-12-07 20:10",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة تسلّم من غير ما حد يضرب طلقة؟ 🤔  تابعنا: يوتيوب (القناة): http"
-  },
-  {
-   "when": "2026-12-07 20:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "سليمان القانوني وصل بجيشه لأسوار فيينا… ورجع من غيرها 🏰  في خريف 1529 حاصر الجيش العثماني "
-  },
-  {
-   "when": "2026-12-07 19:20",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 6,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 2,
-   "text": "في صباح ٢ يناير ١٤٩٢، خرج رجل من باب غرناطة على فرس، ومعه حاشية قليلة، والجو بارد.  لم تكن"
-  },
-  {
-   "when": "2026-12-07 19:14",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: The First Strike in History Was in Ancient Egypt #Shorts  تابعنا: -"
-  },
-  {
-   "when": "2026-12-07 19:14",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو لسه ما شفتش: He Lost This Battle and Carved It as a Victory #Shorts  تابعنا: - يوتيوب ("
-  },
-  {
-   "when": "2026-12-07 19:14",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو لسه ما شفتش: Egypt's Greatest King Was a Woman #Shorts  تابعنا: - يوتيوب (القناة): http"
-  },
-  {
-   "when": "2026-12-07 19:14",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: Pharaoh Never Meant \"King\" #Shorts  تابعنا: - يوتيوب (القناة): http"
-  },
-  {
-   "when": "2026-12-07 18:18",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "رمسيس الثاني نقش معركة قادش على جدران المعابد على إنها انتصار ساحق. المؤرخين شايفين الصورة"
-  },
-  {
-   "when": "2026-12-07 18:17",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حاتشبسوت حكمت مصر كملك، مش كملكة. تماثيلها بجسد راجل ولحية مستعارة، وألقابها مكتوبة بصيغة "
-  },
-  {
-   "when": "2026-12-07 18:15",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "كلمة \"فرعون\" نفسها مش اسم ملك، ومعناها \"البيت الكبير\"، يعني القصر، مش الراجل اللي جواه. وا"
-  },
-  {
-   "when": "2026-12-07 18:11",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيمسح ١٦٤ سنة من وش مدينة؟ 🤔  تابعنا: يوتيوب (القناة): https://www.youtube."
-  },
-  {
-   "when": "2026-12-07 18:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "آخر سلطان مملوكي… خسر مصر في معركة واحدة عند جبل المقطم ⚔️  في 22 يناير 1517 (29 ذي الحجة "
-  },
-  {
-   "when": "2026-12-07 17:12",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي إيالة على الحدود تفضل غنية ومستقرة كل ده؟ 🤔  تابعنا: يوتيوب (القناة):"
-  },
-  {
-   "when": "2026-12-07 16:58",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيه تطبيق عربي اسمه «أيام» بيدفع فلوس مقابل المشاهدات.  ترفع فيديو من تصويرك، ولو الناس شا"
-  },
-  {
-   "when": "2026-12-07 16:16",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي مدينة واحدة تبقى مفتاح لمنطقة كاملة؟ 🤔  تابعنا: يوتيوب (القناة): http"
-  },
-  {
-   "when": "2026-12-07 16:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الدولة اللي حكمت مصر والشام 250 سنة… انتهت في معركتين ⚔️  في 24 أغسطس 1516 (25 رجب 922هـ) "
-  },
-  {
-   "when": "2026-12-07 15:40",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: The Pharaohs: The Real Story, Narmer to Cleopatra  تابعنا: - يوتيوب"
-  },
-  {
-   "when": "2026-12-07 15:16",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر المئذنة لوحدها بتقول إيه عن ٩١ سنة؟ 🤔  تابعنا: يوتيوب (القناة): https://www.youtube."
-  },
-  {
-   "when": "2026-12-07 14:18",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيحسم حصار فيه فرق زي ده في المدافع؟ 🤔 اشترك من هنا: https://www.youtube.co"
-  },
-  {
-   "when": "2026-12-07 14:16",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: أشهر مؤرخ عثماني شكّك في العملة #shorts  صفحتنا على أيام: https://a"
-  },
-  {
-   "when": "2026-12-07 14:15",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو لسه ما شفتش: عملة أرطغرل عمرها ٧٠٠ سنة… ومكتوب عليها ٣ كلمات بس #shorts  صفحتنا على أيا"
-  },
-  {
-   "when": "2026-12-07 14:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الشاه إسماعيل… القائد اللي محدش قدر يهزمه قبل كده، أول مرة ينسحب من ميدانه 🐎  في 23 أغسطس "
-  },
-  {
-   "when": "2026-12-07 13:22",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي جيش كبير ينسحب من قلعة صغيرة؟ 🤔 اشترك من هنا: https://www.youtube.co"
-  },
-  {
-   "when": "2026-12-07 12:25",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيفضل من مدينة بعد ٩٠ سنة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/"
-  },
-  {
-   "when": "2026-12-07 12:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تيمورلنك وقف قصاده… والسلطان اللي كان بيحاصر القسطنطينية خرج من الميدان أسير 🐘  في صيف 140"
-  },
-  {
-   "when": "2026-12-07 11:25",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي حصار فاشل يتحوّل لحكاية تتكتب عنها كتب؟ 🤔 اشترك من هنا: https://www."
-  },
-  {
-   "when": "2026-12-07 10:26",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي يخلّي قلعة على الحدود تستحمل جيش كامل ٤٠ يوم؟ 🤔 اشترك من هنا: https://www.y"
-  },
-  {
-   "when": "2026-12-07 10:13",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نابليون قال إن عكا هي اللي وقّفته… مدينة ساحلية صمدت شهرين وخلّته يرجع مصر 🏰  حصار عكا حصل"
-  },
-  {
-   "when": "2026-12-07 09:28",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر سجل زي ده بيكشف إيه عن مدينة عاشت ١٤٥ سنة تحت حكم مختلف؟ 🤔 اشترك من هنا: https://www"
-  },
-  {
-   "when": "2026-12-07 08:29",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة محاصرة تفضل في إيد أصحابها ١٤٥ سنة؟ 🤔 اشترك من هنا: https://ww"
-  },
-  {
-   "when": "2026-12-07 08:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "في أسطورة بتقول إن مفيش حد يقدر ياخد بغداد غير السلطان نفسه… فالسطان راح بنفسه 🏴  حصار بغد"
-  },
-  {
-   "when": "2026-12-07 07:31",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي يخلّي سلطان يغيّر رأيه بعد خمستاشر سنة؟ 🤔 اشترك من هنا: https://www.youtube"
-  },
-  {
-   "when": "2026-12-07 06:30",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر سجل زي ده بيقولنا إيه عن مدينة اتغيّرت في عشرين سنة؟ 🤔 اشترك من هنا: https://www.you"
-  },
-  {
-   "when": "2026-12-07 06:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أول مطبعة بالحرف العربي في الدولة العثمانية… صاحبها كان أسير حرب مجري 🖨️  إبراهيم متفرقة ("
-  },
-  {
-   "when": "2026-12-07 06:00",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو لسه ما شفتش: ليه مفيش مصدر واحد كتب عن أرطغرل؟ | الجزء التاني  صفحتنا على أيام: https:/"
-  },
-  {
-   "when": "2026-12-07 05:30",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر مين اللي بيكسب في حصار زي ده؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCzDdf"
-  },
-  {
-   "when": "2026-12-07 04:31",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي قلعة في نص مستنقع تبقى أهم من مدينة كبيرة؟ 🤔 اشترك من هنا: https://w"
-  },
-  {
-   "when": "2026-12-07 04:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "مدينة قعدت محاصرة حوالي 8 سنين… ونجت لأن عدو جاي من الشرق غيّر كل حسابات السلطان 🏛️  حصار "
-  },
-  {
-   "when": "2026-12-07 03:32",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيتعمل في مدينة لما تتحوّل لقاعدة جيش؟ 🤔 اشترك من هنا: https://www.youtube."
-  },
-  {
-   "when": "2026-12-07 02:34",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نزل دلوقتي: عملة أرطغرل في متحف إسطنبول… دليل حقيقي ولا حكاية؟ . قولي رأيك في التعليقات  ص"
-  },
-  {
-   "when": "2026-12-07 02:31",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة حدودية تفضل محل نزاع سنين؟ 🤔 اشترك من هنا: https://www.youtube"
-  },
-  {
-   "when": "2026-12-07 02:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أول مرة العثمانيين يقعدوا على طربيزة مفاوضات… ويقوموا منها خاسرين أرض 🖋️  معاهدة كارلوفجة "
-  },
-  {
-   "when": "2026-12-07 01:33",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة على الحدود تبقى مركز إدارة عثماني بسرعة كده؟ 🤔 اشترك من هنا: h"
-  },
-  {
-   "when": "2026-12-07 00:32",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر الوصف ده بيقولنا إيه عن مدينة عثمانية؟ 🤔 اشترك من هنا: https://www.youtube.com/chann"
-  },
-  {
-   "when": "2026-12-07 00:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أول مرة العثمانيين يشوفوا بنادق في وشهم… وحصار استمر شهور وفشل 🏰  حصار بلغراد سنة 1440 كان"
-  },
-  {
-   "when": "2026-12-06 23:34",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 7,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 2,
-   "text": "تفتكر إيه اللي بيخلّي قرية تبقى مركز إقليم في نص قرن؟ 🤔 اشترك من هنا: https://www.youtube."
-  },
-  {
-   "when": "2026-12-06 22:36",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر ليه الكوبري بيدي اسم لمدينة كاملة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/U"
-  },
-  {
-   "when": "2026-12-06 22:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٨٠٠ مقاتل… هجموا بالليل على معسكر فيه آلاف، وطار راس ملك الصرب 🌙⚔️  معركة ماريتسا (وتتسمى "
-  },
-  {
-   "when": "2026-12-06 21:35",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيغيّر تركيبة مدينة في قرن واحد؟ 🤔 اشترك من هنا: https://www.youtube.com/ch"
-  },
-  {
-   "when": "2026-12-06 21:14",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نزل دلوقتي: درغوث رئيس: من مجدّف مقيّد بالسلاسل إلى سيف الإسلام المسلول | حكاية مرعب البحر"
-  },
-  {
-   "when": "2026-12-06 20:30",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر الطريق كان أهم من المباني ولا العكس؟ 🤔 اشترك من هنا: https://www.youtube.com/channel"
-  },
-  {
-   "when": "2026-12-06 20:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "آخر حملة صليبية كبيرة في العصور الوسطى… فرسانها جروا ورا المجد لوحدهم، ورجعوا أسرى ⚔️  معر"
-  },
-  {
-   "when": "2026-12-06 19:24",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة تتحول بالشكل ده بعد الفتح؟ 🤔 اشترك من هنا: https://www.youtube"
-  },
-  {
-   "when": "2026-12-06 18:17",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: درغوث رئيس: من مجدّف مقيّد بالسلاسل إلى سيف الإسلام المسلول | حكاية"
-  },
-  {
-   "when": "2026-12-06 18:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "مدينة سابتها البندقية… والسلطان رد عليهم بجملة واحدة 🏰  سالونيك كانت تحت السيطرة العثمانية"
-  },
-  {
-   "when": "2026-12-06 18:03",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي خلّى المدينة تكبر بالسرعة دي؟ 🤔 اشترك من هنا: https://www.youtube.com/chann"
-  },
-  {
-   "when": "2026-12-06 17:07",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر مشروع زي ده لوحده يقدر يبني مدينة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/U"
-  },
-  {
-   "when": "2026-12-06 16:05",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أكبر أسطول جمعته أوروبا… رجع مهزوم في خمس ساعات 🌊  معركة بروزة (بريفيزا) حصلت يوم 28 سبتمب"
-  },
-  {
-   "when": "2026-12-06 16:02",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي دولة تبني مدينة جديدة من الصفر؟ 🤔 اشترك من هنا: https://www.youtube."
-  },
-  {
-   "when": "2026-12-06 15:00",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي هزيمة زي دي توقف تحالف كامل؟ 🤔 اشترك من هنا: https://www.youtube.com"
-  },
-  {
-   "when": "2026-12-06 14:44",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "معركة واحدة غيّرت شكل البلقان… والسلطان نفسه مات فيها وسط جيشه ⚔️  معركة قوصوه (كوسوفو) حص"
-  },
-  {
-   "when": "2026-12-06 13:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر قرار فردي زي ده يقدر يقلب معركة؟ 🤔 اشترك من هنا: https://www.youtube.com/channel/UCz"
-  },
-  {
-   "when": "2026-12-06 12:57",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيحصل لما الوعود تتحوّل لأداة سياسة؟ 🤔 اشترك من هنا: https://www.youtube.co"
-  },
-  {
-   "when": "2026-12-06 12:08",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "راجل بدأ حياته بحّار… والأسطول العثماني كله رفض يبحر من غيره 🌊  درغوث رئيس (بالتركي: تورغو"
-  },
-  {
-   "when": "2026-12-06 11:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 7,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 2,
-   "text": "تفتكر ليه كانت قلعة صغيرة كده صعبة لدرجة دي؟ 🤔 اشترك من هنا: https://www.youtube.com/chann"
-  },
-  {
-   "when": "2026-12-06 10:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي خلّى الجنود دول يكملوا في الخدمة؟ 🤔 اشترك من هنا: https://www.youtube.com/c"
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmVR01frNzj0YI2_GuYfL8H\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AM3CZU1QslgdMA9MzF76taR\"}}"
  ]
 }
