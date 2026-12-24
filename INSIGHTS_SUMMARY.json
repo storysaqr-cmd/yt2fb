@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-23 06:42 UTC",
- "followers_count": 329,
- "fan_count": 329,
+ "generated": "2026-12-24 06:43 UTC",
+ "followers_count": 328,
+ "fan_count": 328,
  "window_days": 14,
  "posts_analysed": 400,
  "daily": [],
  "by_kind": [
   {
    "kind": "فيديو/ريل",
-   "posts": 322,
-   "avg_engagement": 0.05,
+   "posts": 328,
+   "avg_engagement": 0.06,
    "avg_views": null,
    "avg_shares": 0.01
   },
@@ -22,7 +22,7 @@
   },
   {
    "kind": "شير/لينك",
-   "posts": 14,
+   "posts": 8,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -47,31 +47,31 @@
    "posts": 16
   },
   {
+   "hour": 20,
+   "avg_engagement": 0.1,
+   "posts": 21
+  },
+  {
+   "hour": 23,
+   "avg_engagement": 0.06,
+   "posts": 16
+  },
+  {
    "hour": 17,
-   "avg_engagement": 0.07,
-   "posts": 15
+   "avg_engagement": 0.06,
+   "posts": 16
   },
   {
    "hour": 8,
-   "avg_engagement": 0.07,
-   "posts": 15
-  },
-  {
-   "hour": 11,
    "avg_engagement": 0.06,
-   "posts": 18
-  },
-  {
-   "hour": 15,
-   "avg_engagement": 0.05,
-   "posts": 21
+   "posts": 16
   }
  ],
  "best_days": [
   {
    "weekday": "التلات",
-   "avg_engagement": 0.12,
-   "posts": 74
+   "avg_engagement": 0.15,
+   "posts": 62
   },
   {
    "weekday": "الحد",
@@ -84,19 +84,19 @@
    "posts": 42
   },
   {
+   "weekday": "الأربع",
+   "avg_engagement": 0.03,
+   "posts": 88
+  },
+  {
    "weekday": "الجمعة",
    "avg_engagement": 0.02,
    "posts": 52
   },
   {
-   "weekday": "الأربع",
-   "avg_engagement": 0.01,
-   "posts": 78
-  },
-  {
    "weekday": "الخميس",
    "avg_engagement": 0.0,
-   "posts": 54
+   "posts": 56
   },
   {
    "weekday": "السبت",
@@ -122,26 +122,146 @@
   {
    "engagement": 1,
    "kind": "فيديو/ريل",
+   "when": "2026-12-23 23:55",
+   "text": "الملك اللي قاد الحملة على العثمانيين اختفى في ڤارنا وجثته ما اتلقتش أبدًا. سنة ألف وأربعمي",
+   "permalink": "https://www.facebook.com/reel/2967361186975075/"
+  },
+  {
+   "engagement": 1,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-23 20:58",
+   "text": "في زنطة سنة 1109هـ، الأمير يوجين هجم على الجيش العثماني وهو بيعدّي النهر، والصدر الأعظم إل",
+   "permalink": "https://www.facebook.com/reel/1946302736534003/"
+  },
+  {
+   "engagement": 1,
+   "kind": "فيديو/ريل",
    "when": "2026-12-22 20:57",
    "text": "عثمان التاني رجع من حصار خوتين سنة 1030هـ من غير نصر، وبعد شهور الجيش خلعه وقتله.  إيه الل",
    "permalink": "https://www.facebook.com/reel/2223548218265240/"
-  },
-  {
-   "engagement": 1,
-   "kind": "فيديو/ريل",
-   "when": "2026-12-22 17:57",
-   "text": "العثمانيين أخدوا أوترانت في إيطاليا سنة 885هـ، والروايات بتقول إن أكتر من 800 من أهلها اتق",
-   "permalink": "https://www.facebook.com/reel/2639603359863076/"
-  },
-  {
-   "engagement": 1,
-   "kind": "فيديو/ريل",
-   "when": "2026-12-22 15:00",
-   "text": "مراد الأول اتقتل في كوسوڤو سنة 791هـ، وأول مرة سلطان عثماني يموت في معركة، والأمير الصربي ",
-   "permalink": "https://www.facebook.com/reel/1565098598787574/"
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-24 05:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سبعمية فارس صمدوا ست شهور قدّام مية ألف مقاتل وأربعمية سفينة. سنة ألف وخمسمية واتنين وعشري"
+  },
+  {
+   "when": "2026-12-24 02:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "بايزيد الأول وقّف حملة صليبية كاملة عند نيقوبوليس، وبعد المعركة خلّى الأسرى النبلاء يقفوا "
+  },
+  {
+   "when": "2026-12-23 23:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "الملك اللي قاد الحملة على العثمانيين اختفى في ڤارنا وجثته ما اتلقتش أبدًا. سنة ألف وأربعمي"
+  },
+  {
+   "when": "2026-12-23 21:50",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "مين كتب مصر القديمة؟ الحكاية أقدم من مصر نفسها في الكتب: هيرودوت سمعها من الكهنة، وابن عبد"
+  },
+  {
+   "when": "2026-12-23 20:58",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "في زنطة سنة 1109هـ، الأمير يوجين هجم على الجيش العثماني وهو بيعدّي النهر، والصدر الأعظم إل"
+  },
+  {
+   "when": "2026-12-23 18:49",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "مين بيكتب كتاب التاريخ المدرسي؟ مش مؤلف واحد زي ما الناس فاكرة: وزارة ولجان وناشرين، وبعدي"
+  },
+  {
+   "when": "2026-12-23 17:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الشيخ شامل قاوم روسيا 25 سنة من جبال داغستان، واستسلم سنة 1250هـ، ومات في المدينة المنورة "
+  },
+  {
+   "when": "2026-12-23 15:50",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في يوم واحد، ٢٢ ديسمبر: بيتهوفن قدّم السمفونية الخامسة لأول مرة في فيينا، وضابط يهودي اسمه"
+  },
+  {
+   "when": "2026-12-23 14:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إشبيلية سقطت سنة 646هـ بعد حصار 16 شهر، وفرناندو التالت قطع عنها النهر بمراكب، والمدينة سل"
+  },
+  {
+   "when": "2026-12-23 13:04",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في يوم واحد، ٢١ ديسمبر: المايفلاور وصلت شط بليموث، وأول عملية كبيرة في أوروبا اتعملت من غي"
+  },
+  {
+   "when": "2026-12-23 11:59",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "المرينيين حاصروا تلمسان تمانية سنين من سنة 698هـ وبنوا جنبها مدينة كاملة، والسلطان أبو يعق"
+  },
+  {
+   "when": "2026-12-23 08:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الكاهنة هزمت جيش العرب مرة وحكمت المغرب خمس سنين، وفي سنة 84هـ رجع حسان بن النعمان وكسرها "
+  },
   {
    "when": "2026-12-23 05:57",
    "kind": "فيديو/ريل",
@@ -4021,129 +4141,9 @@
    "comments": 0,
    "shares": 0,
    "text": "قبل الأهرام الكبيرة كلها، كان فيه هرم واحد غيّر فكرة البناء في مصر للأبد.  هرم زوسر في سقا"
-  },
-  {
-   "when": "2026-12-08 13:42",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "ليه بيكاسو رسم جورنيكا؟ قصف بلدة إسبانية في أبريل ١٩٣٧، ولوحة ٣ متر ونص في ٧ متر و٧٧، وفيه"
-  },
-  {
-   "when": "2026-12-08 13:19",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٣ أشياء مش طبيعية حصلت في فتح القسطنطينية، ٢٩ مايو ١٤٥٣:  ١) سفن عثمانية عدّت على الأرض. ا"
-  },
-  {
-   "when": "2026-12-08 13:14",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "عندك مطعم أو محل أو صفحة بتبيع؟  كل رسالة بتتأخر عليها، عميل بيروح لحد تاني.  بوت واتساب ب"
-  },
-  {
-   "when": "2026-12-08 13:11",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "وزن كل لينك هو اللي بيحدد نصيب الزوار.  في الفيديو: ٣ لينكات بأوزان (يوتيوب ٣، تيك توك ٢، "
-  },
-  {
-   "when": "2026-12-08 13:10",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو كل لينك بياخد نفس عدد الزوار، يبقى انت مش متحكم في حاجة. «موزّع اللينكات» بيخليك تحدد و"
-  },
-  {
-   "when": "2026-12-08 13:09",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٧ بوستات في الأسبوع = خطة ٧ أيام كاملة.  في الفيديو: مجال «الطبخ المصري»، خدمة «وصفات سريع"
-  },
-  {
-   "when": "2026-12-08 13:08",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "«أنشر إيه النهاردة؟» — السؤال اللي بيوقف أغلب الصفحات.  في التجربة دي: مجال «الطبخ المصري»"
-  },
-  {
-   "when": "2026-12-08 13:03",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بايو واحد مش ماشي على كل منصة: X عندها ١٦٠ حرف، إنستجرام ١٥٠، تيك توك ٨٠.  في الفيديو: كتب"
-  },
-  {
-   "when": "2026-12-08 13:02",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بايو واحد على كل المنصة؟ X عندها ١٦٠ حرف، إنستجرام ١٥٠، تيك توك ٨٠. يعني اللي بيمشي هنا بي"
-  },
-  {
-   "when": "2026-12-08 13:00",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٥٩٦ حرف بقوا ٣ بوستات جاهزة لـ X، كل واحد جوه ٢٨٠ حرف.  في الفيديو: لزقت نص طويل، اخترت X "
-  },
-  {
-   "when": "2026-12-08 12:59",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نص ٥٩٦ حرف، والحد ٢٨٠. بدل ما تقعد تقص وتلزق، «مقسّم البوستات» بيعملها في ثانية.  في التجر"
-  },
-  {
-   "when": "2026-12-08 12:57",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "صورة ٢٨٣ ك.ب بقت ٣٣ ك.ب — وفّرت ٨٨٪.  في الفيديو: اخترت أقصى عرض ١٦٠٠ بكسل (مقال)، الجودة "
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AM3CZU1QslgdMA9MzF76taR\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARaRuWoMQTcrEUpM4kbbNvo\"}}"
  ]
 }
