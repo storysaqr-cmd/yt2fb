@@ -1,35 +1,28 @@
 {
- "generated": "2026-12-24 06:43 UTC",
- "followers_count": 328,
- "fan_count": 328,
+ "generated": "2026-12-25 06:47 UTC",
+ "followers_count": 330,
+ "fan_count": 330,
  "window_days": 14,
- "posts_analysed": 400,
+ "posts_analysed": 300,
  "daily": [],
  "by_kind": [
   {
    "kind": "فيديو/ريل",
-   "posts": 328,
-   "avg_engagement": 0.06,
+   "posts": 268,
+   "avg_engagement": 0.07,
    "avg_views": null,
    "avg_shares": 0.01
   },
   {
    "kind": "صورة/ألبوم",
-   "posts": 59,
+   "posts": 26,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
   },
   {
    "kind": "شير/لينك",
-   "posts": 8,
-   "avg_engagement": 0.0,
-   "avg_views": null,
-   "avg_shares": 0.0
-  },
-  {
-   "kind": "نص",
-   "posts": 5,
+   "posts": 6,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -38,40 +31,40 @@
  "best_hours": [
   {
    "hour": 16,
-   "avg_engagement": 0.33,
-   "posts": 18
+   "avg_engagement": 0.55,
+   "posts": 11
   },
   {
    "hour": 22,
-   "avg_engagement": 0.25,
-   "posts": 16
-  },
-  {
-   "hour": 20,
-   "avg_engagement": 0.1,
-   "posts": 21
+   "avg_engagement": 0.36,
+   "posts": 11
   },
   {
    "hour": 23,
-   "avg_engagement": 0.06,
-   "posts": 16
+   "avg_engagement": 0.17,
+   "posts": 12
   },
   {
-   "hour": 17,
-   "avg_engagement": 0.06,
-   "posts": 16
+   "hour": 20,
+   "avg_engagement": 0.12,
+   "posts": 17
   },
   {
-   "hour": 8,
-   "avg_engagement": 0.06,
-   "posts": 16
+   "hour": 11,
+   "avg_engagement": 0.08,
+   "posts": 13
+  },
+  {
+   "hour": 5,
+   "avg_engagement": 0.08,
+   "posts": 12
   }
  ],
  "best_days": [
   {
    "weekday": "التلات",
-   "avg_engagement": 0.15,
-   "posts": 62
+   "avg_engagement": 0.23,
+   "posts": 39
   },
   {
    "weekday": "الحد",
@@ -85,18 +78,18 @@
   },
   {
    "weekday": "الأربع",
-   "avg_engagement": 0.03,
-   "posts": 88
+   "avg_engagement": 0.05,
+   "posts": 41
   },
   {
    "weekday": "الجمعة",
-   "avg_engagement": 0.02,
-   "posts": 52
+   "avg_engagement": 0.04,
+   "posts": 49
   },
   {
    "weekday": "الخميس",
-   "avg_engagement": 0.0,
-   "posts": 56
+   "avg_engagement": 0.03,
+   "posts": 29
   },
   {
    "weekday": "السبت",
@@ -122,26 +115,146 @@
   {
    "engagement": 1,
    "kind": "فيديو/ريل",
+   "when": "2026-12-25 05:57",
+   "text": "المدافعين كانوا 6703 واحد، منهم 703 فرسان بس، وصمدوا ست شهور قدّام مية ألف مقاتل وأربعمية ",
+   "permalink": "https://www.facebook.com/reel/1704084938164923/"
+  },
+  {
+   "engagement": 1,
+   "kind": "فيديو/ريل",
+   "when": "2026-12-24 23:56",
+   "text": "في جربة سنة 967هـ، الأسطول العثماني دمّر 60 سفينة مسيحية في خمس أيام، وخسروا بين تسعة وتما",
+   "permalink": "https://www.facebook.com/reel/1179458654705437/"
+  },
+  {
+   "engagement": 1,
+   "kind": "فيديو/ريل",
    "when": "2026-12-23 23:55",
    "text": "الملك اللي قاد الحملة على العثمانيين اختفى في ڤارنا وجثته ما اتلقتش أبدًا. سنة ألف وأربعمي",
    "permalink": "https://www.facebook.com/reel/2967361186975075/"
-  },
-  {
-   "engagement": 1,
-   "kind": "فيديو/ريل",
-   "when": "2026-12-23 20:58",
-   "text": "في زنطة سنة 1109هـ، الأمير يوجين هجم على الجيش العثماني وهو بيعدّي النهر، والصدر الأعظم إل",
-   "permalink": "https://www.facebook.com/reel/1946302736534003/"
-  },
-  {
-   "engagement": 1,
-   "kind": "فيديو/ريل",
-   "when": "2026-12-22 20:57",
-   "text": "عثمان التاني رجع من حصار خوتين سنة 1030هـ من غير نصر، وبعد شهور الجيش خلعه وقتله.  إيه الل",
-   "permalink": "https://www.facebook.com/reel/2223548218265240/"
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-25 05:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "المدافعين كانوا 6703 واحد، منهم 703 فرسان بس، وصمدوا ست شهور قدّام مية ألف مقاتل وأربعمية "
+  },
+  {
+   "when": "2026-12-25 02:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "مراد الرابع خسر وزيرين أعظم في أربع شهور، وحاصر بغداد سنة 1048هـ 40 يوم، والمدينة سلمت بعد"
+  },
+  {
+   "when": "2026-12-24 23:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "في جربة سنة 967هـ، الأسطول العثماني دمّر 60 سفينة مسيحية في خمس أيام، وخسروا بين تسعة وتما"
+  },
+  {
+   "when": "2026-12-24 21:39",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "مين كتب تاريخ مصر؟ الجزء السادس والأخير بيقفل السلسلة على سؤال واحد: الورق اللي بيحكي تاري"
+  },
+  {
+   "when": "2026-12-24 20:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "خمسة وتلاتين ألف مقاتل عثماني انسحبوا من مالطة سنة 973هـ قدّام ألفين ونص مدافع، بعد تلات ش"
+  },
+  {
+   "when": "2026-12-24 18:38",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في جنوب سقارة، تحت الأرض بـ١١ متر، حجرة قعدت مقفولة ٣٢٠٠ سنة. جواها تابوت جرانيت وردي باسم"
+  },
+  {
+   "when": "2026-12-24 17:59",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "سلطان المماليك قانصوه الغوري مات في يوم مرج دابق سنة 922هـ، وسليم الأول كسب المعركة في يوم"
+  },
+  {
+   "when": "2026-12-24 15:46",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "القدس اتفتحت من غير معركة — واللي وقف في وش صلاح الدين مكانش ريتشارد.  تكملة الحكاية من بع"
+  },
+  {
+   "when": "2026-12-24 15:00",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "إسماعيل الشاه اتجرح في چالديران وكاد يتأسر، وجيشه ما كانش عنده مدفع واحد. سنة ألف وخمسمية "
+  },
+  {
+   "when": "2026-12-24 12:32",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "صلاح الدين قضى ١٢ سنة بيحارب مسلمين — والحكاية اللي محدش بيقولها.  الحلقة بتبدأ من يوم حطي"
+  },
+  {
+   "when": "2026-12-24 12:00",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "بربروسا غلّب أسطول أوروبي أكبر منه وخسر أربعمية واحد بس. سنة ألف وخمسمية وتمانين ميلادي، ف"
+  },
+  {
+   "when": "2026-12-24 08:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في ليبانتو، العثمانيين خسروا ميتين سفينة في يوم واحد. سنة ألف وخمسمية وواحد وسبعين ميلادي،"
+  },
   {
    "when": "2026-12-24 05:54",
    "kind": "فيديو/ريل",
@@ -3021,1129 +3134,9 @@
    "comments": 0,
    "shares": 0,
    "text": "معركة بروزة ٢٨ سبتمبر ١٥٣٨: خير الدين بربروس بـ١٢٢ سفينة ضد العصبة المقدسة بقيادة أندريا د"
-  },
-  {
-   "when": "2026-12-11 02:14",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الأسطول اتحبس في البصرة ومهمته السويس، سيدي علي رئيس استلم ١٥ سفينة فبراير ١٥٥٤ وخرج ٢ يول"
-  },
-  {
-   "when": "2026-12-11 02:07",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "جيش دخل بغداد من غير معركة… والحامية هربت وسابت المدينة من غير دفاع 🏰  فتح بغداد 1534 بقيا"
-  },
-  {
-   "when": "2026-12-11 01:13",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "كوچي بك طلع في الحس أودة وتقرّب من مراد الرابع وكتب رسايل نصيحة في إدارة الدولة لمراد الرا"
-  },
-  {
-   "when": "2026-12-11 00:14",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي حد يكتب في كل حاجة؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104879"
-  },
-  {
-   "when": "2026-12-11 00:07",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أول معركة بحرية في التاريخ بالمدافع… والسفن بتضرب بالنار على الماية 🔥  معركة زونكيو (أو زو"
-  },
-  {
-   "when": "2026-12-10 23:48",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حلف ملك المجر على الإنجيل، والسلطان مراد التاني على القرآن، إن الصلح يستمر 10 سنين… وبعد أ"
-  },
-  {
-   "when": "2026-12-10 23:11",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي حد يمشي عمره كله يسجل؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104"
-  },
-  {
-   "when": "2026-12-10 22:12",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيوقف جيش؟ السور ولا الوقت؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=1048"
-  },
-  {
-   "when": "2026-12-10 21:07",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي خريطة تبقى سلاح؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104879 كت"
-  },
-  {
-   "when": "2026-12-10 20:03",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيفضل من مدينة بعد معركة؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104879"
-  },
-  {
-   "when": "2026-12-10 19:36",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "مجلس غزوات | الحلقة الأولى: سليمان القانوني بيحاسب الناس على الجزمة  ارطغرل وعثمان وبامسي "
-  },
-  {
-   "when": "2026-12-10 19:03",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "اللي بيوقف مشروع دولة: الخريطة ولا الناس؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv"
-  },
-  {
-   "when": "2026-12-10 19:02",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٧٠ ألف مقاتل عثماني نزلوا على جزيرة صغيرة… وخرجوا منها مهزومين ⚔️  حصار مالطا 1565: الدولة"
-  },
-  {
-   "when": "2026-12-10 19:02",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حتشبسوت وإخناتون وتوت عنخ آمون ورمسيس الثاني، أربع حكايات من مصر القديمة، وكل واحدة فيها و"
-  },
-  {
-   "when": "2026-12-10 17:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيضيع أكتر في الحرب؟ الحجر ولا الورق؟ 🤔  أيام: https://ayyam.com/login?mode=creat"
-  },
-  {
-   "when": "2026-12-10 17:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "ساعتين بس… وبعدها مملكة المجر مابقتش موجودة، وملكها اتلقّى جثته غرقان في مستنقع بعد أسابيع"
-  },
-  {
-   "when": "2026-12-10 16:57",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيبني مدينة؟ الجامع ولا السوق؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=1"
-  },
-  {
-   "when": "2026-12-10 15:52",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو المصادر اختلفت على السنة، تثق في مين؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv="
-  },
-  {
-   "when": "2026-12-10 15:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "العثمانيين نزلوا إيطاليا سنة 1480… وكانوا ناويين يوصلوا روما، وروما نفسها بدأت تجهز خطة إخ"
-  },
-  {
-   "when": "2026-12-10 14:50",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي واحد يموت وهو كاسب؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104879"
-  },
-  {
-   "when": "2026-12-10 13:46",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي واحد يطلع من هزيمة لقمة؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=1"
-  },
-  {
-   "when": "2026-12-10 13:38",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "في سنة ١٠٨٥ سقطت طليطلة في إيد ألفونسو السادس، وملوك الطوائف فزعوا. ممالك صغيرة، وثروة كبي"
-  },
-  {
-   "when": "2026-12-10 13:05",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "السلطان سليمان دخل بودا بجملة واحدة: «لسه الحساء الأسود جاي»… وجنوده كانوا بيدخلوا القلعة "
-  },
-  {
-   "when": "2026-12-10 12:42",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر اللي بيثبت حق واحد: السيف ولا الدفتر؟ 🤔  أيام: https://ayyam.com/login?mode=create&i"
-  },
-  {
-   "when": "2026-12-10 11:40",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي بطل يفتح مدينة وميكسبش حكمها؟ 🤔  أيام: https://ayyam.com/login?mode=create&"
-  },
-  {
-   "when": "2026-12-10 11:05",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "السلطان سليمان القانوني مات وسط حصار… والجيش كمّل يقاتل 3 أسابيع وهو ميت ومحدش عارف ⚔️  حص"
-  },
-  {
-   "when": "2026-12-10 10:37",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "المعتمد بن عباد طلب النجدة… فمات في المنفى.  سنة ١٠٨٥ سقطت طليطلة، وملوك الطوائف بعتوا لِي"
-  },
-  {
-   "when": "2026-12-10 09:32",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيحكم مدينة: السيف ولا العدّ؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=10"
-  },
-  {
-   "when": "2026-12-10 09:20",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٨٠٠ مقاتل عثماني هجموا بالليل على جيش من ٧٠ ألف… والجيش الكبير اتمحى وهو نايم ⚔️  معركة ما"
-  },
-  {
-   "when": "2026-12-10 08:32",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر اللي بيفتح مدينة: المدفع ولا الصبر؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv"
-  },
-  {
-   "when": "2026-12-10 07:30",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي قلعة تقف ٢٤ سنة؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104879 كت"
-  },
-  {
-   "when": "2026-12-10 06:26",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيفضل بعد قلعة تسقط: السور ولا الدفتر؟ 🤔  أيام: https://ayyam.com/login?mode=crea"
-  },
-  {
-   "when": "2026-12-10 06:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إسبانيا احتلت تونس سنة 1573… وبعدها بسنة واحدة العثمانيين رجعوها بأسطول 283 سفينة و100 ألف"
-  },
-  {
-   "when": "2026-12-10 05:23",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيسقط الأول: العاصمة ولا القلعة؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv"
-  },
-  {
-   "when": "2026-12-10 04:20",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي دولة تعرض السلام قبل السيف؟ 🤔  أيام: https://ayyam.com/login?mode=create&in"
-  },
-  {
-   "when": "2026-12-10 04:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "في يوم واحد بس… الفاتح محا جيش أوزون حسن تقريباً بالكامل ⚔️  معركة أوتلق بلي (وتتسمى كمان "
-  },
-  {
-   "when": "2026-12-10 03:15",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي واحد يبني أحسن حاجة عنده في الآخر؟ 🤔  أيام: https://ayyam.com/login?mode=cr"
-  },
-  {
-   "when": "2026-12-10 02:11",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي واحد يسمي أعظم شغله تمرين؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv"
-  },
-  {
-   "when": "2026-12-10 02:05",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "السلطان اللي فتح القسطنطينية حاصر بلغراد 18 يوم… ورجع من غيرها، والقائد اللي كسر حصاره مات"
-  },
-  {
-   "when": "2026-12-10 01:10",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو الحكاية والوثيقة اختلفوا، تصدّق مين؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=1"
-  },
-  {
-   "when": "2026-12-10 00:07",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي معركة بحرية تحدد مصير دولة؟ 🤔  أيام: https://ayyam.com/login?mode=create&in"
-  },
-  {
-   "when": "2026-12-10 00:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أول هزيمة كبيرة في تاريخ العثمانيين ماحصلتش قدام جيش أقوى… حصلت لأن ١٨ ألف فارس سابوا قائد"
-  },
-  {
-   "when": "2026-12-09 23:04",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر الأسطول بيحمي حدود، ولا بيحمي ناس؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv="
-  },
-  {
-   "when": "2026-12-09 22:04",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي اسم واحد يتغير لما دولة تتبناه؟ 🤔  أيام: https://ayyam.com/login?mode=creat"
-  },
-  {
-   "when": "2026-12-09 22:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أكبر أسطول عثماني يتبعت للمحيط الهندي: وصل لسواحل الهند علشان يضرب البرتغاليين 🌊  حصار ديو"
-  },
-  {
-   "when": "2026-12-09 20:59",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو مشيت في مدينة، تعرف من الحجر إنها كانت عثمانية؟ 🤔  أيام: https://ayyam.com/login?mode=c"
-  },
-  {
-   "when": "2026-12-09 20:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تلات أيام قتال متواصل، ما وقفوش حتى بالليل 🔥  معركة قوصوه الثانية وقعت في سهل قوصوه (كوسوف"
-  },
-  {
-   "when": "2026-12-09 19:54",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر اللي بيسقط: المدينة ولا حكايتها؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=10"
-  },
-  {
-   "when": "2026-12-09 18:53",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي مدينة تبقى مركز حكم مش مجرد قلعة؟ 🤔  أيام: https://ayyam.com/login?mode=cre"
-  },
-  {
-   "when": "2026-12-09 18:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "معركة بحرية خلصت في 5 ساعات، وأوروبا كلها اتفزعت منها ⚓  معركة بروزة (بريفيزا) وقعت يوم 28"
-  },
-  {
-   "when": "2026-12-09 17:46",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي مدينة تسيب مفتاحها من غير حرب؟ 🤔  أيام: https://ayyam.com/login?mode=create"
-  },
-  {
-   "when": "2026-12-09 16:44",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر مدينة بتفضل متنوعة إزاي مع الزمن؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=1"
-  },
-  {
-   "when": "2026-12-09 16:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "145 يوم صمدت فيهم مدينة قدام جيشين: الروسي والروماني 🛡️  حصار بلفن (أو پليڤين) كان المعركة"
-  },
-  {
-   "when": "2026-12-09 15:46",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "ليه كوبري واحد يقدر يمثل مدينة كاملة؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv=104"
-  },
-  {
-   "when": "2026-12-09 14:59",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "صاحب مطعم أو كافيه؟ العميل بيسأل عن المنيو والأسعار وأنت مشغول؟  باكدج يخلي مطعمك يشتغل لو"
-  },
-  {
-   "when": "2026-12-09 14:58",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "عندك محل ومش عارف تعرض بضاعتك صح؟  باكدج كامل يخلي محلك يبان محترم على النت: لوجو، وموقع ب"
-  },
-  {
-   "when": "2026-12-09 14:52",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "المصادر بتذكر 70 يوم و40 يوم، وبعدها راتنجات وأعشاب ودهون، وبعدها لف بالكتان طبقة ورا طبقة"
-  },
-  {
-   "when": "2026-12-09 14:52",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تقويم من 12 شهر في 30 يوم، زائد 5 أيام، يعني 365 يوم.  وتلات فصول: الفيضان والبذر والحصاد."
-  },
-  {
-   "when": "2026-12-09 14:52",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "توت عنخ آمون حكم وهو طفل، ومات وعنده حوالي 19 سنة.  أشهر ملك في التاريخ، بسبب مقبرته مش بس"
-  },
-  {
-   "when": "2026-12-09 14:51",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حوالي 1650 سنة قبل الميلاد، دخل ناس من الشرق اسمهم الهكسوس وسيطروا على الدلتا، ومصر اتقسمت"
-  },
-  {
-   "when": "2026-12-09 14:45",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي مدينة تتسمى باسم حاجة واحدة بس؟ 🤔  أيام: https://ayyam.com/login?mode=creat"
-  },
-  {
-   "when": "2026-12-09 14:34",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فاتورة تطلع من موبايلك، ومحلك يبقى نظامي  لو عندك محل أو شركة صغيرة، الفاتورة الورقية بقت "
-  },
-  {
-   "when": "2026-12-09 14:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أسطول من 18 سفينة حربية دخل مضيق الدردنيل علشان يوصل إسطنبول... وغرقت منه سفن في يوم واحد "
-  },
-  {
-   "when": "2026-12-09 13:49",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر اللي بيفضل من حرب: الأسوار ولا الناس؟ 🤔  أيام: https://ayyam.com/login?mode=create&i"
-  },
-  {
-   "when": "2026-12-09 13:20",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "برنامج المخازن مربوط بالفاتورة الإلكترونية  عندك مخزن ومش عارف الكميات الحقيقية اللي فيه؟ "
-  },
-  {
-   "when": "2026-12-09 13:20",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "برنامج كشف الحساب وحسابات العملاء  عندك عملاء كتير وبتحصّل وتنسى مين دفع ومين لسه عليه؟  ا"
-  },
-  {
-   "when": "2026-12-09 13:20",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "برنامج فاتورة إلكترونية جاهز لمحلك  بتعمل فاتورة كل يوم ومحتاج تطبعها وتبعتها للعميل؟  الب"
-  },
-  {
-   "when": "2026-12-09 13:06",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: ٢٩ مايو ١٤٥٣ — اليوم اللي اتغيرت فيه الخريطة  سقوط القسطنطينية في ت"
-  },
-  {
-   "when": "2026-12-09 13:05",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: دولة عاشت ٦٠٠ سنة… سقطت بتلات أسباب  ضعف الحكم، والفساد، والتأخر عن"
-  },
-  {
-   "when": "2026-12-09 13:04",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 1,
-   "reactions": 1,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: مكانة الجزائر الدولية وعلاقاتها الخارجية | الثالثة متوسط | درس كامل"
-  },
-  {
-   "when": "2026-12-09 12:52",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إزاي جزيرة واحدة تحمل ٣٩٠ سنة من تاريخ دولة؟ 🤔  أيام: https://ayyam.com/login?mode=create&"
-  },
-  {
-   "when": "2026-12-09 12:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حصار استمر 11 شهر على آخر قلعة مسيحية في قبرص 🏰  حصار فاماغوستا بدأ يوم 17 سبتمبر 1570 وان"
-  },
-  {
-   "when": "2026-12-09 11:49",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي جزيرة صغيرة توقف جيش كبير شهور؟ 🤔  أيام: https://ayyam.com/login?mode=creat"
-  },
-  {
-   "when": "2026-12-09 11:16",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: ٤٦ سنة في الحكم… والبحر بقى بتاعه  تابعنا: - يوتيوب (القناة): https"
-  },
-  {
-   "when": "2026-12-09 11:16",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نزل دلوقتي: البحر اتقفل… فمشّوا السفن على البر . قولي رأيك في التعليقات  تابعنا: - يوتيوب "
-  },
-  {
-   "when": "2026-12-09 11:16",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فيديو جديد على القناة: خيمة فيها حصانين… وبعدها إمبراطورية ٦٠٠ سنة  تابعنا: - يوتيوب (القن"
-  },
-  {
-   "when": "2026-12-09 10:33",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيفضل من مدينة مينا بعد ٤٠٠ سنة حكم؟ 🤔  أيام: https://ayyam.com/login?mode="
-  },
-  {
-   "when": "2026-12-09 10:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أكبر حملة صليبية في زمانها خلصت في يوم واحد على الدانوب 🏰  معركة نيقوبوليس وقعت يوم 25 سبت"
-  },
-  {
-   "when": "2026-12-09 09:32",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي كوبري واحد يبقى أشهر من مدينة كاملة؟ 🤔  أيام: https://ayyam.com/login?mode="
-  },
-  {
-   "when": "2026-12-09 08:30",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو رحالة دخل مدينتك النهاردة، هيكتب إيه؟ 🤔  أيام: https://ayyam.com/login?mode=create&inv="
-  },
-  {
-   "when": "2026-12-09 08:02",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "المعركة اللي مات فيها قايد الجنبين: سلطان العثمانيين اتقتل بخنجر، وأمير الصرب اتأسر وقتلوه"
-  },
-  {
-   "when": "2026-12-09 07:30",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي مدينة تتحول لثكنة كبيرة بدل ما تبقى سوق؟ 🤔  أيام: https://ayyam.com/login?m"
-  },
-  {
-   "when": "2026-12-09 06:31",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "إيه اللي بيخلي مدينة واحدة تقف ٨١ سنة في وش دولة بحالها؟ 🤔  أيام: https://ayyam.com/login?"
-  },
-  {
-   "when": "2026-12-09 05:29",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو حيطة اتقسمت لآلاف قطعة، مين اللي شايل الشكل، القطعة ولا الحيطة؟ 🤔  أيام: https://ayyam."
-  },
-  {
-   "when": "2026-12-09 04:31",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو تقدر تعمل آلة تتحرك بالميه من غير كهربا، هتعملها تعمل إيه؟ 🤔  أيام: https://ayyam.com/l"
-  },
-  {
-   "when": "2026-12-09 03:34",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي دولة تصرف كل ده على قلعة بعيدة؟ 🤔  أيام: https://ayyam.com/login?mode"
-  },
-  {
-   "when": "2026-12-09 02:33",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي قلعة واحدة تتحول لهدف دولة كاملة؟ 🤔  أيام: https://ayyam.com/login?mo"
-  },
-  {
-   "when": "2026-12-09 01:34",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيفضل من مدينة بعد ٤٠٢ سنة؟ 🤔  أيام: https://ayyam.com/login?mode=create&in"
-  },
-  {
-   "when": "2026-12-09 00:34",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي مدينة تجارة تكبر بالسرعة دي؟ 🤔  أيام: https://ayyam.com/login?mode=cr"
-  },
-  {
-   "when": "2026-12-08 23:49",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "نزل دلوقتي: الفراعنة: الحكاية الحقيقية | من أول ملك موحّد لأول هرم في التاريخ . قولي رأيك "
-  },
-  {
-   "when": "2026-12-08 23:37",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي مدينة تبقى نقطة تجمع في وقت انكسار؟ 🤔  أيام: https://ayyam.com/login?"
-  },
-  {
-   "when": "2026-12-08 22:39",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي مدينة تتحول لهدف في كل حرب؟ 🤔  تابعنا: يوتيوب (القناة): https://www.y"
-  },
-  {
-   "when": "2026-12-08 22:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بنت يونانية اتاخدت وهي عندها ١٥ سنة واتباعت في إسطنبول… وبعدها حكمت الدولة العثمانية من ور"
-  },
-  {
-   "when": "2026-12-08 21:39",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلي والي على الحدود يقدر يتمرد على الدولة؟ 🤔  تابعنا: يوتيوب (القناة): ht"
-  },
-  {
-   "when": "2026-12-08 20:42",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيفضل من مدينة بعد ما تفقد أغلب أهلها؟ 🤔  تابعنا: يوتيوب (القناة): https://"
-  },
-  {
-   "when": "2026-12-08 20:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "قصر بدأ بناؤه بعد فتح القسطنطينية بست سنين… وفضل بيت السلاطين أربع قرون 🏛️  قصر طوب قابي ف"
-  },
-  {
-   "when": "2026-12-08 19:59",
-   "kind": "نص",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أكتوبر ٧٣٢. بين مدينتي تور وبواتييه في فرنسا، جيش أموي جاي من الأندلس بقيادة عبد الرحمن ال"
-  },
-  {
-   "when": "2026-12-08 19:42",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيحوّل مدينة من حصن لمركز تجارة وعلم في قرن؟ 🤔  تابعنا: يوتيوب (القناة): ht"
-  },
-  {
-   "when": "2026-12-08 18:59",
-   "kind": "نص",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "قادش، حوالي ١٢٧٤ قبل الميلاد، على نهر العاصي. رمسيس التاني خرج بجيشه، والحيثيين بقيادة موا"
-  },
-  {
-   "when": "2026-12-08 18:53",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة تبقى قاعدة انطلاق لغزو منطقة كاملة؟ 🤔  تابعنا: يوتيوب (القناة)"
-  },
-  {
-   "when": "2026-12-08 18:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "أسطول ضخم راسي في خليج… وفي ساعات قليلة بقى حطام. ومعركة واحدة غيّرت خريطة البحر المتوسط ك"
-  },
-  {
-   "when": "2026-12-08 17:59",
-   "kind": "نص",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٣ سبتمبر ١٢٦٠، سهل عين جالوت بين بيسان ونابلس. أول مرة المغول يتلقوا هزيمة قاسية، واللي كس"
-  },
-  {
-   "when": "2026-12-08 17:41",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة تجمع ١٢٩ جامع وطريق قوافل في نفس المكان؟ 🤔  تابعنا: يوتيوب (ال"
-  },
-  {
-   "when": "2026-12-08 16:59",
-   "kind": "نص",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "فبراير ١٢٥٠. ملك فرنسا لويس التاسع جاي على مصر بحملة صليبية كاملة، أسطول وفرسان ونبلاء، وا"
-  },
-  {
-   "when": "2026-12-08 16:42",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة تصمد قدام ٣٩٠ مدفع؟ 🤔  تابعنا: يوتيوب (القناة): https://www.yo"
-  },
-  {
-   "when": "2026-12-08 16:04",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تاجر صغير من جزيرة في بحر إيجة… بقى اسمه بيرعب أوروبا كلها، ولحد النهارده البحر المتوسط عن"
-  },
-  {
-   "when": "2026-12-08 16:00",
-   "kind": "نص",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "في سنة ١٤٠٢، اتنين من أعظم قوّاد زمانهم اتقابلوا في سهل چوبوك شمال شرق أنقرة: السلطان بايز"
-  },
-  {
-   "when": "2026-12-08 15:40",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة تتبدّل بين دولتين كذا مرة في سنتين؟ 🤔  تابعنا: يوتيوب (القناة)"
-  },
-  {
-   "when": "2026-12-08 14:58",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "لو ألفونسو السادس كمّل، مكانش فيه أندلس بعد ١٠٨٦.  في ٢٣ أكتوبر ١٠٨٦ (١٢ رجب ٤٧٩هـ) اتقابل"
-  },
-  {
-   "when": "2026-12-08 14:41",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تفتكر إيه اللي بيخلّي مدينة تتبدّل إيديها كده في أقل من سنة؟ 🤔  تابعنا: يوتيوب (القناة): h"
-  },
-  {
-   "when": "2026-12-08 14:03",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بنت من البندقية اتخطفت واتباعت في سوق العبيد… وبعدها بقت أقوى امرأة في الدولة العثمانية، و"
-  },
-  {
-   "when": "2026-12-08 13:59",
-   "kind": "شير/لينك",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "قبل الأهرام الكبيرة كلها، كان فيه هرم واحد غيّر فكرة البناء في مصر للأبد.  هرم زوسر في سقا"
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARaRuWoMQTcrEUpM4kbbNvo\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ABPP5sFFooT2gSVOLQYb4sv\"}}"
  ]
 }
