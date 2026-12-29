@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-28 15:16 UTC",
- "followers_count": 364,
- "fan_count": 364,
+ "generated": "2026-12-29 14:21 UTC",
+ "followers_count": 362,
+ "fan_count": 362,
  "window_days": 14,
  "posts_analysed": 300,
  "daily": [],
  "by_kind": [
   {
    "kind": "فيديو/ريل",
-   "posts": 276,
+   "posts": 277,
    "avg_engagement": 0.11,
    "avg_views": null,
    "avg_shares": 0.01
@@ -22,7 +22,7 @@
   },
   {
    "kind": "صورة/ألبوم",
-   "posts": 16,
+   "posts": 15,
    "avg_engagement": 0.0,
    "avg_views": null,
    "avg_shares": 0.0
@@ -41,18 +41,18 @@
   },
   {
    "hour": 23,
-   "avg_engagement": 0.5,
-   "posts": 14
+   "avg_engagement": 0.47,
+   "posts": 15
   },
   {
    "hour": 20,
-   "avg_engagement": 0.14,
-   "posts": 21
+   "avg_engagement": 0.2,
+   "posts": 20
   },
   {
    "hour": 11,
-   "avg_engagement": 0.12,
-   "posts": 25
+   "avg_engagement": 0.11,
+   "posts": 27
   },
   {
    "hour": 12,
@@ -68,8 +68,8 @@
   },
   {
    "weekday": "التلات",
-   "avg_engagement": 0.23,
-   "posts": 39
+   "avg_engagement": 0.2,
+   "posts": 46
   },
   {
    "weekday": "الحد",
@@ -77,19 +77,19 @@
    "posts": 76
   },
   {
+   "weekday": "الاتنين",
+   "avg_engagement": 0.05,
+   "posts": 55
+  },
+  {
    "weekday": "الأربع",
    "avg_engagement": 0.05,
    "posts": 41
   },
   {
-   "weekday": "الاتنين",
-   "avg_engagement": 0.04,
-   "posts": 51
-  },
-  {
    "weekday": "السبت",
-   "avg_engagement": 0.03,
-   "posts": 36
+   "avg_engagement": 0.04,
+   "posts": 25
   },
   {
    "weekday": "الخميس",
@@ -129,12 +129,122 @@
   {
    "engagement": 1,
    "kind": "فيديو/ريل",
-   "when": "2026-12-27 20:54",
-   "text": "في عهد عبد الحميد الأول، معاهدة كوتشوك قاينارجه أنهت الحرب بين العثمانيين وروسيا سنة 1188ه",
-   "permalink": "https://www.facebook.com/reel/1746917767052620/"
+   "when": "2026-12-28 20:56",
+   "text": "محمد علي باشا دعا زعماء المماليك لوليمة في القلعة سنة 1811، ومحدش رجع منهم غير واحد. الولي",
+   "permalink": "https://www.facebook.com/reel/1169715826039145/"
   }
  ],
  "posts": [
+  {
+   "when": "2026-12-29 14:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "جيش بني أمية نزل عند نهر الخازر في العراق سنة 66 هجري، وقايدهم عبيد الله بن زياد. الطرف ال"
+  },
+  {
+   "when": "2026-12-29 11:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "صلاح الدين حاصر قلعة الكرك في نوفمبر 1183 لأن صاحبها رينو دي شاتيون كان بيغير على قوافله، "
+  },
+  {
+   "when": "2026-12-29 11:02",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "واحد كان بياكل ويصلي ويحارب جنب عثمان، وبالليل يبعت كل سر للمغول. عايش جوه القبيلة سنين وم"
+  },
+  {
+   "when": "2026-12-29 08:58",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في يوليو 1798، فرسان المماليك دخلوا على مربعات الجيش الفرنساوي عند إمبابة، والرصاص قطعهم ق"
+  },
+  {
+   "when": "2026-12-29 05:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "السلاجقة كسبوا جيش مسعود بن محمود سنة 1040 من غير معركة حاسمة: قطعوا عنه الماء والعلف، واس"
+  },
+  {
+   "when": "2026-12-29 02:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في يناير سنة 930، القرامطة دخلوا مكة وشالوا الحجر الأسود معاهم، وحاولوا يحوّلوا الحج ناحيت"
+  },
+  {
+   "when": "2026-12-29 00:02",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "محمد منير مشي، بس ساب حوارين اتعملوا في بيته: واحد مع لميس الحديدي في برنامج «الصورة» على "
+  },
+  {
+   "when": "2026-12-28 23:54",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "البرامكة عيلة من بلخ خدمت العباسيين، وفي ليلة واحدة سنة 187 هجري أمر هارون الرشيد بالقبض ع"
+  },
+  {
+   "when": "2026-12-28 22:01",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "أكتر شغلانة اتصورت في الأفلام وأقل واحدة بتشبه الأفلام. الجاسوسية الحقيقية مش مطاردات، هي "
+  },
+  {
+   "when": "2026-12-28 20:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 1,
+   "reactions": 1,
+   "comments": 0,
+   "shares": 0,
+   "text": "محمد علي باشا دعا زعماء المماليك لوليمة في القلعة سنة 1811، ومحدش رجع منهم غير واحد. الولي"
+  },
+  {
+   "when": "2026-12-28 18:00",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "قتيبة بن مسلم لف بجيشه ناحية سمرقند سنة 93 هجري بعد ما طلبوا يرجعوا، ودخلها بصلح… وقعد. أه"
+  },
   {
    "when": "2026-12-28 17:05",
    "kind": "فيديو/ريل",
@@ -3024,119 +3134,9 @@
    "comments": 0,
    "shares": 0,
    "text": "الجزء ١ من ٧: حكاية اتكتبت بأمر البلاط  إيه أول حاجة لفتت نظرك في الفيديو؟ قولي في التعليق"
-  },
-  {
-   "when": "2026-12-12 22:44",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حصار بودا ١٨ يونيو–٩ سبتمبر ١٦٨٦: جيش الحلف المقدس ٦٥–١٠٠ ألف ضد حامية أقل من ٧ آلاف، وسقو"
-  },
-  {
-   "when": "2026-12-12 21:57",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الحكاية لما تخرج من الكتاب بتبقى صورة وسياحة وتلفزيون… والسؤال مين صاحبها؟  الجزء السادس و"
-  },
-  {
-   "when": "2026-12-12 21:40",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "معركة كرزتس ٢٤–٢٦ أكتوبر ١٥٩٦ في المجر: محمد الثالث ضد جيش هابسبورج، وانتهت بانتصار عثماني"
-  },
-  {
-   "when": "2026-12-12 21:23",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "٢٥ نوفمبر ١٤٩١، اتفاقية تسليم غرناطة اتوقعت بين أبو عبد الله محمد الثاني عشر (عبد الله الص"
-  },
-  {
-   "when": "2026-12-12 20:40",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "هل دورة الأسرات صينية بس؟ ابن خلدون وشياوغانغ | تاريخ الصين ٥ من ٦  إيه أول حاجة لفتت نظرك"
-  },
-  {
-   "when": "2026-12-12 20:38",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حصار أسترگون ٢٥ يوليو–١٠ أغسطس ١٥٤٣ في المجر: سليمان القانوني، وانتهى بسقوط المدينة في أسب"
-  },
-  {
-   "when": "2026-12-12 19:43",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "تاريخ الصين | الجزء 4: الحرب، والحراس، والانفتاح  إيه أول حاجة لفتت نظرك في الفيديو؟ قولي "
-  },
-  {
-   "when": "2026-12-12 19:32",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حصار نيس ٦–٢٢ أغسطس ١٥٤٣: خير الدين بربروس مع الأسطول الفرنسي ضد مدينة نيس، والقلعة صمدت و"
-  },
-  {
-   "when": "2026-12-12 18:35",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الحلقة الكاملة عن الإنكشارية: • الإنكشارية: الجيش اللي قتل سلطانه  إيه أول حاجة لفتت نظرك "
-  },
-  {
-   "when": "2026-12-12 18:34",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "الحلقة الكاملة عن الإنكشارية: • الإنكشارية: الجيش اللي قتل سلطانه  إيه أول حاجة لفتت نظرك "
-  },
-  {
-   "when": "2026-12-12 18:34",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "مين بيقدر يعدّل من غير ما يهدم؟ حكاية الصين من دينغ للنهارده  إيه أول حاجة لفتت نظرك في ال"
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ahgz8K5G8rThJqlizWJU9By\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A2ihA7Iz2NmBNTkv1NcnORp\"}}"
  ]
 }
