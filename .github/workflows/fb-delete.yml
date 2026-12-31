@@ -14,7 +14,7 @@ jobs:
       - name: delete old-template page posts for listed video ids
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-          VIDS: "FcZf3Lz3EIU,ceLDA7LZ3ng,S9dCzazNOLw"
+          VIDS: "X0wrVSI4IEQ"
         run: |
           cat > /tmp/del.py <<'PYEOF'
           import json, os, urllib.request, urllib.error
