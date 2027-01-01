@@ -1,0 +1,12 @@
+name: fb-del-one
+on:
+  workflow_dispatch:
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - name: delete
+        env:
+          U: https://graph.facebook.com/v21.0/1448230888369030_122118519351528987?access_token=${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          python3 -c "import os,urllib.request;u=os.environ['U'];print(urllib.request.urlopen(urllib.request.Request(u,method='DELETE'),timeout=30).read().decode())"
