@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 14:18 UTC",
+ "generated": "2027-01-02 12:52 UTC",
  "followers_count": 366,
  "fan_count": 366,
  "window_days": 14,
@@ -41,13 +41,13 @@
   },
   {
    "hour": 20,
-   "avg_engagement": 0.18,
-   "posts": 22
+   "avg_engagement": 0.17,
+   "posts": 23
   },
   {
    "hour": 11,
    "avg_engagement": 0.13,
-   "posts": 30
+   "posts": 31
   },
   {
    "hour": 12,
@@ -64,22 +64,22 @@
   {
    "weekday": "التلات",
    "avg_engagement": 0.17,
-   "posts": 54
+   "posts": 53
   },
   {
    "weekday": "الجمعة",
-   "avg_engagement": 0.17,
-   "posts": 42
+   "avg_engagement": 0.15,
+   "posts": 46
+  },
+  {
+   "weekday": "الاتنين",
+   "avg_engagement": 0.12,
+   "posts": 25
   },
   {
    "weekday": "الحد",
    "avg_engagement": 0.09,
    "posts": 33
-  },
-  {
-   "weekday": "الاتنين",
-   "avg_engagement": 0.09,
-   "posts": 32
   },
   {
    "weekday": "الأربع",
@@ -89,7 +89,7 @@
   {
    "weekday": "السبت",
    "avg_engagement": 0.04,
-   "posts": 23
+   "posts": 27
   },
   {
    "weekday": "الخميس",
@@ -135,6 +135,86 @@
   }
  ],
  "posts": [
+  {
+   "when": "2027-01-02 11:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في مايو ١٤٧٨ حاصر محمد الفاتح إشقودرة، وبعد تسعتاشر يوم قصف وخمس هجمات عامة اتردت، قفل الح"
+  },
+  {
+   "when": "2027-01-02 09:00",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في يناير ١٤٧٥ دخل سليمان باشا مولدافيا بجيش عثماني كبير، واستيفن استناه في وادي ضيق بين تل"
+  },
+  {
+   "when": "2027-01-02 05:56",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في ١١٢٠ فاجأ ألفونسو المحارب جيش المرابطين في كوتاندا في وادي نهر، والقائد إبراهيم بن يوسف"
+  },
+  {
+   "when": "2027-01-02 02:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في صيف ٨٤٩ ظهر أسطول مسلم قدام ساحل إيطاليا، والبابا ليو الرابع جمع أسطول من نابولي وأمالف"
+  },
+  {
+   "when": "2027-01-01 23:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في أغسطس ٦٨٤ التقى مروان بن الحكم بالضحاك بن قيس في مرج راهط قريب من دمشق، والمعركة اتحسمت"
+  },
+  {
+   "when": "2027-01-01 20:55",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في ٦٣٠ خرج النبي محمد في مسيرة طويلة ناحية تبوك في حرّ وقلة مية، وما كانش في معركة، والنتي"
+  },
+  {
+   "when": "2027-01-01 20:12",
+   "kind": "صورة/ألبوم",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "الليلة الساعة ٨: «حمال» يبدأ — أوكتاي كاينارجا وفهريّة إيفجان.  • حمّال في أمين أونو، وفي "
+  },
+  {
+   "when": "2027-01-01 17:57",
+   "kind": "فيديو/ريل",
+   "views": null,
+   "engagement": 0,
+   "reactions": 0,
+   "comments": 0,
+   "shares": 0,
+   "text": "في ١٣٠٣ التقى المماليك بالمغول في مرج الصفر قريب من دمشق، وبعد تلات أيام انسحب المغول، وكا"
+  },
   {
    "when": "2027-01-01 16:12",
    "kind": "صورة/ألبوم",
@@ -3054,89 +3134,9 @@
    "comments": 0,
    "shares": 0,
    "text": "سقوط بخارى فبراير ١٢٢٠ على إيد المغول بقيادة جنكيز خان  إيه اللي بيضيع من مدينة: سورها ولا"
-  },
-  {
-   "when": "2026-12-15 00:19",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "معركة أبي قير البحرية أغسطس ١٧٩٨ قرب الإسكندرية: الأسطول البريطاني بقيادة نيلسون ضد الأسطو"
-  },
-  {
-   "when": "2026-12-14 23:13",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "معركة چسما البحرية ٥ يوليو ١٧٧٠ في بحر إيجه: الروس ضد الأسطول العثماني، وحرق الأسطول في ال"
-  },
-  {
-   "when": "2026-12-14 22:07",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "سقوط عكا ١٨ مايو ١٢٩١ على إيد الأشرف خليل بن قلاوون، ونهاية الوجود الصليبي في الشام  إيه ا"
-  },
-  {
-   "when": "2026-12-14 21:36",
-   "kind": "صورة/ألبوم",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "طرغت ريس اتولد سنة ١٤٨٥ في كارا طوپراك على ساحل الأناضول، وطلع بحّار من غير مدرسة، لحد ما "
-  },
-  {
-   "when": "2026-12-14 21:01",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "حصار عكا ١١٨٩–١١٩١: صلاح الدين حاصر المدينة، واستقبلت إمداد من البحر، وسقطت في ١٢ يوليو ١١"
-  },
-  {
-   "when": "2026-12-14 20:00",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "سقوط الرها ديسمبر ١١٤٤ على إيد عماد الدين زنكي، وأول إمارة صليبية تسقط  إيه اللي بيكسر هيب"
-  },
-  {
-   "when": "2026-12-14 19:03",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "بطل «المؤسس أورهان» رايح نتفليكس  مرت يازيجي أوغلو بمسلسل نتفليكس بالاسم المؤكد المؤقت «آر"
-  },
-  {
-   "when": "2026-12-14 17:58",
-   "kind": "فيديو/ريل",
-   "views": null,
-   "engagement": 0,
-   "reactions": 0,
-   "comments": 0,
-   "shares": 0,
-   "text": "سقوط أنطاكية ٣ يونيو ١٠٩٨ في الحملة الصليبية الأولى، وبعدها حاصر كربوغا المدينة نفسها  إيه"
   }
  ],
  "errors": [
-  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A4UDmKVN2ORK6zSeMGqmRUM\"}}"
+  "/1448230888369030/insights 400 {\"error\":{\"message\":\"(#100) The value must be a valid insights metric\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AfqDpklHexPJp8bk-Lhjjpx\"}}"
  ]
 }
